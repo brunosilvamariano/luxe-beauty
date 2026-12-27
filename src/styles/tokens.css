@@ -20,17 +20,29 @@
   --nude: #f0e3e8;
   --nude-soft: #faf5f7;
   --surface-soft: #f8eff3;
-  --surface-about: #fbf8f7;
+  --surface-about: var(--paper);
   --surface-card: #ffffff;
   --surface-services: #ffffff;
-  --surface-reviews: #faf6f7;
+  --surface-reviews: var(--paper);
   --surface-review-card: #ffffff;
-  --surface-faq: #fffdfc;
+  --surface-faq: var(--paper);
   --surface-faq-panel: #f1dce5;
   --surface-faq-card: #ffffff;
-  --surface-footer: #f7f4f5;
+  --surface-footer: var(--paper);
   --glow-peach: #f8e3ec;
   --glow-rose: #ffaec6;
+  --section-background:
+    radial-gradient(
+      ellipse at 92% 95%,
+      color-mix(in srgb, var(--glow-peach) 40%, transparent),
+      transparent 60%
+    ),
+    radial-gradient(
+      ellipse at 5% 100%,
+      color-mix(in srgb, var(--glow-rose) 12%, transparent),
+      transparent 58%
+    ),
+    var(--paper);
   --brand-soft: #ab607b;
   --brand-deep: #25262b;
   --brand-border: #d587a1;
@@ -65,7 +77,7 @@
   --type-hero: clamp(2.5rem, 1.9rem + 2.3vw, 4.5rem);
   --type-section: clamp(2.25rem, 1.8rem + 1.7vw, 3.5rem);
   --type-card: clamp(1.5rem, 1.35rem + 0.5vw, 1.875rem);
-  --type-question: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --type-question: clamp(1rem, 0.97rem + 0.15vw, 1.125rem);
   --type-marquee: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
   --weight-body: 400;
   --weight-heading: 600;

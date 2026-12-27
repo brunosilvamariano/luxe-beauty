@@ -581,7 +581,7 @@
 #sobre .about-panel {
   background:
     radial-gradient(ellipse at 20% 20%, var(--surface-card), transparent 80%),
-    linear-gradient(150deg, var(--champagne-100), var(--detail-sage));
+    linear-gradient(150deg, var(--paper), var(--champagne-100));
   border-color: color-mix(in srgb, var(--surface-card) 72%, transparent);
   box-shadow: 0 30px 65px -42px
     color-mix(in srgb, var(--brand-deep) 32%, transparent);
@@ -602,16 +602,5 @@
   width: 100vw;
   height: 100%;
   transform: translateX(-50%);
-  background:
-    radial-gradient(
-      ellipse at 15% 65%,
-      color-mix(in srgb, var(--surface-card) 72%, transparent),
-      transparent 48%
-    ),
-    radial-gradient(
-      ellipse at 85% 90%,
-      color-mix(in srgb, var(--glow-rose) 42%, transparent),
-      transparent 60%
-    ),
-    var(--surface-about);
+  background: var(--section-background);
 }

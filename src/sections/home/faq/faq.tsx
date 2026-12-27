@@ -1,4 +1,4 @@
-import { ChevronDown } from '@/components/ui/icons';
+import { CircleHelp, Plus } from '@/components/ui/icons';
 import WhatsAppIcon from '@/components/ui/icons';
 import { whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();
@@ -35,6 +35,9 @@ export function Faq() {
     >
       <div className="faq-intro" data-reveal>
         <div className="faq-heading">
+          <p className="eyebrow faq-label">
+            <CircleHelp size={20} /> Dúvidas frequentes
+          </p>
           <h2 id="faq-title">
             Antes de agendar,{' '}
             <em>
@@ -65,7 +68,7 @@ export function Faq() {
             <summary>
               <h3>{q}</h3>
               <span className="faq-toggle" aria-hidden="true">
-                <ChevronDown size={18} />
+                <Plus size={18} />
               </span>
             </summary>
             <div className="faq-answer">

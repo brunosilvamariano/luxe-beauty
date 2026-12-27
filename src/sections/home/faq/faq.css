@@ -9,31 +9,40 @@
   z-index: -1;
   inset: 0 auto 0 50%;
   width: 100vw;
-  background: var(--surface-faq);
+  background: var(--section-background);
   transform: translateX(-50%);
   pointer-events: none;
 }
 #conteudo > #duvidas {
-  display: block;
-  padding-block: clamp(64px, 7vw, 96px);
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(40px, 6vw, 88px);
+  padding-block: 96px;
 }
 .faq-intro {
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 36px;
-  margin-bottom: 36px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
 }
 .faq-heading {
-  max-width: 700px;
+  max-width: 27rem;
+}
+.faq-label {
+  color: var(--brand);
+  text-transform: uppercase;
+}
+#duvidas .faq-label::before {
+  content: none;
 }
 #duvidas .faq-heading h2 {
-  max-width: 22ch;
+  max-width: 16ch;
   text-wrap: balance;
 }
-.faq-heading > p {
-  max-width: 620px;
-  margin-top: 20px;
+.faq-heading > p:not(.eyebrow) {
+  max-width: 37ch;
+  margin-top: 22px;
   color: var(--muted);
   font-size: var(--type-body);
   line-height: var(--leading-body);
@@ -42,18 +51,33 @@
   flex-shrink: 0;
 }
 .faq-list {
-  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 12px;
+  min-width: 0;
 }
 .faq details {
-  border-bottom: 1px solid var(--line);
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--white) 86%, transparent);
+  transition:
+    border-color 0.25s,
+    background 0.25s,
+    box-shadow 0.25s;
+}
+.faq details[open] {
+  border-color: var(--champagne-200);
+  background: color-mix(in srgb, var(--champagne-100) 55%, var(--paper));
+  box-shadow: 0 12px 28px -25px
+    color-mix(in srgb, var(--brand) 28%, transparent);
 }
 #duvidas summary {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 32px;
+  grid-template-columns: minmax(0, 1fr) 20px;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   min-height: 76px;
-  padding-block: 22px;
+  padding: 22px 24px;
+  border-radius: 15px;
   list-style: none;
   cursor: pointer;
 }
@@ -64,32 +88,27 @@
   margin: 0;
   font-size: var(--type-question);
   font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: -0.015em;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
   text-wrap: wrap;
   color: var(--ink);
 }
 .faq-toggle {
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
-  border: 1px solid var(--line);
-  border-radius: 50%;
+  width: 20px;
+  height: 20px;
   color: var(--brand);
-  transition:
-    transform 0.2s,
-    background 0.2s;
+  transition: transform 0.25s;
 }
 .faq details[open] .faq-toggle {
-  transform: rotate(180deg);
-  background: var(--champagne-100);
+  transform: rotate(45deg);
 }
 .faq-answer {
-  max-width: 76ch;
-  padding: 0 48px 24px 0;
+  max-width: 58ch;
+  padding: 0 64px 24px 24px;
 }
-.faq-answer p {
+#duvidas.faq .faq-answer p {
   color: var(--muted);
   font-size: 0.9375rem;
   line-height: 1.8;
@@ -113,27 +132,58 @@
   outline: 2px solid var(--brand);
   outline-offset: 4px;
 }
+#duvidas summary:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+}
+@media (hover: hover) {
+  .faq details:not([open]):hover {
+    border-color: var(--champagne-200);
+  }
+}
 @media (width <= 991px) {
-  .faq-intro {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 24px;
+  #conteudo > #duvidas {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .faq-heading {
+    max-width: 40rem;
+  }
+  #duvidas .faq-heading h2 {
+    max-width: 23ch;
+  }
+  .faq-heading > p:not(.eyebrow) {
+    max-width: 52ch;
   }
 }
 @media (width <= 767px) {
+  #conteudo > #duvidas {
+    padding-block: 75px;
+    gap: 32px;
+  }
   .faq-intro {
-    margin-bottom: 28px;
+    gap: 24px;
+  }
+  .faq-heading > p:not(.eyebrow) {
+    margin-top: 18px;
+  }
+  .faq-list {
+    gap: 10px;
+  }
+  .faq details {
+    border-radius: 14px;
   }
   #duvidas summary {
-    gap: 16px;
     min-height: 76px;
-    padding-block: 20px;
+    padding: 20px 18px;
+    gap: 16px;
   }
   .faq-answer {
-    padding-right: 36px;
+    padding: 0 42px 22px 18px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .faq details,
   .faq-toggle {
     transition: none;
   }

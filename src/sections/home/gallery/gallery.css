@@ -1,7 +1,5 @@
 .gallery {
-  background:
-    radial-gradient(ellipse at 90% 10%, #ffaec614, transparent 55%),
-    var(--surface-services);
+  background: var(--section-background);
 }
 .gallery-heading {
   display: grid;

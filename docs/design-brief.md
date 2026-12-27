@@ -19,3 +19,9 @@ Novo pedido: aumentar um pouco a logo e os links fixos e substituir integralment
 ## Capa de compartilhamento
 
 Usar integralmente a imagem Studio_Showcase_1798401399260.png enviada pelo proprietário como capa ao compartilhar o link. Copiar o PNG original para o recurso social existente, sem recortar, recriar tipografia ou alterar o hero do site. Dimensões originais 3840 × 1778 e arquivo de aproximadamente 2,27 MB. Open Graph e Twitter usam a mesma imagem local, com largura, altura, tipo e descrição coerentes. Sitemap e dados estruturados acompanham o recurso centralizado. A importação estática gera nova URL com hash após a troca. Validar tags no HTML inicial, arquivo público e dimensões reais, além do build e publicação. A composição da miniatura e o cache final são controlados pelos aplicativos de compartilhamento.
+
+## FAQ editorial e continuidade dos fundos
+
+Pedido: FAQ mais delicado e premium; demais seções com as cores do hero e dos serviços, preservando a faixa marquee e o contato anterior ao rodapé. Manter as fontes locais e o conteúdo real. Composição do FAQ em duas colunas no desktop: apresentação e contato à esquerda, perguntas em cartões discretos à direita; no celular, sequência natural em uma coluna. Sem números nem círculos decorativos nos controles. Perguntas menores com peso moderado, traço fino de abrir/fechar, bordas suaves e resposta em fundo rosé quase branco. Preservar details/summary nativos, um item aberto por vez, teclado e foco visível.
+
+Centralizar branco e radiais rosé nas cores já existentes da abertura. Sobre, galeria, avaliações, FAQ e rodapé passam a essa família; remover o cinza azulado do painel do retrato. Não alterar cores do hero, serviços, marquee ou contato. Nenhuma nova dependência ou mudança de arquitetura: editar os componentes e CSS existentes e os tokens. Validar composição, toque/teclado, respostas longas, largura 320px e desktop, além das cores computadas e das exceções preservadas.
