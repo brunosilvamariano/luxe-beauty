@@ -14,6 +14,8 @@ import './gallery.css';
 
 export function Gallery() {
   const [selected, setSelected] = useState<number | null>(null);
+  const [active, setActive] = useState(0);
+  const rail = useRef<HTMLDivElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const isOpen = selected !== null;
   const photo = galleryPhotos[selected ?? 0];
@@ -23,6 +25,52 @@ export function Gallery() {
         ? null
         : (index + direction + galleryPhotos.length) % galleryPhotos.length,
     );
+
+  const slide = (direction: number) => {
+    const element = rail.current;
+    if (!element) return;
+    const index = Math.max(
+      0,
+      Math.min(galleryPhotos.length - 1, active + direction),
+    );
+    const card = element.children[index] as HTMLElement;
+    element.scrollTo({
+      left: card.offsetLeft,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+        ? 'instant'
+        : 'smooth',
+    });
+  };
+
+  useEffect(() => {
+    const element = rail.current;
+    if (!element) return;
+    let frame = 0;
+    const update = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const cards = Array.from(element.children) as HTMLElement[];
+        const closest = cards.reduce(
+          (best, card, index) =>
+            Math.abs(card.offsetLeft - element.scrollLeft) <
+            Math.abs(cards[best].offsetLeft - element.scrollLeft)
+              ? index
+              : best,
+          0,
+        );
+        setActive(closest);
+      });
+    };
+    element.addEventListener('scroll', update, { passive: true });
+    const observer = new ResizeObserver(update);
+    observer.observe(element);
+    update();
+    return () => {
+      cancelAnimationFrame(frame);
+      element.removeEventListener('scroll', update);
+      observer.disconnect();
+    };
+  }, []);
 
   useEffect(() => {
     const element = dialog.current;
@@ -60,28 +108,64 @@ export function Gallery() {
             sobrancelhas e encontre inspiração para o seu próximo cuidado.
           </p>
         </div>
-        <div className="gallery-grid">
+        <div ref={rail} className="gallery-grid">
           {galleryPhotos.map((item, index) => (
-            <button
-              key={item.image.src}
-              type="button"
-              className="gallery-photo"
-              onClick={() => setSelected(index)}
-              aria-label={`Ampliar foto: ${item.title}`}
-              aria-haspopup="dialog"
-            >
-              <Image
-                src={item.image}
-                alt={item.alt}
-                fill
-                sizes="(max-width: 767px) 50vw, (max-width: 1264px) 33vw, 390px"
-              />
-              <span className="gallery-caption">
-                <span>{item.title}</span>
-                <ZoomIn size={19} />
-              </span>
-            </button>
+            <figure key={item.image.src} className="gallery-card">
+              <button
+                type="button"
+                className="gallery-photo"
+                onClick={() => setSelected(index)}
+                aria-label={`Ampliar foto: ${item.title}`}
+                aria-haspopup="dialog"
+              >
+                <Image
+                  src={item.image}
+                  alt={item.alt}
+                  fill
+                  sizes={
+                    index === 0
+                      ? '(max-width: 767px) 90vw, (max-width: 1264px) 36vw, 440px'
+                      : '(max-width: 767px) 90vw, (max-width: 1264px) 29vw, 355px'
+                  }
+                />
+                <span className="gallery-zoom">
+                  <ZoomIn size={19} />
+                </span>
+              </button>
+              <figcaption className="gallery-caption">{item.title}</figcaption>
+            </figure>
           ))}
+        </div>
+        <div className="gallery-navigation tw:items-center tw:justify-between">
+          <p role="status" aria-live="polite" aria-atomic="true">
+            <span className="tw:sr-only">Foto </span>
+            <span className="gallery-position">{active + 1}</span>
+            <span className="gallery-total">
+              <span aria-hidden="true"> / </span>
+              <span className="tw:sr-only"> de </span>
+              {galleryPhotos.length}
+            </span>
+          </p>
+          <div className="tw:flex tw:gap-3">
+            <button
+              type="button"
+              className="gallery-viewer-control"
+              aria-label="Mostrar foto anterior"
+              disabled={active === 0}
+              onClick={() => slide(-1)}
+            >
+              <ArrowLeft size={20} />
+            </button>
+            <button
+              type="button"
+              className="gallery-viewer-control"
+              aria-label="Mostrar próxima foto"
+              disabled={active === galleryPhotos.length - 1}
+              onClick={() => slide(1)}
+            >
+              <ArrowRight size={20} />
+            </button>
+          </div>
         </div>
       </div>
       <dialog
