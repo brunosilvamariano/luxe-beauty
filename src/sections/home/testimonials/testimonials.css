@@ -1043,10 +1043,10 @@
   background:
     radial-gradient(
       ellipse at 0 50%,
-      color-mix(in srgb, var(--detail-rose) 38%, transparent),
+      color-mix(in srgb, var(--glow-peach) 24%, transparent),
       transparent 60%
     ),
-    var(--paper);
+    var(--surface-reviews);
   color: var(--ink);
 }
 #avaliacoes .google-heading h2 {

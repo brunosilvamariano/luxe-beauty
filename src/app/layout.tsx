@@ -13,7 +13,7 @@ import { luxeBeautyBookingUrl } from '@/config/contact';
 import '@/styles/globals.css';
 import '@/styles/site.css';
 
-export const viewport: Viewport = { themeColor: '#fffaf8' };
+export const viewport: Viewport = { themeColor: '#ffffff' };
 export const metadata: Metadata = siteMetadata;
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

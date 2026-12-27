@@ -2,8 +2,8 @@
   position: relative;
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 15% 0, var(--champagne-150), transparent 65%),
-    var(--surface-soft);
+    radial-gradient(ellipse at 15% 0, var(--detail-lavender), transparent 65%),
+    var(--surface-process);
 }
 #como-funciona.process {
   position: relative;
@@ -247,5 +247,26 @@
 @media (width >= 1024px) {
   .process-heading {
     margin-bottom: 46px;
+  }
+}
+
+/* Spread mobile steps evenly while keeping the vertical rail continuous. */
+@media (width <= 767px) {
+  .process-list {
+    row-gap: 56px;
+  }
+  .process-step {
+    padding-bottom: 0;
+  }
+  .process-step:not(:last-child)::after {
+    bottom: -56px;
+  }
+}
+@media (width <= 359px), (410px <= width <= 767px) {
+  .process-list {
+    row-gap: 64px;
+  }
+  .process-step:not(:last-child)::after {
+    bottom: -64px;
   }
 }

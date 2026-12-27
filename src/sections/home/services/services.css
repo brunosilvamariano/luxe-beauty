@@ -2,7 +2,7 @@
   position: relative;
   z-index: 3;
   isolation: isolate;
-  background: var(--paper);
+  background: var(--surface-services);
 }
 .services .section-head {
   display: flex;
@@ -284,5 +284,13 @@
   #servicos .services-heading .eyebrow {
     padding: 7px 14px;
     font-size: 12px;
+  }
+}
+
+/* Absorb the reference footprint in photographs rather than empty margins. */
+@media (width <= 767px) {
+  .service-card-heading {
+    aspect-ratio: 1.25;
+    max-height: none;
   }
 }

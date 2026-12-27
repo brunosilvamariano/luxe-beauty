@@ -1,3 +1,13 @@
+# Correção de direção: clean com seções distintas
+
+O usuário rejeitou explicitamente o resultado mineral/bege por falta de limpeza e diferenciação. Substituir por branco puro e grafite azulado, alternando fundos azul gelo no About, lavanda clara no processo, branco em Serviços/Avaliações/FAQ e cinza azulado muito claro no rodapé. Marquee azul profundo com radial azul discreto; painel FAQ azul claro com cards brancos. Sem beige/bronze nem fundos repetidos em sequência. Tokens de superfície específicos para cada seção, com alturas, espaços e fontes preservados. Esta direção substitui a mineral anterior.
+
+# Direção mineral e auditoria dos vazios no mobile
+
+O usuário pediu cores premium/elegantes sem associação ao nicho e conferência dos espaços contra Fritz. Direção escolhida: marfim mineral #f7f5f0, grafite quente #30312d, pedra #e9e6de e bronze desaturado #8c7350 apenas em detalhes. Textos escuros, secundário #66635c; ações grafite com texto branco. Radiais neutros sutis. Preservar fontes, fotografias, conteúdo e composição do hero. Substituir a paleta rosa/vinho nos tokens, símbolos locais e themeColor. Não recolorir Google, WhatsApp ou Instagram oficiais. Validar contraste computado dos textos sobre superfícies e dos botões.
+
+A comparação mobile320/390/425 mostrou sobras no fim de Serviços, Processo e rodapé por alturas mínimas copiadas de conteúdo mais longo. Preservar os alvos de altura e redistribuir a sobra: fotos um pouco mais encorpadas nos cards, intervalo regular entre etapas com linha conectada e área da assinatura do rodapé flexível com base no final. Evitar faixas vazias depois do conteúdo, mantendo margens próximas às da referência. FAQ continua expandindo sem corte.
+
 # Alturas das seções alinhadas ao Fritz
 
 Pedido: preservar integralmente o hero e alinhar a altura das demais seções à referência publicada. Medidas reais em 1440px: Serviços965, Sobre832, faixa103, Processo581, Avaliações869, FAQ774, Contato680 e rodapé842px. Em390px: Serviços1875, Sobre1070, faixa103, Processo1295, Avaliações1039, FAQ1087, Contato555 e rodapé941px. Restaurar respiros de116/75px onde apropriado, ajustar composição e usar alturas mínimas responsivas, nunca height fixa com corte. Preservar conteúdo, famílias, paleta, CTA, accordion e efeitos. FAQ centralizado mais compacto; sua altura pode crescer conforme resposta aberta ou zoom. Seção antes/depois ausente por falta de material estético real, não reintroduzir.

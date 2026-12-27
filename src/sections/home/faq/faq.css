@@ -1,4 +1,5 @@
 .faq {
+  background: var(--surface-faq);
   display: grid;
   justify-items: center;
   gap: clamp(32px, 4.5vw, 60px);
@@ -79,13 +80,13 @@
   width: min(100%, 740px);
   padding: clamp(12px, 2vw, 22px);
   border-radius: 30px;
-  background: var(--detail-rose);
+  background: var(--surface-faq-panel);
 }
 .faq details {
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 22px;
-  background: var(--surface-about);
+  background: var(--surface-faq-card);
 }
 #duvidas summary {
   display: flex;

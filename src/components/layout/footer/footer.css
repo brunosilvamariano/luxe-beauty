@@ -1,5 +1,5 @@
 .site-footer {
-  background: var(--paper);
+  background: var(--surface-footer);
   padding-top: 72px;
   color: var(--ink);
 }
@@ -211,5 +211,26 @@
 @media (max-width: 767px) {
   .footer-privacy {
     justify-content: center;
+  }
+}
+
+/* Let the signature absorb the footprint; keep the legal base at the bottom. */
+#rodape {
+  display: flex;
+  flex-direction: column;
+}
+#rodape > .wrap {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+#rodape .footer-word {
+  flex: 1;
+  align-items: center;
+}
+@media (width <= 767px) {
+  #rodape .footer-word {
+    font-size: clamp(42px, 13vw, 84px);
   }
 }
