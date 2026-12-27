@@ -18,6 +18,8 @@ export const siteMetadata: Metadata = {
   formatDetection: { telephone: false, email: false, address: false },
   title: { default: site.title, template: '%s | Luxe Beauty' },
   description: site.description,
+  keywords: site.keywords,
+  authors: [{ name: 'Janice — Luxe Beauty' }],
   alternates: { canonical: '/' },
   category: 'Beleza e estética',
   robots: {
@@ -27,6 +29,8 @@ export const siteMetadata: Metadata = {
       index: site.indexable,
       follow: true,
       'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
     },
   },
   openGraph: {

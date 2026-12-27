@@ -47,7 +47,7 @@ export function Services() {
             </h2>
           </div>
           <p className="services-intro">
-            <span>Cílios, sobrancelhas e epilação.</span>
+            <span>Cílios, sobrancelhas e epilação em Joinville.</span>
             <span>
               O cuidado da <strong>Luxe Beauty.</strong>
             </span>
@@ -95,6 +95,8 @@ export function Services() {
                 <a
                   className="service-card-action booking-cta tw:flex tw:items-center tw:justify-between tw:gap-3"
                   href={luxeBeautyBookingUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={`Agendar ${title.toLowerCase()} pelo WhatsApp`}
                 >
                   Agendar horário

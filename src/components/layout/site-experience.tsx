@@ -3,7 +3,6 @@ import { navigateAnchor } from '@/lib/navigate-anchor';
 import { isPlainClick } from '@/lib/plain-click';
 import { useEffect, useRef, type ReactNode } from 'react';
 import gsap from 'gsap';
-import { decorationStyles } from '@/components/ui/decorations';
 import { usePathname } from 'next/navigation';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 export default function Experience({ children }: { children: ReactNode }) {
@@ -92,11 +91,10 @@ export default function Experience({ children }: { children: ReactNode }) {
     const floating = el.querySelector('.floating-contact');
     const contact = el.querySelector('#contato');
     const footerBase = el.querySelector('.footer-base');
-    const mobile = window.matchMedia('(max-width: 767px)');
     let contactVisible = false;
     let footerBaseVisible = false;
     const syncFloating = () => {
-      const hidden = contactVisible || (mobile.matches && footerBaseVisible);
+      const hidden = contactVisible || footerBaseVisible;
       floating?.classList.toggle('is-hidden', hidden);
       floating?.toggleAttribute('inert', hidden);
     };
@@ -113,7 +111,6 @@ export default function Experience({ children }: { children: ReactNode }) {
     );
     if (contact) observer.observe(contact);
     if (footerBase) observer.observe(footerBase);
-    mobile.addEventListener('change', syncFloating);
     const hero = el.querySelector<HTMLElement>('#inicio');
     const heroHeading = el.querySelector<HTMLElement>('#hero-title');
     const header = el.querySelector<HTMLElement>('.header');
@@ -224,7 +221,6 @@ export default function Experience({ children }: { children: ReactNode }) {
       media.revert();
       squiggleObserver?.disconnect();
       observer.disconnect();
-      mobile.removeEventListener('change', syncFloating);
       heroObserver.disconnect();
       heroResize.disconnect();
       window.removeEventListener('scroll', onHeaderScroll);
@@ -232,7 +228,7 @@ export default function Experience({ children }: { children: ReactNode }) {
     };
   }, [pathname]);
   return (
-    <div ref={root} className="site-shell" style={decorationStyles}>
+    <div ref={root} className="site-shell">
       {children}
     </div>
   );

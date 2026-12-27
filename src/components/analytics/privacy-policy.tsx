@@ -10,7 +10,7 @@ export function PrivacyPolicyLink() {
     <button
       type="button"
       className="privacy-text-button"
-      onClick={() => window.dispatchEvent(new Event('fritz:policy'))}
+      onClick={() => window.dispatchEvent(new Event('luxe-beauty:policy'))}
     >
       Política de privacidade
     </button>
@@ -24,11 +24,11 @@ export function PrivacyPolicy() {
     const fromHash = () => {
       if (location.hash === '#privacidade') open();
     };
-    window.addEventListener('fritz:policy', open);
+    window.addEventListener('luxe-beauty:policy', open);
     window.addEventListener('hashchange', fromHash);
     fromHash();
     return () => {
-      window.removeEventListener('fritz:policy', open);
+      window.removeEventListener('luxe-beauty:policy', open);
       window.removeEventListener('hashchange', fromHash);
     };
   }, []);

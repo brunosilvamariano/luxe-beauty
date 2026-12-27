@@ -1,12 +1,13 @@
-/** Cidades confirmadas pelo Fritz; IDs IBGE também ligam os pontos ao mapa. */
+/** Abrangência de atendimento informada pelo proprietário. */
+export const localAttendance = {
+  city: 'Joinville',
+  neighborhood: 'Boehmerwald',
+  region: 'SC',
+  description:
+    'Cílios, sobrancelhas e epilação com a Janice no Boehmerwald, para você que está em Joinville e nos bairros próximos.',
+} as const;
 export const serviceAreas = [
-  { id: '4209102', name: 'Joinville' },
-  { id: '4208450', name: 'Itapoá' },
-  { id: '4216206', name: 'São Francisco do Sul' },
-  { id: '4202057', name: 'Balneário Barra do Sul' },
-  { id: '4202107', name: 'Barra Velha' },
-  { id: '4212809', name: 'Balneário Piçarras' },
-  { id: '4202008', name: 'Balneário Camboriú' },
+  { id: 'joinville', name: localAttendance.city, type: 'City' },
+  { id: 'boehmerwald', name: localAttendance.neighborhood, type: 'Place' },
 ] as const;
-
 export const serviceAreaNames = serviceAreas.map(({ name }) => name);

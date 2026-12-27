@@ -24,7 +24,7 @@ export const faqItems: readonly FaqItem[] = [
   {
     id: 'localizacao',
     question: 'Onde fica a Luxe Beauty?',
-    answer: `Na ${contact.address.street}, bairro ${contact.address.neighborhood}, em ${contact.address.city}, ${contact.address.state}. CEP ${contact.address.postalCode}. Você pode abrir o mapa para consultar a rota.`,
+    answer: `Na ${contact.address.street}, bairro ${contact.address.neighborhood}, em ${contact.address.city}, ${contact.address.state}. CEP ${contact.address.postalCode}. Recebemos clientes de Joinville, do Boehmerwald e de bairros próximos, com horário marcado. Abra o mapa para consultar a rota.`,
     href: contact.mapsUrl,
     linkLabel: 'Ver localização no Google Maps',
   },

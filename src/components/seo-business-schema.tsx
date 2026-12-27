@@ -4,6 +4,7 @@ import { contact } from '@/config/contact';
 import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
 import logo from '@/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg';
 import { googleReviews } from '@/content/google-reviews';
+import { serviceAreas } from '@/content/service-areas';
 
 export function BusinessSchema() {
   const imageUrl = new URL(socialImage.src, site.url).href;
@@ -17,18 +18,22 @@ export function BusinessSchema() {
     mainEntityOfPage: { '@id': `${site.url}/#webpage` },
     logo: new URL(logo.src, site.url).href,
     telephone: `+${contact.whatsappNumber}`,
+    hasMap: contact.mapsUrl,
     sameAs: [contact.instagram, googleReviews.profile],
-    areaServed: {
-      '@type': 'City',
-      name: 'Joinville',
-      containedInPlace: { '@type': 'State', name: 'Santa Catarina' },
-    },
+    areaServed: serviceAreas.map((area) => ({
+      '@type': area.type,
+      name: area.name,
+      containedInPlace:
+        area.type === 'Place'
+          ? { '@type': 'City', name: contact.address.city }
+          : { '@type': 'State', name: 'Santa Catarina' },
+    })),
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Rua Attílio Vinotti, 81, Boehmerwald',
-      addressLocality: 'Joinville',
-      addressRegion: 'SC',
-      postalCode: '89235-300',
+      streetAddress: `${contact.address.street}, ${contact.address.neighborhood}`,
+      addressLocality: contact.address.city,
+      addressRegion: contact.address.state,
+      postalCode: contact.address.postalCode,
       addressCountry: 'BR',
     },
     hasOfferCatalog: {
@@ -36,7 +41,12 @@ export function BusinessSchema() {
       name: 'Serviços Luxe Beauty',
       itemListElement: serviceCatalog.map((name) => ({
         '@type': 'Offer',
-        itemOffered: { '@type': 'Service', name },
+        itemOffered: {
+          '@type': 'Service',
+          name,
+          provider: { '@id': `${site.url}/#luxe-beauty` },
+          areaServed: { '@type': 'City', name: contact.address.city },
+        },
       })),
     },
   };

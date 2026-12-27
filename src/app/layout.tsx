@@ -30,6 +30,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <a
             className="floating-contact"
             href={luxeBeautyBookingUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
             aria-label="Conversar com a Luxe Beauty pelo WhatsApp"
             data-track-contact="flutuante whatsapp"
           >

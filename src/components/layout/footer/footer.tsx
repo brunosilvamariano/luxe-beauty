@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { ArrowUpRight } from '@/components/ui/icons';
-import clarideiasLogo from '@/assets/images/shared/clarideias/clarideias-logo.png';
+import clarideiasLogo from '@/assets/images/shared/clarideias/clarideias-digitais.png';
 import { Brand } from '@/components/layout/header/brand';
 import { contact, whatsappUrl } from '@/config/contact';
 import { PrivacyPreferences } from '@/components/analytics/consent';
@@ -29,6 +29,8 @@ export function Footer() {
             <p>
               Cílios, sobrancelhas e epilação.
               <br />O cuidado da Janice em cada detalhe.
+              <br />
+              Boehmerwald, Joinville e bairros próximos.
             </p>
           </div>
           <nav className="footer-col" aria-label="Navegação do rodapé">
@@ -104,18 +106,15 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <span className="developer-logo" aria-hidden="true">
-              <Image
-                src={clarideiasLogo}
-                alt=""
-                width={30}
-                height={30}
-                sizes="30px"
-              />
-            </span>
-            <span>
-              Desenvolvido por <strong>Clarideias</strong>
-            </span>
+            <span>Uma ideia da</span>
+            <Image
+              className="developer-logo"
+              src={clarideiasLogo}
+              alt="Clarideias Digitais"
+              width={150}
+              height={35}
+              sizes="150px"
+            />
           </a>
         </div>
       </div>

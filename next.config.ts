@@ -11,7 +11,7 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
-  distDir: process.env.FRITZ_BUILD_DIR || '.next',
+  distDir: process.env.NICE_BUILD_DIR || '.next',
   poweredByHeader: false,
   async redirects() {
     // Endereços antigos apontam para as seções da página única.

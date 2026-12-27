@@ -1,5 +1,4 @@
-Revisão concluída: crédito Clarideias no rodapé
-Logo PNG transparente no diretório de imagens compartilhadas.
+Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de criação ou renomeação concluída; não há novas pastas pendentes.
 
 [existente] .editorconfig
 [existente] .env.example
@@ -12,14 +11,12 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] LICENSE.md
 [existente] README.md
 [existente] biome.json
-[existente] docs/assets/banner.gif
-[existente] docs/assets/banner.svg
+[criado ou renomeado nesta auditoria] docs/auditoria-nice.md
 [existente] docs/design-brief.md
 [existente] docs/estrutura-limpeza.txt
 [existente] docs/estrutura-planejada.txt
 [existente] docs/guias/arquitetura.md
 [existente] docs/guias/dependencias.md
-[existente] docs/guias/imagens-ilustrativas.md
 [existente] docs/guias/operacao.md
 [existente] docs/guias/privacidade.md
 [existente] docs/guias/reutilizacao.md
@@ -31,7 +28,7 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] package.json
 [existente] postcss.config.mjs
 [existente] prettier.config.mjs
-[existente] scripts/audit-fritz.cjs
+[criado ou renomeado nesta auditoria] scripts/audit-nice.cjs
 [existente] src/app/apple-icon.png
 [existente] src/app/error.tsx
 [existente] src/app/icon.png
@@ -42,41 +39,51 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] src/app/sitemap.ts
 [existente] src/assets/fonts/courgette/Courgette-Regular.ttf
 [existente] src/assets/fonts/courgette/OFL.txt
+[existente] src/assets/fonts/host-grotesk/HostGrotesk-Variable.ttf
+[existente] src/assets/fonts/host-grotesk/OFL.txt
 [existente] src/assets/fonts/inter/Inter-Variable.ttf
 [existente] src/assets/fonts/inter/OFL.txt
+[existente] src/assets/icons/iconoven/LICENSE
+[existente] src/assets/icons/iconoven/eyebrow.svg
+[existente] src/assets/icons/iconoven/false-lashes.svg
+[existente] src/assets/icons/iconoven/waxing-strip.svg
 [existente] src/assets/icons/tabler/LICENSE
-[existente] src/assets/images/pages/home/about-fritz/about.webp
-[existente] src/assets/images/pages/home/before-after/sofa-antes-ilustrativo.webp
-[existente] src/assets/images/pages/home/before-after/sofa-depois-ilustrativo.webp
-[existente] src/assets/images/pages/home/hero/desktop.webp
-[existente] src/assets/images/pages/home/hero/hero.webp
-[existente] src/assets/images/pages/home/services/estofados.webp
-[existente] src/assets/images/pages/home/services/impermeabilizacao.webp
-[existente] src/assets/images/pages/home/services/tapetes.webp
-[criado nesta revisão] src/assets/images/shared/clarideias/clarideias-logo.png
-[existente] src/assets/images/shared/decorations/cleaning-bubbles.svg
-[existente] src/assets/images/shared/fritz/fritz-mark.png
-[existente] src/assets/images/shared/fritz/google-reviews/aline-grasso.webp
-[existente] src/assets/images/shared/fritz/google-reviews/andrey-eduardo.webp
-[existente] src/assets/images/shared/fritz/google-reviews/anne-karoline.webp
-[existente] src/assets/images/shared/fritz/google-reviews/bia-marina.webp
-[existente] src/assets/images/shared/fritz/google-reviews/bruna-sena.webp
-[existente] src/assets/images/shared/fritz/google-reviews/camijoias.webp
-[existente] src/assets/images/shared/fritz/google-reviews/camila-rosa-gomes.webp
-[existente] src/assets/images/shared/fritz/google-reviews/carla-morante.webp
-[existente] src/assets/images/shared/fritz/google-reviews/caroline-gros.webp
-[existente] src/assets/images/shared/fritz/google-reviews/cris-witt.webp
-[existente] src/assets/images/shared/fritz/google-reviews/fernanda-almeida.webp
-[existente] src/assets/images/shared/fritz/google-reviews/jaqueline-de-picoli.webp
-[existente] src/assets/images/shared/fritz/google-reviews/kate-susan-frankowiak.webp
-[existente] src/assets/images/shared/fritz/google-reviews/ketti-pars.webp
-[existente] src/assets/images/shared/fritz/google-reviews/lilia-rios.webp
-[existente] src/assets/images/shared/fritz/google-reviews/marina-rupp.webp
-[existente] src/assets/images/shared/fritz/google-reviews/priscila-lopes.webp
-[existente] src/assets/images/shared/fritz/google-reviews/rubia-alessandra-silva-quito.webp
-[existente] src/assets/images/shared/fritz/google-reviews/thays-leal.webp
-[existente] src/assets/images/shared/fritz/google-reviews/vera-r.webp
-[existente] src/assets/images/shared/fritz/social-share.jpg
+[existente] src/assets/icons/tabler/circle-check.svg
+[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-branco.png
+[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-final.png
+[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-refinado.png
+[existente] src/assets/images/pages/home/hero/trabalho-2-editorial.png
+[existente] src/assets/images/pages/home/hero/trabalho-2-normal.webp
+[existente] src/assets/images/pages/home/hero/trabalho-2-recorte.png
+[existente] src/assets/images/pages/home/hero/trabalho-2.webp
+[existente] src/assets/images/pages/home/hero/trabalho-3-editorial.png
+[existente] src/assets/images/pages/home/hero/trabalho-3-recorte.png
+[existente] src/assets/images/pages/home/hero/trabalho-3.webp
+[existente] src/assets/images/pages/home/hero/trabalho-4-editorial.png
+[existente] src/assets/images/pages/home/hero/trabalho-4-recorte.png
+[existente] src/assets/images/pages/home/hero/trabalho-4.webp
+[existente] src/assets/images/pages/home/hero/trabalho-5-editorial.png
+[existente] src/assets/images/pages/home/hero/trabalho-5-recorte.png
+[existente] src/assets/images/pages/home/hero/trabalho-5.webp
+[existente] src/assets/images/pages/home/hero/trabalho-6-editorial.png
+[existente] src/assets/images/pages/home/hero/trabalho-6-normal.webp
+[existente] src/assets/images/pages/home/hero/trabalho-6-recorte.png
+[existente] src/assets/images/pages/home/hero/trabalho-6.webp
+[existente] src/assets/images/pages/home/services/epilacao.webp
+[criado ou renomeado nesta auditoria] src/assets/images/shared/clarideias/clarideias-digitais.png
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/araciara-costa.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/criatiane-rodrigues.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/josi-moraes.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/lauana-coelho.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/maryana-cavalcanti.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/rogerio-rodrigues.jpg
+[existente] src/assets/images/shared/luxe-beauty/google-reviews/tamiris-silva.jpg
+[existente] src/assets/images/shared/luxe-beauty/luxe-beauty-gold.svg
+[existente] src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal-preview.png
+[existente] src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal.svg
+[existente] src/assets/images/shared/luxe-beauty/luxe-beauty-preview.png
+[existente] src/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg
+[existente] src/assets/images/shared/luxe-beauty/social-share.png
 [existente] src/components/analytics/consent-preferences.ts
 [existente] src/components/analytics/consent.css
 [existente] src/components/analytics/consent.tsx
@@ -88,18 +95,13 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] src/components/layout/footer/footer.tsx
 [existente] src/components/layout/header/brand.css
 [existente] src/components/layout/header/brand.tsx
-[existente] src/components/layout/header/header-status.tsx
 [existente] src/components/layout/header/header.css
 [existente] src/components/layout/header/header.tsx
 [existente] src/components/layout/site-experience.tsx
 [existente] src/components/seo-business-schema.tsx
 [existente] src/components/ui/arrow.tsx
-[existente] src/components/ui/decorations.ts
 [existente] src/components/ui/icons.tsx
-[existente] src/components/ui/loop-marquee.tsx
 [existente] src/components/ui/parallax-image.tsx
-[existente] src/components/ui/portrait-travel.tsx
-[existente] src/components/ui/portrait.ts
 [existente] src/config/contact.ts
 [existente] src/config/legacy-redirects.ts
 [existente] src/config/metadata.ts
@@ -112,11 +114,8 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] src/lib/focus-anchor.ts
 [existente] src/lib/navigate-anchor.ts
 [existente] src/lib/plain-click.ts
-[existente] src/sections/home/about-fritz/about.css
-[existente] src/sections/home/about-fritz/about.tsx
-[existente] src/sections/home/before-after/before-after.content.ts
-[existente] src/sections/home/before-after/before-after.css
-[existente] src/sections/home/before-after/before-after.tsx
+[criado ou renomeado nesta auditoria] src/sections/home/about/about.css
+[criado ou renomeado nesta auditoria] src/sections/home/about/about.tsx
 [existente] src/sections/home/contact/contact.content.ts
 [existente] src/sections/home/contact/contact.css
 [existente] src/sections/home/contact/contact.tsx
@@ -129,11 +128,11 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] src/sections/home/process/process.content.ts
 [existente] src/sections/home/process/process.css
 [existente] src/sections/home/process/process.tsx
-[existente] src/sections/home/service-marquee/service-marquee.css
-[existente] src/sections/home/service-marquee/service-marquee.tsx
 [existente] src/sections/home/services/services.content.ts
 [existente] src/sections/home/services/services.css
 [existente] src/sections/home/services/services.tsx
+[criado ou renomeado nesta auditoria] src/sections/home/studio-location/studio-location.css
+[criado ou renomeado nesta auditoria] src/sections/home/studio-location/studio-location.tsx
 [existente] src/sections/home/testimonials/testimonials.css
 [existente] src/sections/home/testimonials/testimonials.tsx
 [existente] src/styles/fonts.ts
@@ -146,8 +145,10 @@ Logo PNG transparente no diretório de imagens compartilhadas.
 [existente] tests/unit/helpers/load-ts.cjs
 [existente] tests/unit/plain-click.test.cjs
 [existente] tests/unit/routes.test.cjs
+[criado ou renomeado nesta auditoria] tests/unit/seo.test.cjs
 [existente] tests/unit/service-areas.test.cjs
 [existente] tests/unit/site.test.cjs
 [existente] tests/unit/tracking-config.test.cjs
 [existente] tests/unit/tracking.test.cjs
+[criado ou renomeado nesta auditoria] tsconfig.check.json
 [existente] tsconfig.json

@@ -20,7 +20,7 @@ test('redirecionamentos antigos apontam para páginas existentes da Luxe Beauty'
   for (const redirect of legacyRedirects) {
     const destination = new URL(
       redirect.destination,
-      'https://higienizacaofritz.com.br',
+      'https://luxebeauty-bice.vercel.app',
     );
     assert.ok(paths.has(destination.pathname));
     assert.equal(redirect.permanent, true);

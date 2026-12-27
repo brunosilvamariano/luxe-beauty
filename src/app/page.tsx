@@ -1,7 +1,7 @@
 import { Hero } from '@/sections/home/hero/hero';
 import { Services } from '@/sections/home/services/services';
-import { About } from '@/sections/home/about-fritz/about';
-import { ServiceMarquee } from '@/sections/home/service-marquee/service-marquee';
+import { About } from '@/sections/home/about/about';
+import { StudioLocation } from '@/sections/home/studio-location/studio-location';
 import Process from '@/sections/home/process/process';
 import Testimonials from '@/sections/home/testimonials/testimonials';
 import { Faq } from '@/sections/home/faq/faq';
@@ -13,7 +13,7 @@ export default function Home() {
       <Hero />
       <Services />
       <About />
-      <ServiceMarquee />
+      <StudioLocation />
       <div className="process-region">
         <Process contactUrl={whatsappUrl()} />
       </div>

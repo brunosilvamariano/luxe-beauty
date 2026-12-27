@@ -1,5 +1,5 @@
 const configuredUrl =
-  process.env.SITE_URL || 'https://higienizacaofritz.com.br';
+  process.env.SITE_URL?.trim() || 'https://luxebeauty-bice.vercel.app';
 const url = new URL(configuredUrl);
 if (
   url.protocol !== 'https:' ||
@@ -17,9 +17,18 @@ if (
 export const site = {
   name: 'Luxe Beauty — Janice',
   url: url.origin,
-  title: 'Luxe Beauty | Cílios, sobrancelhas e epilação em Joinville',
+  title: 'Luxe Beauty | Cílios e sobrancelhas em Joinville',
   description:
-    'Cílios, design de sobrancelhas e epilação com cera em Joinville com Janice, da Luxe Beauty. Consulte os serviços e agende seu horário.',
+    'Extensão de cílios, design de sobrancelhas e epilação com Janice no Boehmerwald, em Joinville. Atendimento com horário marcado. Agende pelo WhatsApp.',
+  keywords: [
+    'Luxe Beauty',
+    'Janice',
+    'extensão de cílios em Joinville',
+    'design de sobrancelhas em Joinville',
+    'epilação com cera em Joinville',
+    'cílios no Boehmerwald',
+    'sobrancelhas no Boehmerwald',
+  ],
   indexable:
     process.env.VERCEL_ENV !== 'preview' &&
     (!process.env.SITE_INDEXABLE || process.env.SITE_INDEXABLE === 'true'),

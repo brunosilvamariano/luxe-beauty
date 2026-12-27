@@ -5,9 +5,9 @@ const { loadTs } = require('./helpers/load-ts.cjs');
 const load = (env) =>
   loadTs('src/config/site.ts', { globals: { process: { env } } }).site;
 
-test('sem SITE_URL usa o domínio Fritz e permite indexação', () => {
+test('sem SITE_URL usa a origem confirmada da Luxe Beauty e permite indexação', () => {
   const site = load({});
-  assert.equal(site.url, 'https://higienizacaofritz.com.br');
+  assert.equal(site.url, 'https://luxebeauty-bice.vercel.app');
   assert.equal(site.indexable, true);
 });
 

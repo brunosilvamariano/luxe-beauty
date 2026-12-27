@@ -537,11 +537,6 @@ em {
     height: 15px;
   }
 }
-@keyframes signature-flow {
-  to {
-    transform: translate(-50%);
-  }
-}
 @media (width<=767px) {
   .process-region:has(+ .google-reviews) {
     padding-bottom: 44px;
@@ -700,15 +695,6 @@ body {
   to {
     transform: translate(-50%);
   }
-}
-:is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
-  .eyebrow:before {
-  background: transparent var(--cleaning-mark-image) center/contain no-repeat;
-  flex-basis: 22px;
-  width: 22px;
-  height: 22px;
-  -webkit-mask: none;
-  mask: none;
 }
 .process-region:has(+ .google-reviews) {
   padding-bottom: 0;
@@ -1037,14 +1023,6 @@ em {
 }
 .site-shell .floating-contact:hover {
   background: #128c4a;
-}
-
-.site-shell
-  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas)
-  .eyebrow:before {
-  background: transparent var(--cleaning-mark-image) center/contain no-repeat;
-  -webkit-mask: none;
-  mask: none;
 }
 
 /* Shared booking action across every section; pearl contrast on dark contact. */

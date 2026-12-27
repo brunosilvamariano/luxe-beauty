@@ -1,17 +1,15 @@
-# Arquitetura Fritz
+# Arquitetura Nice / Luxe Beauty
 
-Uma página pública: /. src/app/page.tsx compõe as seções da home. src/app/layout.tsx reúne fontes, SEO, cabeçalho, rodapé, navegação e consentimento.
+Uma página pública: /. src/app/page.tsx compõe hero, serviços, apresentação da Janice, localização, processo, avaliações, FAQ e contato. src/app/layout.tsx reúne fontes, metadados, dados estruturados, cabeçalho, rodapé, navegação e consentimento.
 
-Cada pasta de src/sections/home possui o componente ativo e o CSS da seção. Dados específicos ficam no respectivo arquivo .content.ts quando necessário. Não existem variantes antigas nem pastas de acervo. src/styles/site.css contém somente fundamentos compartilhados; nenhuma folha de correções ou paleta paralela é importada.
+Cada pasta de src/sections/home contém o componente e o CSS da seção. Conteúdo próprio fica em .content.ts quando necessário. about reúne a apresentação da Janice; studio-location substitui a faixa animada por endereço e atendimento locais. Todos os recursos de imagens são importados como módulos de src/assets/images.
 
-A seção before-after fica entre o processo e as avaliações. before-after.tsx coordena o controle deslizante nativo; before-after.content.ts concentra imagens, textos alternativos e aviso de procedência; before-after.css define a apresentação. As duas imagens locais são ilustrativas, geradas com autorização expressa e com procedência preservada na documentação técnica. Origem e prompts estão em imagens-ilustrativas.md. O controle funciona por mouse, toque e teclado, sem biblioteca adicional.
+src/components/layout/header/header.tsx controla o estado React do menu, os atributos de acessibilidade e o fechamento por Escape, link e clique externo. site-experience.tsx coordena efeitos GSAP, header fixo, link ativo e âncoras, solicitando fechamento do menu nas mudanças de modo. O processo usa ScrollTrigger; a galeria final tem loop CSS e pausa explícita. Há alternativas para movimento reduzido.
 
-src/components/layout/site-experience.tsx coordena as entradas, menu, cabeçalho e âncoras. GSAP/ScrollTrigger também controlam o processo. src/components/ui mantém os controles, ícones e mídias compartilhadas. src/content centraliza avaliações e cidades; src/config centraliza contato, origem, SEO, consentimento e redirecionamentos.
+src/config centraliza contato, origem pública, metadados, privacidade, medição e rotas. src/content mantém atendimento Joinville/Boehmerwald e avaliações atribuídas. src/styles/tokens.css define paleta e escala; tailwind-theme.css expõe os papéis necessários às utilidades tw:. site.css contém fundamentos compartilhados. Estilos editoriais e responsivos ficam junto às seções.
 
-src/components/analytics/consent.tsx coordena o aviso e a aplicação das preferências. consent-preferences.ts valida o registro local, sua validade e as categorias disponíveis; tracking-runtime.ts carrega somente integrações ativas e autorizadas. privacy-policy.tsx apresenta a política em diálogo nativo, acessível também pela âncora #privacidade, sem criar outra página. O responsável, contato, versão e prazo da preferência ficam em src/config/privacy.ts. O rodapé oferece acesso permanente à política e às preferências.
+O consentimento e a política permanecem em src/components/analytics. A política abre em diálogo nativo; a preferência é validada por versão, prazo e assinatura das integrações. Nada opcional é inicializado sem configuração e consentimento aplicável.
 
-README.md apresenta o projeto e aponta para operação, privacidade e reutilização. docs/assets contém apenas as capas da documentação, sem importação pela aplicação. LICENSE.md registra as condições de uso e remete à proposta contratual de reutilização; não é uma licença pública de código aberto.
+Inter e Courgette locais nas seções; Host Grotesk no hero e header. Licenças ficam junto às fontes. A assinatura do rodapé usa a logo completa da Clarideias Digitais da biblioteca local do proprietário. Não há imagens remotas na interface.
 
-Fontes Inter e Courgette locais e licenciadas, conforme pedido explícito. Tokens em src/styles/tokens.css, com aliases Tailwind tw: em tailwind-theme.css. Recursos locais são importados como módulos.
-
-A árvore completa está em ../estrutura-limpeza.txt. Os arquivos listados são os existentes após a limpeza; não há estrutura planejada pendente.
+A estrutura completa existente está em ../estrutura-limpeza.txt. Scripts de auditoria ficam em scripts; testes em tests/unit.

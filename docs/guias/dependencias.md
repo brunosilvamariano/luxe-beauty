@@ -1,4 +1,4 @@
-# Dependências Fritz
+# Dependências Nice / Luxe Beauty
 
 Versões fixadas em package.json e package-lock.json. Node.js 22.22.2 e npm 11.15.0.
 

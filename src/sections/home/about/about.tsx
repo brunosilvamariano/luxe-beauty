@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import circleCheck from '@/assets/icons/tabler/circle-check.svg';
-import aboutPortrait from '@/assets/images/pages/home/about-fritz/luxe-beauty-retrato-refinado.png';
+import aboutPortrait from '@/assets/images/pages/home/about/luxe-beauty-retrato-refinado.png';
 import WhatsAppIcon, { Profile } from '@/components/ui/icons';
 import { contact, whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();

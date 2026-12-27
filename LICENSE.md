@@ -4,13 +4,13 @@ Este repositório não concede uma licença pública de código aberto. A dispon
 
 ## Código e autorização de uso
 
-Os direitos sobre cada contribuição permanecem com seus respectivos titulares, conforme a legislação e os instrumentos contratuais aplicáveis. O uso da entrega pela Fritz segue o escopo contratado e as autorizações existentes.
+Os direitos sobre cada contribuição permanecem com seus respectivos titulares, conforme a legislação e os instrumentos contratuais aplicáveis. O uso da entrega pela Luxe Beauty segue o escopo contratado e as autorizações existentes.
 
 Bruno Mariano declara interesse em reservar a reutilização dos componentes genéricos de sua autoria. Essa reserva deve ser formalizada em contrato ou aditivo com o cliente, especialmente quanto a componentes preexistentes, componentes desenvolvidos na contratação e eventuais cessões. Este aviso não transfere direitos pertencentes a terceiros nem altera um contrato já celebrado.
 
-## Identidade e conteúdo da Fritz
+## Identidade e conteúdo da Luxe Beauty
 
-Marca, logotipos, fotografias, retratos, contatos, depoimentos, avaliações e conteúdo comercial da Fritz não estão liberados para utilização em projetos de outros clientes. Suas autorizações devem ser verificadas com os titulares. Não se deve apresentar avaliações ou imagens da Fritz como se fossem de outra empresa.
+Marca, logotipos, fotografias, retratos, contatos, depoimentos, avaliações e conteúdo comercial da Luxe Beauty não estão liberados para utilização em projetos de outros clientes. Suas autorizações devem ser verificadas com os titulares. Não se deve apresentar avaliações ou imagens da Luxe Beauty como se fossem de outra empresa.
 
 ## Componentes de terceiros
 

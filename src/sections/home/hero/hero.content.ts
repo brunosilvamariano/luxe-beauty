@@ -12,7 +12,7 @@ export const heroContent = {
   photos: [
     {
       image: fifthWork,
-      alt: 'Close de cílios e sobrancelhas da quinta fotografia enviada',
+      alt: 'Detalhe de cílios e sobrancelhas em ângulo lateral',
     },
     {
       image: lashes,

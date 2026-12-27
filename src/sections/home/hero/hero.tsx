@@ -24,6 +24,8 @@ export function Hero() {
           <a
             className="luxe-hero-booking booking-cta tw:inline-flex tw:items-center tw:justify-center"
             href={luxeBeautyBookingUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             {heroContent.cta}
             <span>
@@ -34,7 +36,13 @@ export function Hero() {
         <nav className="luxe-hero-side" aria-label="Acesso rápido">
           <div className="luxe-vertical luxe-vertical-links tw:flex">
             <a href="#servicos">Serviços /</a>
-            <a href={luxeBeautyBookingUrl()}>Agendar /</a>
+            <a
+              href={luxeBeautyBookingUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Agendar /
+            </a>
           </div>
         </nav>
       </div>

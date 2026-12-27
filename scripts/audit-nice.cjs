@@ -8,20 +8,20 @@ async function audit() {
     'inicio',
     'servicos',
     'sobre',
-    'conexoes',
+    'localizacao',
     'como-funciona',
-    'antes-e-depois',
     'avaliacoes',
     'duvidas',
     'contato',
   ]) {
     assert.ok(html.includes(`id="${id}"`), `Seção ausente: ${id}`);
   }
-  assert.match(html, /5547999051278/);
-  assert.match(html, /higienizacaofritz/);
+  assert.match(html, /5547988371308/);
+  assert.match(html, /Luxe Beauty/);
+  assert.match(html, /Boehmerwald/);
   assert.doesNotMatch(
     html,
-    /psi\.flaviaoliveira|99632.?2523|CRP 12|Traço|Ariyana/,
+    /higieniza|impermeabiliza|estofado|gerad[oa] por (?:IA|inteligência artificial)|criad[oa] por (?:IA|inteligência artificial)/i,
   );
   assert.equal((html.match(/<h1\b/g) || []).length, 1, 'H1 único');
   assert.equal(
@@ -55,8 +55,28 @@ async function audit() {
   assert.ok(canonical, 'Canonical presente');
   const canonicalUrl = new URL(canonical.match(/href="([^"]+)"/)[1]);
   assert.equal(canonicalUrl.protocol, 'https:');
+  assert.equal(
+    canonicalUrl.origin,
+    new URL(process.env.SITE_URL || 'https://luxebeauty-bice.vercel.app')
+      .origin,
+  );
   assert.equal(canonicalUrl.pathname, '/');
-  assert.ok(meta('description').length > 0);
+  assert.match(meta('description'), /Joinville/);
+  assert.match(meta('keywords'), /Boehmerwald/);
+  for (const tag of html.match(/<a\b[^>]*>/g) || []) {
+    if (/href="https?:\/\//.test(tag)) {
+      assert.match(
+        tag,
+        /target="_blank"/,
+        `Destino externo deve abrir em nova aba: ${tag}`,
+      );
+      assert.match(
+        tag,
+        /rel="[^"]*noopener[^"]*noreferrer[^"]*"/,
+        'Destino externo precisa de proteção rel',
+      );
+    }
+  }
   assert.equal(meta('og:locale'), 'pt_BR');
   assert.equal(meta('og:type'), 'website');
   assert.equal(meta('twitter:card'), 'summary_large_image');
@@ -72,17 +92,24 @@ async function audit() {
     ),
     (match) => JSON.parse(match[1]),
   ).flatMap((item) => item['@graph'] || [item]);
-  const business = graph.find((item) => item['@type'] === 'LocalBusiness');
+  const business = graph.find((item) => item['@type'] === 'BeautySalon');
   const website = graph.find((item) => item['@type'] === 'WebSite');
   const webPage = graph.find((item) => item['@type'] === 'WebPage');
   assert.ok(business && website && webPage, 'Entidades estruturadas presentes');
   assert.equal(business.image, social);
+  assert.equal(business.telephone, '+5547988371308');
+  assert.equal(business.address.addressLocality, 'Joinville');
+  assert.match(business.address.streetAddress, /Boehmerwald/);
+  assert.deepEqual(
+    business.areaServed.map((area) => area.name),
+    ['Joinville', 'Boehmerwald'],
+  );
   assert.equal(webPage.primaryImageOfPage.url, social);
   assert.equal(webPage.mainEntity['@id'], business['@id']);
   assert.equal(webPage.isPartOf['@id'], website['@id']);
   const asset = await fetch(new URL(new URL(social).pathname, base));
   assert.equal(asset.status, 200, 'Imagem de compartilhamento acessível');
-  assert.match(asset.headers.get('content-type'), /image\/jpeg/);
+  assert.match(asset.headers.get('content-type'), /image\/png/);
   const redirect = await fetch(`${base}/servicos`, { redirect: 'manual' });
   assert.equal(redirect.status, 308);
   assert.equal(redirect.headers.get('location'), '/#servicos');
@@ -99,7 +126,7 @@ async function audit() {
     'Sitemap informado no robots',
   );
   console.log(
-    'Fritz: seções, H1, alt, IDs/ARIA, canonical, metatags, imagem, JSON-LD, redirecionamento e sitemap verificados.',
+    'Nice / Luxe Beauty: seções, H1, alt, IDs/ARIA, canonical, metatags, imagem, JSON-LD, redirecionamento e sitemap verificados.',
   );
 }
 audit().catch((error) => {

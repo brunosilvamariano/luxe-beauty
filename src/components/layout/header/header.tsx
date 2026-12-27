@@ -77,6 +77,8 @@ export function Header() {
         <a
           className="luxe-header-contact"
           href={luxeBeautyBookingUrl()}
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label={`Agendar com a Janice pelo WhatsApp: ${contact.whatsappDisplay}`}
         >
           <Phone size={20} />
@@ -113,6 +115,8 @@ export function Header() {
           <a
             className="luxe-menu-booking"
             href={luxeBeautyBookingUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
             onClick={closeMenu}
           >
             Agendar horário<span aria-hidden="true">↗</span>

@@ -52,11 +52,11 @@ export function ConsentManager() {
         window.location.reload();
       }
     };
-    window.addEventListener('fritz:privacy', show);
+    window.addEventListener('luxe-beauty:privacy', show);
     window.addEventListener('storage', sync);
     document.addEventListener('click', trackContact);
     return () => {
-      window.removeEventListener('fritz:privacy', show);
+      window.removeEventListener('luxe-beauty:privacy', show);
       window.removeEventListener('storage', sync);
       document.removeEventListener('click', trackContact);
     };
@@ -189,7 +189,7 @@ export function PrivacyPreferences() {
     <button
       className="privacy-preferences"
       type="button"
-      onClick={() => window.dispatchEvent(new Event('fritz:privacy'))}
+      onClick={() => window.dispatchEvent(new Event('luxe-beauty:privacy'))}
     >
       Preferências de cookies
     </button>
