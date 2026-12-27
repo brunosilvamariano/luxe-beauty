@@ -2,8 +2,11 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  display: grid;
+  align-items: center;
+  min-height: 104px;
   border-radius: clamp(24px, 3vw, 40px) clamp(24px, 3vw, 40px) 0 0;
-  padding-block: 26px 28px;
+  padding: 28px 66px 28px 0;
   color: var(--paper);
   background:
     radial-gradient(
@@ -14,15 +17,8 @@
     radial-gradient(ellipse at 55% 100%, var(--brand), transparent 70%),
     var(--brand-deep);
 }
-.signature-label {
-  margin: 0 20px 20px;
-  text-align: center;
-  font-size: var(--type-small);
-  font-weight: var(--weight-action);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
 .signature-services {
+  min-width: 0;
   overflow: hidden;
   mask-image: linear-gradient(90deg, transparent, #000 5% 95%, transparent);
 }
@@ -36,14 +32,15 @@
 .signature-services .loop-item {
   display: inline-flex;
   align-items: center;
-  gap: 28px;
-  padding-right: 28px;
+  gap: 20px;
+  padding-right: 40px;
   white-space: nowrap;
   font-size: var(--type-marquee);
   font-weight: var(--weight-action);
+  line-height: 1.4;
 }
-.signature-services .loop-wave {
-  opacity: 0.65;
+.signature-services .loop-service-icon {
+  color: var(--champagne-200);
 }
 .signature-marquee:is(:hover, :focus-within) .loop-track,
 .signature-marquee:has(.marquee-pause:checked) .loop-track {
@@ -51,18 +48,18 @@
 }
 .marquee-control {
   position: absolute;
-  top: 22px;
-  right: 18px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
+  z-index: 1;
+  top: 50%;
+  right: 14px;
+  display: grid;
+  place-items: center;
   margin: 0;
-  width: 28px;
-  height: 28px;
+  width: 40px;
+  height: 40px;
   border: 1px solid color-mix(in srgb, var(--paper) 35%, transparent);
   border-radius: 50%;
-  font-size: var(--type-small);
+  background: color-mix(in srgb, var(--brand-deep) 40%, transparent);
+  transform: translateY(-50%);
   cursor: pointer;
 }
 .marquee-pause {
@@ -80,10 +77,25 @@
 .marquee-control:has(:checked) {
   background: var(--brand-soft);
 }
+.marquee-control .marquee-play-icon,
+.marquee-control:has(:checked) .marquee-pause-icon {
+  display: none;
+}
+.marquee-control:has(:checked) .marquee-play-icon {
+  display: block;
+}
 @media (width <= 767px) {
-  .signature-label {
-    margin-inline: 16px 54px;
-    font-size: 12px;
+  .signature-marquee {
+    min-height: 96px;
+    padding-block: 24px;
+  }
+  .signature-services .loop-item {
+    gap: 16px;
+    padding-right: 28px;
+  }
+  .signature-services .loop-service-icon {
+    width: 22px;
+    height: 22px;
   }
 }
 @keyframes signature-loop {
@@ -92,6 +104,9 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .signature-marquee {
+    padding-inline: 20px;
+  }
   .signature-services .loop-track {
     animation: none;
     width: 100%;
@@ -117,20 +132,5 @@
   }
   .signature-services {
     mask-image: none;
-  }
-}
-
-#conexoes.signature-marquee {
-  min-height: 103px;
-  padding-block: 16px;
-}
-.signature-label {
-  margin-bottom: 12px;
-}
-@media (width <= 767px) {
-  #conexoes .signature-label {
-    font-size: 12px;
-    white-space: nowrap;
-    letter-spacing: 0.02em;
   }
 }

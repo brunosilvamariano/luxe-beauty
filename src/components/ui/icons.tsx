@@ -26,6 +26,8 @@ import {
   Images as LucideImages,
   ZoomIn as LucideZoomIn,
   X as LucideX,
+  Pause as LucidePause,
+  Play as LucidePlay,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -70,6 +72,8 @@ export const CircleCheck = /* @__PURE__ */ linearIcon(LucideCircleCheck);
 export const Images = /* @__PURE__ */ linearIcon(LucideImages);
 export const ZoomIn = /* @__PURE__ */ linearIcon(LucideZoomIn);
 export const X = /* @__PURE__ */ linearIcon(LucideX);
+export const Pause = /* @__PURE__ */ linearIcon(LucidePause);
+export const Play = /* @__PURE__ */ linearIcon(LucidePlay);
 
 export default function WhatsAppIcon({ size = 20, ...props }: IconProps) {
   return (

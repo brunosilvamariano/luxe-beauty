@@ -90,6 +90,7 @@ src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal-preview.png
 src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal.svg
 src/assets/images/shared/luxe-beauty/luxe-beauty-preview.png
 src/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg
+src/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg
 src/assets/images/shared/luxe-beauty/social-share.png
 src/components/analytics/consent-preferences.ts
 src/components/analytics/consent.css

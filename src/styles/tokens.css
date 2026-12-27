@@ -78,7 +78,7 @@
   --type-section: clamp(2.25rem, 1.8rem + 1.7vw, 3.5rem);
   --type-card: clamp(1.5rem, 1.35rem + 0.5vw, 1.875rem);
   --type-question: clamp(1rem, 0.97rem + 0.15vw, 1.125rem);
-  --type-marquee: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
+  --type-marquee: clamp(1.125rem, 1rem + 0.625vw, 1.5rem);
   --weight-body: 400;
   --weight-heading: 600;
   --weight-action: 600;

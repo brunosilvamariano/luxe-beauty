@@ -1,9 +1,23 @@
 const assert = require('node:assert/strict');
+const sharp = require('sharp');
 const base = (process.argv[2] || 'http://localhost:3000').replace(/\/+$/, '');
 async function audit() {
   const page = await fetch(base);
   assert.equal(page.status, 200);
   const html = await page.text();
+  const headEnd = html.indexOf('</head>');
+  assert.ok(headEnd > 0, 'HEAD presente no HTML inicial');
+  const head = html.slice(0, headEnd);
+  assert.ok(
+    Buffer.byteLength(head) < 300000,
+    'HEAD dentro dos primeiros 300 KB',
+  );
+  for (const property of ['og:title', 'og:description', 'og:url', 'og:image']) {
+    assert.ok(
+      head.includes(`property="${property}"`),
+      `${property} presente no HEAD`,
+    );
+  }
   for (const id of [
     'inicio',
     'servicos',
@@ -110,20 +124,13 @@ async function audit() {
   assert.equal(webPage.isPartOf['@id'], website['@id']);
   const asset = await fetch(new URL(new URL(social).pathname, base));
   assert.equal(asset.status, 200, 'Imagem de compartilhamento acessível');
-  assert.match(asset.headers.get('content-type'), /image\/png/);
+  assert.match(asset.headers.get('content-type'), /image\/jpeg/);
   const imageBytes = Buffer.from(await asset.arrayBuffer());
-  assert.ok(imageBytes.length < 5 * 1024 * 1024, 'Capa abaixo de 5 MB');
-  assert.equal(imageBytes.subarray(1, 4).toString(), 'PNG');
-  assert.equal(
-    imageBytes.readUInt32BE(16),
-    socialWidth,
-    'Largura real da capa',
-  );
-  assert.equal(
-    imageBytes.readUInt32BE(20),
-    socialHeight,
-    'Altura real da capa',
-  );
+  assert.ok(imageBytes.length < 600000, 'Capa abaixo de 600 KB para WhatsApp');
+  const imageMetadata = await sharp(imageBytes).metadata();
+  assert.equal(imageMetadata.format, 'jpeg');
+  assert.equal(imageMetadata.width, socialWidth, 'Largura real da capa');
+  assert.equal(imageMetadata.height, socialHeight, 'Altura real da capa');
   const redirect = await fetch(`${base}/servicos`, { redirect: 'manual' });
   assert.equal(redirect.status, 308);
   assert.equal(redirect.headers.get('location'), '/#servicos');

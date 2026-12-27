@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
+import socialImage from '@/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg';
 import { site } from './site';
 
 const shareImage = {
@@ -7,7 +7,7 @@ const shareImage = {
   width: socialImage.width,
   height: socialImage.height,
   alt: 'Luxe Beauty — Seu olhar e sua beleza em cada detalhe.',
-  type: 'image/png',
+  type: 'image/jpeg',
 };
 
 export const siteMetadata: Metadata = {

@@ -1,12 +1,15 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
+import { Eye, ScanFace, Feather } from './icons';
+
+const itemIcons = { lashes: Eye, brows: ScanFace, wax: Feather };
 
 export default function LoopMarquee({
   items,
   className,
   decorative = false,
 }: {
-  items: string[];
+  items: readonly { label: string; icon: keyof typeof itemIcons }[];
   className: string;
   decorative?: boolean;
 }) {
@@ -50,27 +53,15 @@ export default function LoopMarquee({
                   key={copy}
                   aria-hidden={copy !== 'copy-0' || undefined}
                 >
-                  {items.map((item) => (
-                    <span className="loop-item" key={item}>
-                      <svg
-                        className="loop-wave"
-                        viewBox="0 0 32 12"
-                        width="26"
-                        height="12"
-                        aria-hidden="true"
-                        focusable="false"
-                      >
-                        <path
-                          d="M1 6C5-1 11-1 16 6S27 13 31 6"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.6"
-                          strokeLinecap="round"
-                        />
-                      </svg>
-                      {item}
-                    </span>
-                  ))}
+                  {items.map(({ label, icon }) => {
+                    const Icon = itemIcons[icon];
+                    return (
+                      <span className="loop-item" key={label}>
+                        <Icon className="loop-service-icon" size={25} />
+                        {label}
+                      </span>
+                    );
+                  })}
                 </div>
               ),
             )}

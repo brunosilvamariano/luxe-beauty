@@ -579,12 +579,11 @@
 }
 
 #sobre .about-panel {
-  background:
-    radial-gradient(ellipse at 20% 20%, var(--surface-card), transparent 80%),
-    linear-gradient(150deg, var(--paper), var(--champagne-100));
-  border-color: color-mix(in srgb, var(--surface-card) 72%, transparent);
-  box-shadow: 0 30px 65px -42px
-    color-mix(in srgb, var(--brand-deep) 32%, transparent);
+  background: var(--white);
+  border-color: var(--line);
+  box-shadow:
+    0 28px 54px -28px color-mix(in srgb, var(--brand) 22%, transparent),
+    0 8px 24px -18px color-mix(in srgb, var(--brand-deep) 16%, transparent);
 }
 #sobre .about-squiggle {
   stroke: var(--brand);

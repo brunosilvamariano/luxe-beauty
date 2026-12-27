@@ -1,7 +1,7 @@
 import { serviceCatalog } from '@/sections/home/services/services.content';
 import { site } from '@/config/site';
 import { contact } from '@/config/contact';
-import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
+import socialImage from '@/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg';
 import logo from '@/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg';
 import { googleReviews } from '@/content/google-reviews';
 import { serviceAreas } from '@/content/service-areas';

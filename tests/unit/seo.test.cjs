@@ -10,7 +10,9 @@ const metadata = (env = {}, site = siteModule) =>
     globals: { process: { env } },
     modules: {
       './site': site,
-      '@/assets/images/shared/luxe-beauty/social-share.png': { default: image },
+      '@/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg': {
+        default: image,
+      },
     },
   }).siteMetadata;
 

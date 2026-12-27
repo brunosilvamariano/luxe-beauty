@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { routes } from '@/config/routes';
 import { site } from '@/config/site';
-import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
+import socialImage from '@/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!site.indexable) return [];

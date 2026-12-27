@@ -1,4 +1,5 @@
 import LoopMarquee from '@/components/ui/loop-marquee';
+import { Pause, Play } from '@/components/ui/icons';
 import { serviceCatalog } from '@/sections/home/services/services.content';
 import './service-marquee.css';
 
@@ -9,17 +10,22 @@ export function ServiceMarquee() {
       className="signature-marquee"
       aria-label="Serviços da Luxe Beauty"
     >
-      <p className="signature-label">Luxe Beauty · Nossos serviços</p>
-      <LoopMarquee items={[...serviceCatalog]} className="signature-services" />
+      <LoopMarquee
+        items={[
+          { label: serviceCatalog[0], icon: 'lashes' },
+          { label: serviceCatalog[1], icon: 'brows' },
+          { label: serviceCatalog[2], icon: 'wax' },
+        ]}
+        className="signature-services"
+      />
       <label className="marquee-control" title="Pausar movimento">
         <input
           className="marquee-pause"
           type="checkbox"
           aria-label="Pausar movimento"
         />
-        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
-          <path d="M3 2v8M9 2v8" stroke="currentColor" strokeWidth="2" />
-        </svg>
+        <Pause size={16} className="marquee-pause-icon" />
+        <Play size={16} className="marquee-play-icon" />
       </label>
     </section>
   );
