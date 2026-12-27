@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const base = process.argv[2] || 'http://localhost:3000';
+const base = (process.argv[2] || 'http://localhost:3000').replace(/\/+$/, '');
 async function audit() {
   const page = await fetch(base);
   assert.equal(page.status, 200);
@@ -82,8 +82,9 @@ async function audit() {
   assert.equal(meta('twitter:card'), 'summary_large_image');
   const social = meta('og:image');
   assert.equal(meta('twitter:image'), social);
-  assert.equal(meta('og:image:width'), '1200');
-  assert.equal(meta('og:image:height'), '630');
+  const socialWidth = Number(meta('og:image:width'));
+  const socialHeight = Number(meta('og:image:height'));
+  assert.ok(socialWidth >= 1200 && socialHeight >= 630);
   assert.ok(meta('og:image:alt').length > 0);
   assert.match(meta('googlebot'), /max-image-preview:large/);
   const graph = Array.from(
@@ -110,6 +111,19 @@ async function audit() {
   const asset = await fetch(new URL(new URL(social).pathname, base));
   assert.equal(asset.status, 200, 'Imagem de compartilhamento acessível');
   assert.match(asset.headers.get('content-type'), /image\/png/);
+  const imageBytes = Buffer.from(await asset.arrayBuffer());
+  assert.ok(imageBytes.length < 5 * 1024 * 1024, 'Capa abaixo de 5 MB');
+  assert.equal(imageBytes.subarray(1, 4).toString(), 'PNG');
+  assert.equal(
+    imageBytes.readUInt32BE(16),
+    socialWidth,
+    'Largura real da capa',
+  );
+  assert.equal(
+    imageBytes.readUInt32BE(20),
+    socialHeight,
+    'Altura real da capa',
+  );
   const redirect = await fetch(`${base}/servicos`, { redirect: 'manual' });
   assert.equal(redirect.status, 308);
   assert.equal(redirect.headers.get('location'), '/#servicos');

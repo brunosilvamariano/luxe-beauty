@@ -6,7 +6,7 @@ const shareImage = {
   url: socialImage.src,
   width: socialImage.width,
   height: socialImage.height,
-  alt: 'Luxe Beauty — Cílios, sobrancelhas e epilação com Janice',
+  alt: 'Luxe Beauty — Seu olhar e sua beleza em cada detalhe.',
   type: 'image/png',
 };
 
