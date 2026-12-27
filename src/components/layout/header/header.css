@@ -1,4 +1,5 @@
 .luxe-header {
+  --docked-header-height: 72px;
   position: relative;
   z-index: var(--z-header);
   width: 100%;
@@ -150,20 +151,53 @@
     padding: 20px 23px;
   }
 }
-.luxe-docked-nav {
+.luxe-docked-nav,
+.luxe-header-contact {
   display: none;
+}
+.luxe-header.is-docked .luxe-header-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 7px 14px;
+  border-radius: 14px;
+  background: var(--brand);
+  color: var(--white);
+  font-size: var(--type-small);
+  line-height: 1.3;
+  white-space: nowrap;
+  transition: background 0.2s;
+}
+.luxe-header-contact-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.luxe-header-contact svg {
+  flex-shrink: 0;
+}
+.luxe-header-contact-label {
+  font-size: 0.6875rem;
+}
+.luxe-header-contact strong {
+  font-weight: var(--weight-action);
+}
+.luxe-header.is-docked .luxe-header-contact:hover {
+  background: var(--brand-hover);
 }
 .luxe-header.is-docked .luxe-header-inner {
   position: fixed;
-  top: 12px;
+  top: 0;
   left: var(--header-rail-start, 30px);
   right: var(--header-rail-end, 30px);
   width: auto;
-  min-height: 72px;
+  min-height: var(--docked-header-height);
   margin: 0;
   padding: 12px 18px;
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 0 0 18px 18px;
   background: color-mix(in srgb, var(--paper) 94%, transparent);
   backdrop-filter: blur(16px);
   box-shadow: 0 14px 34px -24px
@@ -182,8 +216,8 @@
   .luxe-header.is-docked .luxe-docked-nav {
     display: flex;
     align-items: center;
-    gap: clamp(14px, 1.5vw, 28px);
-    margin-left: 24px;
+    gap: clamp(12px, 1.1vw, 20px);
+    margin-inline: 16px;
   }
   .luxe-docked-nav a {
     display: inline-flex;
@@ -208,9 +242,24 @@
   }
 }
 @media (max-width: 599px) {
+  .luxe-header {
+    --docked-header-height: 112px;
+  }
   .luxe-header.is-docked .luxe-header-inner {
-    min-height: 64px;
-    padding: 12px 16px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    padding: 10px 16px;
+  }
+  .luxe-header.is-docked .luxe-header-contact {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .luxe-header-contact-label {
+    font-size: 0.625rem;
+  }
+  .luxe-header-contact strong {
+    font-size: 0.8125rem;
   }
 }
 @keyframes luxe-header-dock-in {

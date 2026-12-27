@@ -76,6 +76,30 @@ export function Star(props: IconProps) {
     </Icon>
   );
 }
+export function Phone(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <path d="m8 3 2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v3a2 2 0 0 1-2 2C9.6 21 3 14.4 3 5a2 2 0 0 1 2-2h3Z" />
+    </Icon>
+  );
+}
+export function Profile(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="9" r="3" />
+      <path d="M6.5 19a5.5 5.5 0 0 1 11 0" />
+    </Icon>
+  );
+}
+export function CalendarCheck(props: IconProps) {
+  return (
+    <Icon {...props}>
+      <rect x="3" y="5" width="18" height="16" rx="4" />
+      <path d="M8 3v4m8-4v4M3 11h18m-13 5 3 3 5-5" />
+    </Icon>
+  );
+}
 export default function WhatsAppIcon({ size = 20, ...props }: IconProps) {
   return (
     <svg

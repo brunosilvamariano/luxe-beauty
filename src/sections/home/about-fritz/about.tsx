@@ -1,8 +1,7 @@
 import Image from 'next/image';
-import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
 import circleCheck from '@/assets/icons/tabler/circle-check.svg';
 import aboutPortrait from '@/assets/images/pages/home/about-fritz/luxe-beauty-retrato-refinado.png';
-import WhatsAppIcon from '@/components/ui/icons';
+import WhatsAppIcon, { Profile } from '@/components/ui/icons';
 import { contact, whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();
 
@@ -107,14 +106,7 @@ export function About() {
       </div>
       <div className="about-copy" data-reveal>
         <p className="eyebrow">
-          <Image
-            src={beautyIcon}
-            width={24}
-            height={24}
-            alt=""
-            aria-hidden="true"
-            className="about-beauty-icon"
-          />
+          <Profile size={22} className="about-label-icon" />
           SOBRE A LUXE BEAUTY
         </p>
         <h2 id="about-title">

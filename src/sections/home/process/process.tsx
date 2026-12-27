@@ -1,11 +1,9 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import Image from 'next/image';
-import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import WhatsAppIcon from '@/components/ui/icons';
+import WhatsAppIcon, { CalendarCheck } from '@/components/ui/icons';
 
 import { processSteps } from '@/sections/home/process/process.content';
 const steps = processSteps.map((step) => ({
@@ -200,14 +198,7 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
       <div className="process-heading">
         <div data-reveal>
           <p className="eyebrow">
-            <Image
-              src={beautyIcon}
-              width={24}
-              height={24}
-              alt=""
-              aria-hidden="true"
-              className="process-beauty-icon"
-            />
+            <CalendarCheck size={22} className="process-label-icon" />
             COMO FUNCIONA
           </p>
           <h2 id="process-title">

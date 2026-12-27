@@ -22,6 +22,11 @@ export function navigateAnchor(
   const header = document.querySelector<HTMLElement>('.header');
   const offset = Math.max(
     header?.offsetHeight || 0,
+    (header
+      ? Number.parseFloat(
+          getComputedStyle(header).getPropertyValue('--docked-header-height'),
+        ) || 0
+      : 0) + 16,
     (header?.querySelector('.header-status')?.getBoundingClientRect().bottom ||
       0) + 8,
   );

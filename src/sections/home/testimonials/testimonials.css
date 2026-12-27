@@ -1001,18 +1001,12 @@
 
 #avaliacoes .review-note {
   color: var(--ink);
-  background: linear-gradient(150deg, #fff 40%, var(--champagne-50));
-  border-color: #fff;
+  background: var(--surface-review-card);
+  border-color: var(--line);
   box-shadow:
     0 24px 34px -27px
       color-mix(in srgb, var(--champagne-900) 32.16%, transparent),
     0 3px 9px -6px color-mix(in srgb, var(--champagne-900) 12.55%, transparent);
-}
-#avaliacoes .review-note:nth-child(3n + 2) {
-  background: linear-gradient(150deg, #fff 40%, var(--champagne-50));
-}
-#avaliacoes .review-note:nth-child(3n) {
-  background: linear-gradient(150deg, #fff 40%, var(--champagne-100));
 }
 #avaliacoes .review-note-header,
 #avaliacoes .review-note-source {

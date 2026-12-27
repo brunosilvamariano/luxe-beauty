@@ -14,9 +14,9 @@
 .site-shell #como-funciona .eyebrow::before {
   content: none;
 }
-.process-beauty-icon {
+.process-label-icon {
   flex-shrink: 0;
-  filter: brightness(0.35);
+  color: var(--brand);
 }
 .process-heading {
   display: grid;

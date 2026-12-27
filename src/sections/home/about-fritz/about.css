@@ -465,9 +465,9 @@
 .site-shell #sobre .eyebrow::before {
   content: none;
 }
-.about-beauty-icon {
+.about-label-icon {
   flex-shrink: 0;
-  filter: brightness(0.35);
+  color: var(--brand);
 }
 .about:before {
   background: linear-gradient(var(--champagne-100), transparent);

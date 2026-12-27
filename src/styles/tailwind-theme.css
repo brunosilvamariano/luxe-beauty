@@ -13,5 +13,6 @@
   --color-surface-soft: var(--surface-soft);
   --color-surface-about: var(--surface-about);
   --color-surface-card: var(--surface-card);
+  --color-surface-review-card: var(--surface-review-card);
   --font-sans: var(--font-body), Arial, sans-serif;
 }

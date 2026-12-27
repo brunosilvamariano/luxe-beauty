@@ -1,6 +1,7 @@
 import { Brand } from '@/components/layout/header/brand';
 import { hostGrotesk } from '@/styles/fonts';
-import { luxeBeautyBookingUrl } from '@/config/contact';
+import { contact, luxeBeautyBookingUrl } from '@/config/contact';
+import { Phone } from '@/components/ui/icons';
 import './header.css';
 
 const navigation = [
@@ -27,6 +28,17 @@ export function Header() {
               </a>
             ))}
         </nav>
+        <a
+          className="luxe-header-contact"
+          href={luxeBeautyBookingUrl()}
+          aria-label={`Agendar com a Janice pelo WhatsApp: ${contact.whatsappDisplay}`}
+        >
+          <Phone size={20} />
+          <span className="luxe-header-contact-copy">
+            <span className="luxe-header-contact-label">Agendar horário</span>
+            <strong>{contact.whatsappDisplay}</strong>
+          </span>
+        </a>
         <button
           type="button"
           className="menu-toggle luxe-menu-toggle"
