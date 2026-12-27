@@ -1,3 +1,105 @@
+# WhatsApp clicável na resposta de agendamento
+
+Na pergunta Como agendar com a Janice?, transformar somente a palavra WhatsApp da resposta existente em link para o contato confirmado. Abrir novaaba noopener noreferrer, destaque vinho/sublinhado e foco visível. Não envolver a resposta ou o card em link, nem mudar textos, estrutura do accordion, outras respostas ou layout. Verificar que essa resposta contém somente um link com o texto WhatsApp.
+
+# Faixa editorial de serviços e FAQ da Janice
+
+Substituir a faixa de cidades do Fritz por apresentação editorial dos3serviços confirmados LuxeBeauty, com ícones existentes de biblioteca, vinho/pérola e tipografia atual. Sem cidades de atendimento não confirmadas, texto rolante duplicado ou alegações inventadas. Preservar o identificador #conexoes e os links internos. FAQ factual daJanice sobre serviços,agendamento,endereço,efeitos/valores/cuidados a consultar diretamente; não informar preços,durações,políticas ou orientações médicas não fornecidas. Substituir só os textos do processo ainda ligados à limpeza e retirar da composição a comparação de sofá sem apagar arquivos, pois não há antes/depois real estético. Corrigir âncoraantiga/sitemaprelacionados. Nenhuma mudança de arquitetura ou dependência. Conferir desktopmobile, accordion, links e ausência de conteúdo Fritz nofluxoativo.
+
+# Contato, rodapé e progresso das avaliações
+
+Atualizar contato e rodapé para Luxe Beauty/Janice, removendo imagens e textos Fritz nessas áreas. Preservar identidade rosa antigo/vinho/pérola e a composição atual. Usar três fotos reais dos trabalhos já enviadas no fundo do contato, com sobreposição vinho para legibilidade e paralaxe existente. Título curto em duas linhas, três serviços confirmados, WhatsApp5547988371308, Instagramluxebeauty_jv e endereço RuaAttílioVinotti81/Boehmerwald/JoinvilleSC89235-300 verificados noGoogle. Contatos, redes e mapa abrem novaaba. Rodapé com logo LuxeBeauty, palavra decorativa redimensionada para caber, créditoClarideias e controles de privacidade preservados. Ajustar somente identidade/contexto da política vinculada ao rodapé. Corrigir progresso do carrossel para contar7comentários reais e alcançar100% junto com o último card, emdesktopmobile. Verificar overflow, fotos, links e progresso, sem dados ou avaliações inventados.
+
+# Avaliações reais e favicon Luxe Beauty
+
+Pedido atual: favicon e comentários para a Luxe Beauty, com perfil Google e link de avaliação fornecidos pelo usuário. Perfil inspecionado em27/12/2026: Luxe Beauty, nota5,0,7 avaliações de5estrelas. Substituir integralmente as avaliações Fritz por7 entradas verificadas;6 têm texto e1 somente estrelas. Preservar nomes e textos como publicados, inclusive grafia, sem inventar ou atribuir depoimentos antigos à Janice. Avatares reais locais importados como módulos; links aos perfis públicos dos autores. Botão Avaliar a Luxe Beauty usa https://g.page/r/CaA-QUsjmDg7EAE/review e abre nova aba; GoogleMaps aponta ao CID4267327924287389344. Favicon, apple-icon, título e imagem social com símbolo Luxe Beauty. Atualizar dados estruturados relacionados, sem métricas falsas, domínio ou qualificações inventadas. Preservar layout e navegação do carrossel.
+
+# Direção escolhida: rosa antigo, vinho profundo e pérola
+
+Após rejeitar a direção verde/terrosa, o usuário escolheu explicitamente Rosa antigo, vinho profundo e pérola — elegante e feminino. Esta decisão substitui a direção botânica abaixo. Paleta: pérola #fffaf8, vinho #752e49 e profundo #421b2e, rosa antigo #bc8595, blush #edc4cf, About #f5e8ec. Sem verde na identidade. Manter a organização de superfícies, radiais delicados e borda orgânica; aplicar a família rosa/vinho a todos os tokens, logo e marcadores. Sem alterar layout ou conteúdo.
+
+# Nova direção cromática: atelier botânico
+
+Pedido explícito: pesquisar referências premium e refazer toda a paleta e divisões entre seções. Referências consultadas: Bellissima Beauty Salon, de Archana Kushwaha/Siteseva (https://dribbble.com/shots/27514164-Bellissima-Beauty-Salon-Luxury-Salon-Website-UI-Design-Moder), que combina sálvia e neutros quentes; Gem Media (https://www.gemmedia.com/blog/how-to-build-a-salon-website), que recomenda neutros suaves, respiro e contraste controlado para salões premium; Bamford Wellness Spa (https://www.bamford.com/wellness-spa-london), como referência de posicionamento de bem-estar. Adaptação própria, sem copiar identidade ou recursos externos.
+
+Paleta: marfim #fbfaf7, verde profundo #304d40, sálvia #e6ede3, rosa argila #e8d1c8, bronze #a78c65. Texto verde carvão #243b31; secundário #626b61. Tokens semânticos para superfície do About, fundos de apoio, painéis e iluminação radial. Manter os aliases existentes para compatibilidade com as seções ainda não convertidas.
+
+Ritmo de fundos: hero marfim com iluminação radial baixa atrás das fotos; serviços marfim limpo; About sálvia de ponta a ponta com uma borda orgânica preenchida na cor da seção e halo radial atrás do retrato; faixa intermediária verde profundo sem efeito metálico, textura ou sombra pesada; processo pedra clara; demais superfícies claras alternadas com radiais leves; contato verde profundo com halo sálvia discreto. Remover mistura bronze/ameixa e brilhos metálicos. Marca gráfica e ícones locais seguem a cor nova. Manter WhatsApp oficial reconhecível.
+
+Não alterar conteúdo, fontes, medidas das colunas, cards, fotografias, navegação ou animações. Nenhuma dependência nova. Conferir desktop1920 e390 mobile, contraste de texto/ações, cores da borda SVG e pseudo-elementos de largura total, ausência de faixas laterais e overflow. Registrar fontes da pesquisa na entrega.
+
+# Remoção das faixas laterais do About
+
+O fundo de largura total do About estava atrás do fundo principal por causa de isolation:auto herdado da cascata antiga. Isolar o contexto de empilhamento em #sobre para manter o pseudo-elemento de fundo visível até as bordas da tela. Não mudar largura do conteúdo, ondas, fotografia, tipografia ou espaçamentos. Conferir especialmente 1920px, onde a seção interna tem max-width1264px, e celular.
+
+# Correção da divisão ondulada do About
+
+O usuário esclareceu: a mudança de fundo é somente no About, e as ondas devem formar a divisão entre as seções, não faixas decorativas cruzadas. Restaurar exatamente o fundo anterior de Serviços. A cor fica exclusivamente no About: champagne-100, um marfim champagne sutil, para a borda ondulada ser perceptível sem alterar o fundo anterior de Serviços. Substituir as duas fitas por uma borda SVG preenchida com a cor do About, ancorada no limite inferior de Serviços, com duas curvas largas e altura clamp. Sem traços, transparências ou movimento. Preservar foto, textos, cards e espaçamentos.
+
+# Fundo contínuo e ondas entre Serviços e About
+
+Pedido: usar o mesmo fundo marfim do hero e retirar o traço divisor. Serviços passa a usar --paper, como hero e fundo principal do About. Remover separador linear e inserir SVG decorativo de duas faixas curvas suaves em champagne e rosa seco, com altura clamp e largura fluida. Ondas absolutas na transição, sem alterar a altura, o padding ou as dimensões dos conteúdos. Sem animação, ícones ou dependências adicionais. Conferir desktop e mobile, ausência de transbordamento e conteúdo livre das ondas.
+
+# Apresentação da Janice
+
+Nome confirmado pelo usuário: Janice. Atualizar H2 para Prazer, sou Janice., apresentar a profissional em primeira pessoa e ajustar alt/contato direto. Preservar a correção de largura do título, identidade Luxe Beauty e demais dados confirmados. Não acrescentar qualificações ou histórico não informado.
+
+# Título do About proporcional à coluna
+
+Correção solicitada: o texto novo quebra o H2 em quatro linhas em certas larguras desktop. Preservar largura das colunas e dos parágrafos. Evitar balanceamento artificial das linhas do título; em desktop usar a largura real da coluna como limite de escala (9cqi, limitado ao papel --type-section). Não alterar espaçamento, texto ou tamanho dos demais elementos. Conferir 1920px, 1024px e celular.
+
+# Conteúdo e contato da Luxe Beauty no About
+
+Atualizar somente o conteúdo visual do About para a marca e os três serviços confirmados, sem inventar nome pessoal, credenciais, tempo de experiência ou métricas. Instagram confirmado luxebeauty_jv e WhatsApp confirmado 5547988371308 na configuração compartilhada; migrar mensagens do WhatsApp à Luxe Beauty. Links do About abrem em nova aba com noopener noreferrer. Ícones de catálogo local para o rótulo e os valores; manter ícones sociais reconhecíveis, foto, layout e tipografia. Preservar demais textos da página nesta etapa.
+
+# Restauração sutil do retrato
+
+Pedido: melhorar rosto, imagem e cabelo sem perder os traços originais. Usar PNG branco como alvo e fotografia original como referência de identidade. Ferramenta integrada image_gen, correção conservadora de nitidez, exposição e definição dos fios, pele com textura e expressão natural. Preservar uniforme branco, composição e transparência. Salvar versão irmã e atualizar somente imagem do About. Não alterar layout ou textos; manter versões anteriores disponíveis.
+
+# Uniforme branco no retrato do About
+
+Trocar somente o uniforme rosa por branco, mantendo fundo transparente, enquadramento, rosto, cabelo, joias e braços. Edição pela ferramenta integrada image_gen; compor apenas a região rosa da roupa sobre a foto original para preservar as demais áreas. Salvar versão irmã e atualizar somente importação/alt do About. Preservar layout e textos.
+
+# Retrato real no About
+
+Substituir somente a fotografia do About pela imagem enviada em 27/12. Preparar transparência com a ferramenta integrada image_gen e aproveitar apenas o canal alfa sobre os pixels originais para preservar rosto, cabelo, roupa e textura da fotografia real. Cortar a base acima da marca da câmera, sem reconstruir partes da pessoa. Salvar PNG local e importar no componente da seção. Preservar composição, tipografia e demais conteúdos nesta etapa. Conferir foto e transparência no desktop e celular.
+
+# Paleta acolhedora e botões contemporâneos
+
+Pedido autorizado: melhorar a paleta global e modernizar os botões de agendamento dos serviços. Direção: marfim quente, ameixa profundo, champagne desaturado, rosa seco e sálvia suave. Preservar dimensões, espaços, tipografia, fotos, marcadores e linha vertical dos cards. Botões com cantos de 16px, superfície ameixa, sombra sutil e apoio champagne para o WhatsApp; hover com revelação suave e foco visível. Ajustar as cores fixas da logo horizontal e do Circle Check à paleta. Sem dependências. Conferir contraste, desktop e mobile; respeitar movimento reduzido.
+
+# Troca exclusiva dos pontinhos por ícones de biblioteca
+
+Substituir apenas os nove pontinhos por Circle Check original da biblioteca Tabler, com licença MIT já presente em src/assets/icons/tabler. Ícone local de 15px ocupa o mesmo espaço visual do ponto com halo, posicionado absolutamente sem afetar medidas, linha vertical, tipografia, padding ou gap dos cards. Comparar as dimensões antes e depois. Nenhuma outra alteração visual.
+
+# Restauração dos marcadores originais
+
+O usuário pediu que a lista de informações voltasse ao visual anterior. Restaurar pontinhos com halo e linha vertical de conexão, removendo as divisórias horizontais. Preservar textos, pesos, espaçamentos, fotografias e ícones de catálogo dos cards.
+
+# Correção estrita do layout dos cards
+
+Restaurar o formato original das fotos, com cantos superiores de 26px e base reta, e o padding original de 24–30px do corpo, incluindo a exceção de 20px em telas estreitas. Manter somente a retirada da borda e do fundo do card. Preservar divisórias finas já solicitadas. Remover desenhos próprios e incorporar SVGs originais do catálogo IconOven: false-lashes, eyebrow e waxing-strip, obtidos via Iconify, com licença MIT e procedência locais. Não instalar dependências ou carregar ícones por CDN na aplicação. Preservar demais seções e tipografia já corrigida.
+
+# Cards de serviços sem moldura
+
+Pedido atual: preservar fotografias, retirar bordas e painéis claros dos cards e trocar marcadores pontilhados por divisórias finas champagne. Substituir números por desenhos SVG exclusivos dos serviços: linha de cílios, arco de sobrancelha com fios e espátula de cera. Ícones com traço consistente e suporte translúcido discreto. Limitar Host Grotesk à primeira linha do H2; restaurar segunda linha cursiva, títulos dos cards e peso regular das descrições. Preservar destaque da marca no texto de apoio em duas linhas. Sem dependências ou mudanças de arquitetura. Verificar desktop e mobile.
+
+# Tipografia e hierarquia dos serviços
+
+Trocar o ícone de limpeza por brilho vetorial em tom espresso/champagne. Aplicar Host Grotesk, a fonte do hero, aos títulos da seção e dos cards, sem itálico ou corte decorativo. Texto de apoio em duas linhas curtas, com Luxe Beauty em negrito. Destacar também a informação principal de cada card. Preservar fotos, layout, navegação e efeitos; conferir desktop e mobile sem transbordamento.
+
+# Serviços com resultados finalizados
+
+O usuário pediu mostrar resultados finais para chamar atenção. Usar as fotos reais de cílios e sobrancelhas já fornecidas. Refazer a cena de epilação para mostrar apenas pernas sem pelos aparentes, sem instrumentos, mão ou procedimento em andamento. Alinhar títulos, descrições curtas, catálogo e contato dos cards aos três serviços confirmados. Não atribuir a imagem de epilação a atendimento real da Luxe Beauty. Nenhuma indicação de procedência na interface, alt ou ARIA, conforme pedido; registro técnico apenas. Preservar layout e demais seções.
+
+# Revisão da naturalidade nas fotos de serviços
+
+O usuário rejeitou o acabamento das primeiras imagens geradas. Para cílios e sobrancelhas, reutilizar as fotografias reais já enviadas (trabalho-4.webp e trabalho-3.webp). Epilação: nova cena com aparência de registro de atendimento, luz comum e faixa de papel na perna. Sem tratamento publicitário ou suavização de pele. Pedido continua limitado às imagens e respectivos alts; não reescrever textos nesta etapa.
+
+# Fotografias dos três serviços
+
+Pedido atual: substituir somente as imagens dos cards por cenas de cílios, design de sobrancelhas e epilação com cera. Gerar fotografias editoriais realistas com a ferramenta integrada image_gen; adultos, textura natural, ferramentas plausíveis, luz suave e fundo neutro, sem marca, texto ou alegação de resultado real da Luxe Beauty. Usar enquadramento horizontal3:2 adequado ao topo dos cards. Alt descritivo somente do conteúdo visível, sem menção a IA, conforme pedido. Não alterar layout, hero, animações ou conteúdo comercial nesta etapa. Procedência e prompts ficam apenas na documentação técnica. Arquivos finais locais importados como módulos em services.content.ts.
+
 # Proporção exata do título de tablet no celular
 
 Remover as tentativas de máscara específica da letra E. O usuário quer o título aprovado de 768px reduzido proporcionalmente: fonte 12,5vw, entrelinha1 e tracking -2px escalado em relação a768px; faixa única em44% com12% de altura. Preservar a altura de tela mobile. Publicação do código solicitada no repositório brunosilvamariano/luxe-beauty.

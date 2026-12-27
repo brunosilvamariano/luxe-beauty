@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
-import socialImage from '@/assets/images/shared/fritz/social-share.jpg';
+import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
 import { site } from './site';
 
 const shareImage = {
   url: socialImage.src,
   width: socialImage.width,
   height: socialImage.height,
-  alt: 'Fritz — Higienização de estofados em Joinville e região',
-  type: 'image/jpeg',
+  alt: 'Luxe Beauty — Cílios, sobrancelhas e epilação com Janice',
+  type: 'image/png',
 };
 
 export const siteMetadata: Metadata = {
@@ -16,10 +16,10 @@ export const siteMetadata: Metadata = {
   publisher: site.name,
   referrer: 'strict-origin-when-cross-origin',
   formatDetection: { telephone: false, email: false, address: false },
-  title: { default: site.title, template: '%s | Fritz' },
+  title: { default: site.title, template: '%s | Luxe Beauty' },
   description: site.description,
   alternates: { canonical: '/' },
-  category: 'Higienização e impermeabilização',
+  category: 'Beleza e estética',
   robots: {
     index: site.indexable,
     follow: true,

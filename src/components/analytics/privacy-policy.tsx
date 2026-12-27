@@ -69,11 +69,17 @@ export function PrivacyPolicy() {
         <section aria-labelledby="privacy-controller">
           <h3 id="privacy-controller">1. Responsável e contato</h3>
           <p>
-            A Fritz é responsável pelas decisões sobre o atendimento e o uso de
-            dados neste site. Para exercer seus direitos ou tirar dúvidas, fale
-            pelo{' '}
-            <a href={privacy.contactUrl}>WhatsApp {privacy.contactDisplay}</a>,
-            informando que o assunto é privacidade.
+            A Luxe Beauty é responsável pelas decisões sobre o atendimento e o
+            uso de dados neste site. Para exercer seus direitos ou tirar
+            dúvidas, fale pelo{' '}
+            <a
+              href={privacy.contactUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp {privacy.contactDisplay}
+            </a>
+            , informando que o assunto é privacidade.
           </p>
         </section>
         <section aria-labelledby="privacy-data">
@@ -87,17 +93,17 @@ export function PrivacyPolicy() {
           <p>
             Não há formulário de cadastro, conta de usuário ou pagamento neste
             site. Ao escolher conversar pelo WhatsApp, você passa ao serviço
-            externo da Meta. Nesse atendimento, a Fritz recebe as informações
-            que você enviar, como nome, telefone, cidade, bairro, fotos dos
-            estofados e mensagens. Evite enviar documentos ou informações
-            sensíveis que não sejam necessários ao orçamento.
+            externo da Meta. Nesse atendimento, a Luxe Beauty recebe as
+            informações que você enviar, como nome, telefone e mensagens sobre
+            os serviços ou seu agendamento. Evite enviar documentos ou
+            informações sensíveis que não sejam necessários ao atendimento.
           </p>
         </section>
         <section aria-labelledby="privacy-purposes">
           <h3 id="privacy-purposes">3. Finalidades e bases legais</h3>
           <p>
             Os dados fornecidos no atendimento são usados para responder
-            dúvidas, avaliar pedidos de orçamento e organizar a prestação do
+            dúvidas, avaliar consultas e agendamentos e organizar a prestação do
             serviço, conforme procedimentos preliminares e execução contratual
             solicitados por você. Obrigações legais e o exercício regular de
             direitos podem justificar a conservação de determinadas informações.
@@ -112,9 +118,8 @@ export function PrivacyPolicy() {
         <section aria-labelledby="privacy-cookies">
           <h3 id="privacy-cookies">4. Cookies e armazenamento local</h3>
           <p>
-            O site guarda sua escolha no armazenamento local do navegador, sob a
-            chave <code>{privacy.storageKey}</code>, por até{' '}
-            {privacy.retentionDays} dias. O registro contém as categorias
+            O site guarda sua escolha no armazenamento local do navegador por
+            até {privacy.retentionDays} dias. O registro contém as categorias
             autorizadas, a data da escolha e a versão da política e da
             configuração. Ele não contém nome, telefone nem as mensagens do
             WhatsApp.
@@ -178,8 +183,8 @@ export function PrivacyPolicy() {
           <p>
             Você também pode apagar cookies e armazenamento pelas configurações
             do navegador. Isso não apaga automaticamente informações já enviadas
-            à Fritz, ao WhatsApp ou a outros serviços; para esses dados, faça o
-            pedido ao responsável correspondente.
+            à Luxe Beauty, ao WhatsApp ou a outros serviços; para esses dados,
+            faça o pedido ao responsável correspondente.
           </p>
         </section>
         <section aria-labelledby="privacy-sharing">
@@ -193,8 +198,8 @@ export function PrivacyPolicy() {
             fornecedores.
           </p>
           <p>
-            Serviços globais podem envolver tratamento fora do Brasil. A Fritz
-            deve observar as bases legais e as garantias aplicáveis às
+            Serviços globais podem envolver tratamento fora do Brasil. A Luxe
+            Beauty deve observar as bases legais e as garantias aplicáveis às
             transferências internacionais. Consulte as políticas do{' '}
             <a
               href="https://policies.google.com/privacy"
@@ -219,7 +224,7 @@ export function PrivacyPolicy() {
           <p>
             Informações de atendimento são conservadas pelo tempo necessário à
             finalidade, ao cumprimento de obrigações e ao exercício regular de
-            direitos. A Fritz pode informar os critérios aplicados ao seu
+            direitos. A Luxe Beauty pode informar os critérios aplicados ao seu
             atendimento pelo canal de privacidade. Registros de infraestrutura
             seguem as condições e configurações do serviço de hospedagem.
           </p>
@@ -242,10 +247,17 @@ export function PrivacyPolicy() {
           </p>
           <p>
             Solicitações podem ser feitas gratuitamente pelo{' '}
-            <a href={privacy.contactUrl}>WhatsApp da Fritz</a>. Pode ser
-            necessária uma confirmação proporcional da identidade para proteger
-            seus dados. Obrigações legais e outras hipóteses previstas na LGPD
-            podem limitar a eliminação imediata. Você também pode recorrer à{' '}
+            <a
+              href={privacy.contactUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp da Luxe Beauty
+            </a>
+            . Pode ser necessária uma confirmação proporcional da identidade
+            para proteger seus dados. Obrigações legais e outras hipóteses
+            previstas na LGPD podem limitar a eliminação imediata. Você também
+            pode recorrer à{' '}
             <a
               href="https://www.gov.br/anpd/pt-br/canais_atendimento/titular-de-dados"
               target="_blank"

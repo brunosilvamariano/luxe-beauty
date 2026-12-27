@@ -7,7 +7,7 @@ const reviews = googleReviews.items.map((item) => ({
   text: item.text,
   excerpt: item.excerpt,
   profile: item.profile,
-  rating: 5,
+  rating: item.rating,
 }));
 const googleProfile = googleReviews.profile;
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
@@ -20,7 +20,7 @@ import {
 } from '@/components/ui/icons';
 
 const maps = googleProfile;
-const directions = googleReviews.reviewUrl;
+const reviewUrl = googleReviews.reviewUrl;
 
 function GoogleMark({ size = 22 }: { size?: number }) {
   return (
@@ -50,6 +50,12 @@ export default function Testimonials() {
   const [active, setActive] = useState(0);
   const [last, setLast] = useState(Math.max(0, reviews.length - 2));
   const visibleCount = reviews.length - last;
+  const firstVisible = Math.min(active, last);
+  const reachedCount = Math.min(reviews.length, firstVisible + visibleCount);
+  const progressLabel =
+    visibleCount > 1
+      ? `Avaliações ${firstVisible + 1} a ${reachedCount} de ${reviews.length}`
+      : `Avaliação ${firstVisible + 1} de ${reviews.length}`;
   const step = useRef(0);
   useEffect(() => {
     const el = viewport.current;
@@ -57,14 +63,19 @@ export default function Testimonials() {
     const measure = () => {
       const card = el.querySelector<HTMLElement>('.review-note');
       if (!card) return;
-      step.current = card.getBoundingClientRect().width + 20;
+      const styles = getComputedStyle(el);
+      const gap = Number.parseFloat(styles.columnGap) || 0;
+      step.current = card.getBoundingClientRect().width + gap;
       const visible =
-        Number.parseInt(
-          getComputedStyle(el).getPropertyValue('--review-visible'),
-          10,
-        ) || 1;
-      setLast(Math.max(0, reviews.length - visible));
-      setActive(Math.round(el.scrollLeft / step.current));
+        Number.parseInt(styles.getPropertyValue('--review-visible'), 10) || 1;
+      const lastIndex = Math.max(0, reviews.length - visible);
+      setLast(lastIndex);
+      setActive(
+        Math.max(
+          0,
+          Math.min(lastIndex, Math.round(el.scrollLeft / step.current)),
+        ),
+      );
     };
     const observer = new ResizeObserver(measure);
     observer.observe(el);
@@ -117,7 +128,9 @@ export default function Testimonials() {
               cuidado <em>conta.</em>
             </span>
           </h2>
-          <p>Experiências de quem já chamou o Fritz, publicadas no Google.</p>
+          <p>
+            Avaliações da Luxe Beauty no Google sobre o atendimento da Janice.
+          </p>
         </div>
         <div className="reviews-layout">
           <div className="google-summary">
@@ -155,11 +168,11 @@ export default function Testimonials() {
             </a>
             <a
               className="google-all"
-              href={directions}
+              href={reviewUrl}
               target="_blank"
               rel="noopener noreferrer"
             >
-              Avaliar o Fritz <Navigation size={15} />
+              Avaliar a Luxe Beauty <Navigation size={15} />
             </a>
           </div>
           <section
@@ -179,7 +192,15 @@ export default function Testimonials() {
               onScroll={(event) => {
                 if (step.current)
                   setActive(
-                    Math.round(event.currentTarget.scrollLeft / step.current),
+                    Math.max(
+                      0,
+                      Math.min(
+                        last,
+                        Math.round(
+                          event.currentTarget.scrollLeft / step.current,
+                        ),
+                      ),
+                    ),
                   );
               }}
               aria-label="Avaliações. Use as setas do teclado ou deslize para navegar."
@@ -211,10 +232,16 @@ export default function Testimonials() {
                   >
                     ★★★★★
                   </span>
-                  <p>
-                    {review.text}
-                    {review.excerpt ? '…' : ''}
-                  </p>
+                  {review.text ? (
+                    <p>
+                      {review.text}
+                      {review.excerpt ? '…' : ''}
+                    </p>
+                  ) : (
+                    <p>
+                      Avaliação de {review.rating} estrelas, sem comentário.
+                    </p>
+                  )}
                   <a
                     className="review-note-source"
                     href={review.profile}
@@ -240,10 +267,10 @@ export default function Testimonials() {
               </button>
               <progress
                 className="reviews-progress"
-                value={Math.min(active, last) + 1}
-                max={last + 1}
-                aria-label="Posição nas avaliações"
-                aria-valuetext={`Grupo ${Math.min(active, last) + 1} de ${last + 1}`}
+                value={reachedCount}
+                max={reviews.length}
+                aria-label="Progresso nas avaliações"
+                aria-valuetext={progressLabel}
               />
               <button
                 type="button"
@@ -256,7 +283,7 @@ export default function Testimonials() {
               </button>
             </div>
             <p className="google-sr" aria-live="polite">
-              Grupo {active + 1} de {last + 1}
+              {progressLabel}
             </p>
           </section>
         </div>

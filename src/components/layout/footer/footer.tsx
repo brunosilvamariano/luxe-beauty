@@ -10,7 +10,7 @@ import './footer.css';
 const contactUrl = whatsappUrl();
 const navigation = [
   { href: '/#servicos', label: 'Serviços' },
-  { href: '/#sobre', label: 'Sobre o Fritz' },
+  { href: '/#sobre', label: 'Sobre a Janice' },
   { href: '/#como-funciona', label: 'Como funciona' },
   { href: '/#avaliacoes', label: 'Avaliações' },
   { href: '/#duvidas', label: 'Dúvidas' },
@@ -20,16 +20,15 @@ export function Footer() {
   return (
     <footer className="site-footer" id="rodape">
       <h2 id="footer-title" className="tw:sr-only">
-        Informações e contato do Fritz
+        Informações e contato da Janice — Luxe Beauty
       </h2>
       <div className="wrap">
         <div className="footer-grid">
           <div className="footer-brand">
             <Brand />
             <p>
-              Higienização de estofados.
-              <br />
-              Cuidado com a sua casa.
+              Cílios, sobrancelhas e epilação.
+              <br />O cuidado da Janice em cada detalhe.
             </p>
           </div>
           <nav className="footer-col" aria-label="Navegação do rodapé">
@@ -42,15 +41,34 @@ export function Footer() {
           </nav>
           <div className="footer-col footer-contact">
             <h3>Contato</h3>
-            <a className="footer-phone" href={contactUrl}>
+            <a
+              className="footer-phone"
+              href={contactUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Conversar com a Janice pelo WhatsApp (abre em nova aba)"
+            >
               {contact.whatsappDisplay}
             </a>
-            <p>Joinville, SC</p>
-            <p>Higienização e impermeabilização</p>
+            <a
+              href={contact.mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Como chegar à Luxe Beauty (abre em nova aba)"
+            >
+              <span>
+                {contact.address.street}
+                <br />
+                {contact.address.neighborhood} · {contact.address.city},{' '}
+                {contact.address.state}
+                <br />
+                CEP {contact.address.postalCode}
+              </span>
+            </a>
           </div>
           <nav
             className="footer-col footer-socials"
-            aria-label="Redes sociais do Fritz"
+            aria-label="Redes sociais da Luxe Beauty"
           >
             <h3>Redes</h3>
             <a
@@ -61,18 +79,20 @@ export function Footer() {
               Instagram
               <ArrowUpRight size={16} />
             </a>
-            <a href={contactUrl}>
+            <a href={contactUrl} target="_blank" rel="noopener noreferrer">
               WhatsApp
               <ArrowUpRight size={16} />
             </a>
           </nav>
         </div>
         <div className="footer-word" aria-hidden="true">
-          <span>Fritz.</span>
+          <span>Luxe Beauty.</span>
         </div>
         <div className="footer-base">
           <div className="footer-meta">
-            <span>© {new Date().getFullYear()} Fritz. Feito com intenção.</span>
+            <span>
+              © {new Date().getFullYear()} Luxe Beauty. Feito com intenção.
+            </span>
             <div className="footer-privacy tw:flex tw:flex-wrap tw:gap-x-4">
               <PrivacyPolicyLink />
               <PrivacyPreferences />

@@ -1,16 +1,15 @@
 import { serviceCatalog } from '@/sections/home/services/services.content';
 import { site } from '@/config/site';
 import { contact } from '@/config/contact';
-import socialImage from '@/assets/images/shared/fritz/social-share.jpg';
-import logo from '@/assets/images/shared/fritz/fritz-mark.png';
-import { serviceAreaNames } from '@/content/service-areas';
+import socialImage from '@/assets/images/shared/luxe-beauty/social-share.png';
+import logo from '@/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg';
 import { googleReviews } from '@/content/google-reviews';
 
 export function BusinessSchema() {
   const imageUrl = new URL(socialImage.src, site.url).href;
   const business = {
-    '@type': 'LocalBusiness',
-    '@id': `${site.url}/#fritz`,
+    '@type': 'BeautySalon',
+    '@id': `${site.url}/#luxe-beauty`,
     name: site.name,
     description: site.description,
     url: site.url,
@@ -19,14 +18,22 @@ export function BusinessSchema() {
     logo: new URL(logo.src, site.url).href,
     telephone: `+${contact.whatsappNumber}`,
     sameAs: [contact.instagram, googleReviews.profile],
-    areaServed: serviceAreaNames.map((name) => ({
+    areaServed: {
       '@type': 'City',
-      name,
+      name: 'Joinville',
       containedInPlace: { '@type': 'State', name: 'Santa Catarina' },
-    })),
+    },
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Rua Attílio Vinotti, 81, Boehmerwald',
+      addressLocality: 'Joinville',
+      addressRegion: 'SC',
+      postalCode: '89235-300',
+      addressCountry: 'BR',
+    },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Serviços Fritz',
+      name: 'Serviços Luxe Beauty',
       itemListElement: serviceCatalog.map((name) => ({
         '@type': 'Offer',
         itemOffered: { '@type': 'Service', name },
@@ -42,9 +49,9 @@ export function BusinessSchema() {
         '@id': `${site.url}/#website`,
         url: site.url,
         name: site.name,
-        alternateName: 'Fritz',
+        alternateName: 'Luxe Beauty',
         inLanguage: 'pt-BR',
-        publisher: { '@id': `${site.url}/#fritz` },
+        publisher: { '@id': `${site.url}/#luxe-beauty` },
       },
       {
         '@type': 'WebPage',
@@ -53,14 +60,14 @@ export function BusinessSchema() {
         name: site.title,
         description: site.description,
         inLanguage: 'pt-BR',
-        mainEntity: { '@id': `${site.url}/#fritz` },
+        mainEntity: { '@id': `${site.url}/#luxe-beauty` },
         isPartOf: { '@id': `${site.url}/#website` },
         primaryImageOfPage: {
           '@type': 'ImageObject',
           url: imageUrl,
           width: socialImage.width,
           height: socialImage.height,
-          caption: 'Fritz — Higienização de estofados em Joinville e região',
+          caption: 'Luxe Beauty — Cílios, sobrancelhas e epilação com Janice',
         },
       },
     ],

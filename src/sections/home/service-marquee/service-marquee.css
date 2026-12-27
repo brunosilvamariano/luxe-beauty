@@ -1,222 +1,115 @@
-/* biome-ignore-all lint/style/noDescendingSpecificity: Reference cascade and responsive states are preserved. */
-/* biome-ignore-all lint/complexity/noImportantStyles: Reference geometry compensates Next Image fill styles. */
 .signature-marquee {
-  isolation: isolate;
-  border-radius: 30px 30px 0 0;
-  padding: 30px 0 34px;
   position: relative;
-  overflow: hidden;
-}
-.signature-marquee:before {
-  content: '';
-  z-index: -1;
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-}
-.signature-marquee:after {
-  content: '';
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.07;
-  background-size: 19px 19px;
-  position: absolute;
-  inset: 0;
-  mask-image: radial-gradient(70% 90%, #000 20%, #0000 85%);
-}
-.signature-label {
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  justify-content: center;
-  align-items: center;
-  gap: 14px;
-  margin: 0 0 14px;
-  font-family:
-    ui-monospace,
-    SF Mono,
-    Cascadia Code,
-    Consolas,
-    monospace;
-  font-size: 11px;
-  font-weight: 600;
-  display: flex;
-}
-.signature-label b {
-  letter-spacing: 0;
-  font-weight: 400;
-}
-.signature-label b {
-  font-size: 12px;
-}
-.signature-window {
-  overflow: hidden;
-  mask-image: linear-gradient(90deg, #0000, #000 7% 93%, #0000);
-}
-@media (width<=767px) {
-  .signature-marquee {
-    border-radius: 22px 22px 0 0;
-    padding: 22px 0 24px;
-  }
-}
-@media (width<=767px) {
-  .signature-label {
-    letter-spacing: 0.2em;
-    margin-bottom: 8px;
-    font-size: 10px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .signature-window {
-    padding-inline: 24px;
-    mask-image: none;
-  }
-}
-#conexoes .signature-label {
-  font-family: var(--font-body), Arial, sans-serif;
-  font-size: var(--type-label);
-  letter-spacing: 0.08em;
-  line-height: 1.5;
-}
-#conexoes .signature-label b {
-  font-size: 1rem;
-}
-.loop-marquee {
-  overflow: hidden;
-}
-.loop-track {
-  width: max-content;
-  animation: continuous-band var(--loop-duration, 60s) linear infinite;
-  display: flex;
-}
-.loop-group,
-.loop-unit {
-  flex: none;
-  align-items: center;
-  display: flex;
-}
-.loop-item {
-  white-space: nowrap;
-  font-family: var(--font-body), Arial, sans-serif;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  align-items: center;
-  gap: 28px;
-  padding-right: 28px;
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.5;
-  display: inline-flex;
-}
-.loop-marquee:hover .loop-track {
-  animation-play-state: paused;
-}
-#conexoes .signature-label {
-  margin-bottom: 14px;
-  font-size: 0.8125rem;
-  font-weight: 500;
-}
-#conexoes.signature-marquee {
-  padding-block: 24px;
-}
-.loop-wave {
-  opacity: 0.9;
-  flex-shrink: 0;
-}
-@media (width<=767px) {
-  #conexoes .signature-label {
-    justify-content: center;
-    padding-inline: 24px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-marquee {
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-track {
-    width: 100%;
-    animation: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-group {
-    width: 100%;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-group + .loop-group,
-  .loop-unit + .loop-unit {
-    display: none;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-unit {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px 24px;
-    width: 100%;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .loop-item {
-    white-space: normal;
-    gap: 12px;
-    padding: 0;
-  }
-}
-@media (width<=767px) {
-  #conexoes .signature-label {
-    text-align: center;
-  }
-}
-.signature-marquee {
-  color: var(--champagne-100);
-  background: linear-gradient(
-    90deg,
-    var(--champagne-400),
-    var(--champagne-600) 20%,
-    var(--champagne-700) 40%,
-    var(--champagne-900) 70%,
-    var(--espresso)
-  );
-  box-shadow:
-    0 22px 44px -30px color-mix(in srgb, var(--espresso) 70.2%, transparent),
-    0 -22px 44px -30px color-mix(in srgb, var(--espresso) 50.2%, transparent),
-    inset 0 1px 0 #ffffff1f,
-    inset 0 -1px 0 #ffffff0f;
-}
-.signature-marquee:before {
-  background:
-    radial-gradient(40% 140% at 18% 0, #ffffff26, transparent 70%),
-    radial-gradient(
-      35% 120% at 85% 100%,
-      color-mix(in srgb, var(--champagne-600) 25.1%, transparent),
-      transparent 70%
-    );
-}
-.signature-marquee:after {
-  background-image: radial-gradient(circle, #ffffff 0.7px, transparent 0.9px);
-}
-.signature-label {
-  color: var(--champagne-200);
-}
-.signature-label b {
-  color: var(--champagne-300);
-  text-shadow: 0 0 10px
-    color-mix(in srgb, var(--champagne-300) 60%, transparent);
-}
-
-#inicio .hero-marquee .loop-item {
-  color: var(--champagne-100);
-}
-#conexoes .loop-item {
+  isolation: isolate;
+  background: var(--brand-deep);
   color: var(--champagne-50);
 }
-.hero-marquee .loop-wave {
+.signature-marquee::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at 15% 100%,
+    color-mix(in srgb, var(--brand-soft) 26%, transparent),
+    transparent 65%
+  );
+}
+.signature-inner {
+  display: grid;
+  grid-template-columns: minmax(200px, 0.85fr) minmax(0, 2fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 64px);
+  padding-block: clamp(30px, 3.4vw, 46px);
+}
+.signature-label {
+  margin: 0 0 9px;
+  color: var(--champagne-200);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.signature-title {
+  max-width: 240px;
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.signature-title em {
   color: var(--champagne-300);
 }
-#conexoes .loop-wave {
-  color: var(--champagne-300);
+.signature-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.signature-services li {
+  min-width: 0;
+  border-left: 1px solid
+    color-mix(in srgb, var(--champagne-200) 22%, transparent);
+}
+.signature-services a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 7px clamp(16px, 2.4vw, 34px);
+  color: var(--champagne-50);
+  font-size: clamp(14px, 1.15vw, 17px);
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.signature-services img {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+.signature-services a:hover {
+  color: var(--detail-rose);
+}
+.signature-services a:focus-visible {
+  outline: 2px solid var(--champagne-300);
+  outline-offset: 4px;
+}
+@media (max-width: 767px) {
+  .signature-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding-block: 32px;
+  }
+  .signature-title {
+    max-width: none;
+    font-size: 24px;
+  }
+  .signature-services {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .signature-services li {
+    border-left: 0;
+    border-top: 1px solid
+      color-mix(in srgb, var(--champagne-200) 22%, transparent);
+  }
+  .signature-services a {
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 0;
+    font-size: 16px;
+  }
+  .signature-services li:last-child a {
+    padding-bottom: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .signature-services a {
+    transition: none;
+  }
 }

@@ -314,22 +314,11 @@
   overflow: hidden;
 }
 #contato .contact-photo .parallax-layer img {
-  width: 100vw !important;
-  max-width: none;
-  object-position: 50% 0%;
+  object-fit: cover;
+  object-position: 50% 45%;
 }
-#contato .contact-photo--care .parallax-layer img {
-  left: -32.107vw !important;
-  object-position: 50% calc(44px - 6vw);
-}
-#contato .contact-photo--equipment .parallax-layer img {
-  left: -67.478vw !important;
-  object-position: 50% calc(64px - 12vw);
-}
-@media (width>=768px) and (width<=1599px) {
-  #contato .contact-photo--equipment .parallax-layer img {
-    object-position: 50% 100%;
-  }
+#contato .contact-photo--brows .parallax-layer img {
+  object-position: 50% 35%;
 }
 @media (width<=767px) {
   .contact-photos {
@@ -339,16 +328,9 @@
     position: absolute;
     inset: 0;
   }
-  .contact-photo--cleaning,
-  .contact-photo--care {
+  .contact-photo--brows,
+  .contact-photo--beauty {
     display: none;
-  }
-  #contato .contact-photo--equipment .parallax-layer img {
-    height: calc(100% + 120px) !important;
-    top: -100px !important;
-    left: 0 !important;
-    width: 100% !important;
-    object-position: 100% 70%;
   }
 }
 
@@ -404,24 +386,24 @@
 }
 
 .contact.contact-centered {
-  background: var(--espresso);
+  background:
+    radial-gradient(
+      ellipse at 80% 15%,
+      color-mix(in srgb, var(--brand-soft) 38%, transparent),
+      transparent 62%
+    ),
+    var(--espresso);
   box-shadow: none;
   color: #fff;
 }
 
 .contact.contact-centered:before {
-  background:
-    radial-gradient(
-      42% 65% at 50% 62%,
-      color-mix(in srgb, var(--espresso) 40%, transparent) 0,
-      color-mix(in srgb, var(--espresso) 25.1%, transparent) 55%,
-      color-mix(in srgb, var(--espresso) 10.2%, transparent) 100%
-    ),
-    linear-gradient(
-      180deg,
-      color-mix(in srgb, var(--espresso) 34.9%, transparent),
-      color-mix(in srgb, var(--espresso) 50.2%, transparent)
-    );
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--espresso) 72%, transparent),
+    color-mix(in srgb, var(--espresso) 86%, transparent) 45% 55%,
+    color-mix(in srgb, var(--espresso) 72%, transparent)
+  );
 }
 
 .contact.contact-centered .parallax-frame {
@@ -432,11 +414,6 @@
   border-color: #ffffff38;
   background: #ffffff1f;
   color: var(--champagne-100);
-}
-
-.contact-badge-dot {
-  background: #7ee2a8;
-  box-shadow: 0 0 0 4px #7ee2a826;
 }
 
 .contact.contact-centered h2 {
@@ -475,4 +452,22 @@
   border-color: #ffffff38;
   background: #ffffff1f;
   color: #fff;
+}
+.contact-location {
+  display: block;
+  margin-top: 24px;
+  color: var(--champagne-100);
+  font-size: var(--type-small);
+  line-height: 1.7;
+  text-underline-offset: 4px;
+}
+.contact-location > span {
+  display: block;
+}
+.contact-location:hover {
+  text-decoration: underline;
+}
+.contact-location:focus-visible {
+  outline: 2px solid var(--champagne-100);
+  outline-offset: 5px;
 }

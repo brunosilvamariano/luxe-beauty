@@ -3,6 +3,13 @@
 .process {
   position: relative;
 }
+.site-shell #como-funciona .eyebrow::before {
+  content: none;
+}
+.process-beauty-icon {
+  flex-shrink: 0;
+  filter: brightness(0.35);
+}
 .process-heading {
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
   align-items: end;
@@ -545,18 +552,10 @@
   background: var(--surface-soft);
 }
 #como-funciona:before {
-  background-image: radial-gradient(
-    circle,
-    var(--champagne-600) 0.65px,
-    transparent 0.9px
-  );
+  background-image: none;
 }
 .process-region:before {
-  background-image: radial-gradient(
-    circle,
-    var(--champagne-600) 0.65px,
-    transparent 0.9px
-  );
+  background-image: none;
 }
 #como-funciona.process {
   background: var(--surface-soft);

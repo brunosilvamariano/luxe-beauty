@@ -1,6 +1,7 @@
 /* biome-ignore-all lint/style/noDescendingSpecificity: Reference cascade and responsive states are preserved. */
 /* biome-ignore-all lint/complexity/noImportantStyles: Reference geometry compensates Next Image fill styles. */
 .about {
+  background: transparent;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 100px;
@@ -162,6 +163,17 @@
 }
 .about-copy {
   position: relative;
+}
+#sobre #about-title {
+  text-wrap: wrap;
+}
+@media (min-width: 992px) {
+  .about-copy {
+    container-type: inline-size;
+  }
+  #sobre #about-title {
+    font-size: min(var(--type-section), 9cqi);
+  }
 }
 .about-squiggle {
   width: 88px;
@@ -435,7 +447,7 @@
   left: 0;
   pointer-events: none;
 }
-#sobre .about-socials a[aria-label='Instagram do Fritz'] svg {
+#sobre .about-socials a.about-instagram svg {
   stroke: url(#about-instagram-gradient);
 }
 .about-copy .lead {
@@ -446,6 +458,16 @@
 }
 .about-values svg {
   color: var(--blue);
+}
+.about-values img {
+  flex-shrink: 0;
+}
+.site-shell #sobre .eyebrow::before {
+  content: none;
+}
+.about-beauty-icon {
+  flex-shrink: 0;
+  filter: brightness(0.35);
 }
 .about:before {
   background: linear-gradient(var(--champagne-100), transparent);
@@ -546,22 +568,50 @@
     inset 0 1px 0 #ffffff30;
 }
 
-#sobre .about-socials a[aria-label='WhatsApp do Fritz'] {
+#sobre .about-socials a.about-whatsapp {
   color: #128c4a;
 }
-#sobre .about-socials a[aria-label='Instagram do Fritz'] {
+#sobre .about-socials a.about-instagram {
   color: #d62976;
 }
-#sobre .about-socials a[aria-label='Instagram do Fritz'] svg {
+#sobre .about-socials a.about-instagram svg {
   stroke: url(#about-instagram-gradient);
 }
 
 #sobre .about-panel {
   background:
-    radial-gradient(75% 65% at 100% 0, var(--champagne-150), transparent 75%),
-    radial-gradient(85% 70% at 0 100%, var(--champagne-200), transparent 72%),
-    linear-gradient(150deg, var(--champagne-50), var(--champagne-150));
+    radial-gradient(ellipse at 20% 20%, var(--surface-card), transparent 80%),
+    linear-gradient(150deg, var(--champagne-100), var(--detail-sage));
+  border-color: color-mix(in srgb, var(--surface-card) 72%, transparent);
+  box-shadow: 0 30px 65px -42px
+    color-mix(in srgb, var(--brand-deep) 32%, transparent);
 }
 #sobre .about-squiggle {
   stroke: var(--brand);
+}
+#sobre {
+  isolation: isolate;
+}
+#sobre::before {
+  content: '';
+  display: block;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  height: 100%;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(
+      ellipse at 15% 65%,
+      color-mix(in srgb, var(--surface-card) 72%, transparent),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 85% 90%,
+      color-mix(in srgb, var(--glow-rose) 42%, transparent),
+      transparent 60%
+    ),
+    var(--surface-about);
 }

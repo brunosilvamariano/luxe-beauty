@@ -1,22 +1,22 @@
 export const processSteps = [
   {
     id: 'conversa',
-    title: 'Conversamos sobre o estofado',
-    text: 'Envie fotos pelo WhatsApp e conte o que quer limpar ou proteger. Informe seu bairro e sua cidade.',
+    title: 'Conversamos sobre seu cuidado',
+    text: 'Fale com a Janice pelo WhatsApp sobre cílios, sobrancelhas ou epilação com cera. Conte o resultado que deseja e tire suas dúvidas.',
   },
   {
     id: 'agendamento',
     title: 'Combinamos o atendimento',
-    text: 'Converse com o Fritz sobre o orçamento e tire suas dúvidas. Combinem o dia, o horário e o local do atendimento.',
+    text: 'Consulte os valores e os horários disponíveis. Combine com a Janice o serviço e o melhor dia para seu atendimento.',
   },
   {
     id: 'servico',
-    title: 'Realizamos o serviço',
-    text: 'Prepare o ambiente para receber o Fritz no dia combinado. Alinhe pelo WhatsApp os detalhes para a realização do serviço.',
+    title: 'Recebemos você na Luxe Beauty',
+    text: 'No dia combinado, venha à Rua Attílio Vinotti, 81, no Boehmerwald, em Joinville. Confira pelo WhatsApp os detalhes do seu agendamento.',
   },
   {
     id: 'cuidados',
     title: 'Orientamos seus cuidados',
-    text: 'Depois do serviço, siga as orientações de secagem e uso do estofado. Se tiver dúvidas, converse com o Fritz.',
+    text: 'Peça à Janice as orientações de cuidado para o serviço escolhido. Se surgir alguma dúvida depois do atendimento, converse pelo WhatsApp.',
   },
 ] as const;

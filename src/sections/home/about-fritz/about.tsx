@@ -1,9 +1,10 @@
 import Image from 'next/image';
-import { Check } from '@/components/ui/icons';
+import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
+import circleCheck from '@/assets/icons/tabler/circle-check.svg';
+import aboutPortrait from '@/assets/images/pages/home/about-fritz/luxe-beauty-retrato-refinado.png';
 import WhatsAppIcon from '@/components/ui/icons';
 import { contact, whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();
-import { ABOUT_PORTRAIT } from '@/components/ui/portrait';
 
 export function About() {
   return (
@@ -13,7 +14,7 @@ export function About() {
       aria-labelledby="about-title"
     >
       <span
-        id="sobre-a-fritz"
+        id="sobre-a-luxe-beauty"
         className="reference-anchor"
         aria-hidden="true"
       />
@@ -22,14 +23,20 @@ export function About() {
           <span className="about-panel" aria-hidden="true" />
           <div className="about-person">
             <Image
-              src={ABOUT_PORTRAIT.src}
-              alt="Fritz, higienização e impermeabilização de estofados"
+              src={aboutPortrait}
+              alt="Janice, da Luxe Beauty, sorrindo com uniforme branco"
               fill
               sizes="(max-width: 767px) 90vw, 40vw"
             />
           </div>
           <nav className="about-socials" aria-label="Redes sociais">
-            <a href={contact.instagram} aria-label="Instagram do Fritz">
+            <a
+              href={contact.instagram}
+              aria-label="Instagram da Luxe Beauty (abre em nova aba)"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-instagram"
+            >
               <span className="tw:sr-only">Instagram</span>
               <svg
                 width="18"
@@ -67,7 +74,13 @@ export function About() {
                 />
               </svg>
             </a>
-            <a href={contactUrl} aria-label="WhatsApp do Fritz">
+            <a
+              href={contactUrl}
+              aria-label="WhatsApp da Luxe Beauty (abre em nova aba)"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="about-whatsapp"
+            >
               <WhatsAppIcon size={18} />
             </a>
           </nav>
@@ -93,11 +106,21 @@ export function About() {
         </div>
       </div>
       <div className="about-copy" data-reveal>
-        <p className="eyebrow">SOBRE O FRITZ</p>
+        <p className="eyebrow">
+          <Image
+            src={beautyIcon}
+            width={24}
+            height={24}
+            alt=""
+            aria-hidden="true"
+            className="about-beauty-icon"
+          />
+          SOBRE A LUXE BEAUTY
+        </p>
         <h2 id="about-title">
-          Prazer, somos Fritz.
+          Prazer, sou Janice.
           <br />
-          Vamos <em>cuidar da casa.</em>
+          Beleza <em>em cada detalhe.</em>
         </h2>
         <div className="about-lead">
           <svg
@@ -120,25 +143,45 @@ export function About() {
             />
           </svg>
           <p className="lead">
-            Somos especialistas em higienização de estofados, com cuidado e
-            respeito pela sua casa.
+            Sou Janice, da <strong>Luxe Beauty</strong>. Meu trabalho é cuidar
+            de cílios, sobrancelhas e epilação com cera, valorizando sua beleza.
           </p>
         </div>
         <p>
-          Nossa missão é devolver a vida aos seus móveis. Orientamos você sobre
-          o serviço indicado e os cuidados com o tecido, a secagem e o uso do
-          estofado depois do atendimento.
+          Conheça os serviços, converse sobre o resultado que você deseja e tire
+          suas dúvidas antes de agendar. Um momento para valorizar seu olhar e
+          cuidar de você.
         </p>
         <div className="about-values">
           <span>
-            <Check size={16} /> Cuidado com cada tecido
+            <Image
+              src={circleCheck}
+              width={16}
+              height={16}
+              alt=""
+              aria-hidden="true"
+            />{' '}
+            Cuidado em cada detalhe
           </span>
           <span>
-            <Check size={16} /> Conversa direta com o Fritz
+            <Image
+              src={circleCheck}
+              width={16}
+              height={16}
+              alt=""
+              aria-hidden="true"
+            />{' '}
+            Contato direto com a Janice
           </span>
         </div>
-        <a className="button primary about-cta" href={contactUrl}>
-          Falar com o Fritz{' '}
+        <a
+          className="button primary about-cta"
+          href={contactUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Agendar horário na Luxe Beauty pelo WhatsApp (abre em nova aba)"
+        >
+          Agendar meu horário{' '}
           <span>
             <WhatsAppIcon size={18} />
           </span>

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const { loadTs } = require('./helpers/load-ts.cjs');
 const { legacyRedirects } = loadTs('src/config/legacy-redirects.ts');
 const { routes } = loadTs('src/config/routes.ts');
-test('redirecionamentos antigos apontam para páginas existentes do Fritz', () => {
+test('redirecionamentos antigos apontam para páginas existentes da Luxe Beauty', () => {
   const paths = new Set(routes.map((r) => r.path));
   const expectedSources = [
     '/servicos',
@@ -44,6 +44,10 @@ test('o site tem uma única página e serviços aponta para sua seção', () => 
   assert.equal(
     legacyRedirects.find((route) => route.source === '/servicos').destination,
     '/#servicos',
+  );
+  assert.equal(
+    legacyRedirects.find((route) => route.source === '/sobre').destination,
+    '/#sobre-a-luxe-beauty',
   );
   const canonicalPaths = new Set(routes.map((route) => route.path));
   for (const redirect of legacyRedirects) {

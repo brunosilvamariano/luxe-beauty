@@ -4,7 +4,7 @@ const { loadTs } = require('./helpers/load-ts.cjs');
 const areasModule = loadTs('src/content/service-areas.ts');
 const { serviceAreas, serviceAreaNames } = areasModule;
 
-test('cadastro mantém as sete cidades reais, sem IDs repetidos', () => {
+test('cadastro legado preserva as sete cidades, sem IDs repetidos', () => {
   assert.deepEqual(Array.from(serviceAreaNames), [
     'Joinville',
     'Itapoá',
@@ -17,10 +17,22 @@ test('cadastro mantém as sete cidades reais, sem IDs repetidos', () => {
   assert.equal(new Set(serviceAreas.map(({ id }) => id)).size, 7);
 });
 
-test('FAQ usa todas as cidades do cadastro compartilhado', () => {
+test('FAQ usa o endereço da Luxe Beauty sem anunciar cidades do cadastro legado', () => {
+  const contactModule = loadTs('src/config/contact.ts');
+  const { contact } = contactModule;
   const { faqItems } = loadTs('src/sections/home/faq/faq.content.ts', {
-    modules: { '@/content/service-areas': areasModule },
+    modules: { '@/config/contact': contactModule },
   });
-  const answer = faqItems.find(({ id }) => id === 'atendimento').answer;
-  for (const name of serviceAreaNames) assert.ok(answer.includes(name), name);
+  const location = faqItems.find(({ id }) => id === 'localizacao');
+  assert.equal(location.href, contact.mapsUrl);
+  for (const value of Object.values(contact.address)) {
+    assert.ok(location.answer.includes(value), value);
+  }
+  const text = faqItems.map(({ answer }) => answer).join(' ');
+  for (const name of serviceAreaNames.filter(
+    (name) => name !== contact.address.city,
+  )) {
+    assert.equal(text.includes(name), false, name);
+  }
+  assert.doesNotMatch(text, /Fritz|estofado|impermeabilização/i);
 });

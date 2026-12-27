@@ -1,42 +1,41 @@
-import estofados from '@/assets/images/pages/home/services/estofados.webp';
-import tapetes from '@/assets/images/pages/home/services/tapetes.webp';
-import impermeabilizacao from '@/assets/images/pages/home/services/impermeabilizacao.webp';
+import cilios from '@/assets/images/pages/home/hero/trabalho-4.webp';
+import sobrancelhas from '@/assets/images/pages/home/hero/trabalho-3.webp';
+import epilacao from '@/assets/images/pages/home/services/epilacao.webp';
 
 export const serviceCards = [
   {
-    title: 'Estofados e colchões',
-    photo: estofados,
-    photoAlt: 'Limpeza de estofado com extratora',
+    title: 'Extensão de cílios',
+    photo: cilios,
+    photoAlt: 'Detalhe dos cílios finalizados com os olhos fechados',
     details: [
-      'Sofás, poltronas e cadeiras',
-      'Higienização de colchões',
-      'Cuidados com o tecido e a secagem',
+      'Destaque para o seu olhar',
+      'Converse sobre o efeito desejado',
+      'Consulte horários pelo WhatsApp',
     ],
   },
   {
-    title: 'Limpeza de tapetes',
-    photo: tapetes,
-    photoAlt: 'Limpeza de tapete com equipamento de extração',
+    title: 'Design de sobrancelhas',
+    photo: sobrancelhas,
+    photoAlt: 'Vista frontal das sobrancelhas definidas',
     details: [
-      'Limpeza conforme o material',
-      'Orçamento conforme as medidas',
-      'Envie fotos e consulte o atendimento',
+      'Valorização do desenho natural',
+      'Cuidado em cada detalhe',
+      'Agendamento pelo WhatsApp',
     ],
   },
   {
-    title: 'Impermeabilização',
-    photo: impermeabilizacao,
-    photoAlt: 'Gotas de água sobre tecido impermeabilizado',
+    title: 'Epilação com cera',
+    photo: epilacao,
+    photoAlt: 'Detalhe da pele das pernas sem pelos aparentes',
     details: [
-      'Proteção contra líquidos',
-      'Indicação conforme o tecido',
-      'Orientações de cuidado e uso',
+      'Remoção de pelos com cera',
+      'Cuidados com a pele',
+      'Consulte as áreas de atendimento',
     ],
   },
 ] as const;
 export const serviceCatalog = [
-  'Higienização de estofados',
-  'Higienização de colchões',
-  'Higienização de tapetes',
-  'Impermeabilização de estofados',
+  'Extensão de cílios',
+  'Design de sobrancelhas',
+  'Epilação com cera',
 ] as const;

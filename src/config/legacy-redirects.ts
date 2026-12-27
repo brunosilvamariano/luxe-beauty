@@ -1,7 +1,7 @@
-/** URLs antigas encaminham para os conteúdos atuais do Fritz. */
+/** URLs antigas encaminham para os conteúdos atuais da Luxe Beauty. */
 export const legacyRedirects = [
   { source: '/servicos', destination: '/#servicos', permanent: true },
-  { source: '/sobre', destination: '/#sobre-a-fritz', permanent: true },
+  { source: '/sobre', destination: '/#sobre-a-luxe-beauty', permanent: true },
   {
     source: '/projetos/:path*',
     destination: '/#servicos',

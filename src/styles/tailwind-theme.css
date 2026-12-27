@@ -11,5 +11,7 @@
   --color-nude: var(--nude);
   --color-espresso: var(--espresso);
   --color-surface-soft: var(--surface-soft);
+  --color-surface-about: var(--surface-about);
+  --color-surface-card: var(--surface-card);
   --font-sans: var(--font-body), Arial, sans-serif;
 }

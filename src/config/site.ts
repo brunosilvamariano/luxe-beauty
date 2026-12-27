@@ -15,11 +15,11 @@ if (
 }
 
 export const site = {
-  name: 'Fritz — Higienização e impermeabilização',
+  name: 'Luxe Beauty — Janice',
   url: url.origin,
-  title: 'Higienização de estofados em Joinville | Fritz',
+  title: 'Luxe Beauty | Cílios, sobrancelhas e epilação em Joinville',
   description:
-    'Higienização e impermeabilização de estofados em Joinville e litoral norte de SC. Sofás, colchões e tapetes: peça seu orçamento pelo WhatsApp.',
+    'Cílios, design de sobrancelhas e epilação com cera em Joinville com Janice, da Luxe Beauty. Consulte os serviços e agende seu horário.',
   indexable:
     process.env.VERCEL_ENV !== 'preview' &&
     (!process.env.SITE_INDEXABLE || process.env.SITE_INDEXABLE === 'true'),

@@ -13,3 +13,5 @@ Framer Motion e suas dependências foram removidos porque nenhuma implementaçã
 Inter variável e Courgette Regular são arquivos locais TTF, com OFL preservada em src/assets/fonts. As duas famílias continuam nas demais seções. A abertura e o cabeçalho Luxe Beauty usam Host Grotesk variável local (300–800), solicitada expressamente para acompanhar a referência Adion. Fonte oficial: https://github.com/google/fonts/tree/main/ofl/hostgrotesk; SIL OFL preservada em src/assets/fonts/host-grotesk/OFL.txt. Todas são carregadas por next/font/local, sem requisições de fonte por CDN. Ícones de serviços derivam de Tabler, com licença MIT em src/assets/icons/tabler/LICENSE.
 
 Verificações: npm run check, npm test e npm run build.
+
+Os cards da Luxe Beauty usam os SVGs originais false-lashes, eyebrow e waxing-strip de IconOven, importados localmente de src/assets/icons/iconoven. Licença MIT e procedência na mesma pasta; caminhos vetoriais preservados. Nenhuma dependência nova ou requisição de ícones em tempo de execução. Catálogo: https://iconoven.com/icons/waxing-strip; licença: https://iconoven.com/licence/icons.

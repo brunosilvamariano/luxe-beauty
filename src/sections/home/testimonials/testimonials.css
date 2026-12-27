@@ -1041,8 +1041,12 @@
 
 #avaliacoes.google-reviews {
   background:
-    radial-gradient(ellipse at 10% 0, var(--champagne-150), transparent 60%),
-    linear-gradient(180deg, var(--champagne-100), var(--champagne-100));
+    radial-gradient(
+      ellipse at 0 50%,
+      color-mix(in srgb, var(--detail-rose) 38%, transparent),
+      transparent 60%
+    ),
+    var(--paper);
   color: var(--ink);
 }
 #avaliacoes .google-heading h2 {
@@ -1145,7 +1149,6 @@
 #avaliacoes .reviews-progress::-webkit-progress-value {
   background: var(--brand);
   border-radius: 999px;
-  transition: width 0.3s ease;
 }
 #avaliacoes .reviews-progress::-moz-progress-bar {
   background: var(--brand);
@@ -1154,10 +1157,5 @@
 @media (width<=374px) {
   #avaliacoes .google-heading h2 {
     font-size: clamp(1.5rem, 8.6vw, 2rem);
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  #avaliacoes .reviews-progress::-webkit-progress-value {
-    transition: none;
   }
 }

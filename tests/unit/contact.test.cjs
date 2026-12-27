@@ -10,17 +10,17 @@ test('link sem contexto usa a mensagem geral', () => {
   assert.ok(url.startsWith(`https://wa.me/${contact.whatsappNumber}?text=`));
   assert.equal(
     text(url),
-    'Olá, equipe Fritz! Vim pelo site e gostaria de solicitar um orçamento para higienização ou impermeabilização. Posso enviar fotos do estofado e informar meu bairro e cidade?',
+    'Olá, Luxe Beauty! Vim pelo site e gostaria de consultar os serviços e agendar um horário.',
   );
 });
 
 test('contexto entra na mensagem e é codificado na URL', () => {
-  const url = whatsappUrl('sofás & cadeiras');
+  const url = whatsappUrl('cílios & sobrancelhas');
   assert.equal(url.includes(' '), false);
   assert.equal(url.includes('&'), false);
   assert.equal(
     text(url),
-    'Olá! Conheci o Fritz pelo site e gostaria de conversar sobre sofás & cadeiras.',
+    'Olá! Conheci a Luxe Beauty pelo site e gostaria de conversar sobre cílios & sobrancelhas.',
   );
 });
 

@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
+import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import WhatsAppIcon from '@/components/ui/icons';
@@ -191,7 +193,17 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
     >
       <div className="process-heading">
         <div data-reveal>
-          <p className="eyebrow">COMO FUNCIONA</p>
+          <p className="eyebrow">
+            <Image
+              src={beautyIcon}
+              width={24}
+              height={24}
+              alt=""
+              aria-hidden="true"
+              className="process-beauty-icon"
+            />
+            COMO FUNCIONA
+          </p>
           <h2 id="process-title">
             Seu atendimento,
             <br />
@@ -200,11 +212,17 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
         </div>
         <div className="process-intro" data-reveal>
           <p>
-            Envie fotos, combine o atendimento e siga as orientações do Fritz
-            para cuidar do seu estofado.
+            Converse com a Janice, escolha seu cuidado e combine seu horário na
+            Luxe Beauty.
           </p>
-          <a className="button primary process-cta" href={contactUrl}>
-            Solicitar orçamento{' '}
+          <a
+            className="button primary process-cta"
+            href={contactUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Agendar com a Janice pelo WhatsApp (abre em nova aba)"
+          >
+            Agendar com a Janice{' '}
             <span>
               <WhatsAppIcon size={18} />
             </span>
