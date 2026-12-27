@@ -216,7 +216,7 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
             Luxe Beauty.
           </p>
           <a
-            className="button primary process-cta"
+            className="button primary process-cta booking-cta"
             href={contactUrl}
             target="_blank"
             rel="noopener noreferrer"

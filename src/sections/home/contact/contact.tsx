@@ -52,7 +52,7 @@ export function Contact() {
         </p>
         <div className="contact-actions">
           <a
-            className="button light"
+            className="button light booking-cta"
             href={contactUrl}
             target="_blank"
             rel="noopener noreferrer"

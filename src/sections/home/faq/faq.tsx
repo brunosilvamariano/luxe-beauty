@@ -47,7 +47,7 @@ export function Faq() {
           antes de escolher seu cuidado.
         </p>
         <a
-          className="button primary faq-cta"
+          className="button primary faq-cta booking-cta"
           href={contactUrl}
           target="_blank"
           rel="noopener noreferrer"

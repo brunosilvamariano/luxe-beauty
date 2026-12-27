@@ -93,7 +93,7 @@ export function Services() {
                   ))}
                 </ul>
                 <a
-                  className="service-card-action tw:flex tw:items-center tw:justify-between tw:gap-3"
+                  className="service-card-action booking-cta tw:flex tw:items-center tw:justify-between tw:gap-3"
                   href={luxeBeautyBookingUrl()}
                   aria-label={`Agendar ${title.toLowerCase()} pelo WhatsApp`}
                 >
@@ -107,15 +107,6 @@ export function Services() {
           ))}
         </div>
       </div>
-      <svg
-        className="about-section-divider"
-        viewBox="0 0 1440 100"
-        preserveAspectRatio="none"
-        aria-hidden="true"
-        focusable="false"
-      >
-        <path d="M0 58C270 84 440 12 720 28S1180 78 1440 48V100H0Z" />
-      </svg>
     </section>
   );
 }

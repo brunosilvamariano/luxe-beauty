@@ -1,3 +1,7 @@
+# Ritmo entre seções, CTAs coerentes e marquee
+
+Remover onda do About e usar divisões retas discretas. Compactar hero mobile retirando altura mínima de tela e reduzir espaçamentos somados. CTAs com mesma tipografia, vinho, cantos de 16px e ícone circular; contraste pérola no contato escuro. Faixa de serviços com LoopMarquee existente, radial rosa/vinho, topo arredondado, pausa e movimento reduzido. Preservar fontes, fotos, textos, âncoras e cena de rolagem do processo. Sem dependências ou arquitetura nova.
+
 # Títulos editoriais, FAQ centralizado e hero mobile
 
 Adaptar a composição das capturas Adion fornecidas pelo usuário: títulos em duas linhas com pequeno selo inclinado entre elas, nos Serviços e FAQ. Preservar as famílias locais atuais, os papéis tipográficos compartilhados e toda a paleta rosa antigo/vinho/pérola. FAQ em coluna central, introdução acima e perguntas em painel rosa suave com cards claros, mantendo textos, links, accordion nativo e teclado. Não copiar cores, fontes ou conteúdo da referência. No hero mobile, aumentar moderadamente o título e a altura das cinco fotos reais sem alargar o leque; ajustar a faixa de recorte para esconder o traço central do E com medidas proporcionais à fonte. Validar em 320, 375, 390 e 425px e desktop, sem overflow. Sem novas dependências ou mudanças de arquitetura.

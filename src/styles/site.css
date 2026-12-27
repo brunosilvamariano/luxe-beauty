@@ -1046,3 +1046,95 @@ em {
   -webkit-mask: none;
   mask: none;
 }
+
+/* Shared booking action across every section; pearl contrast on dark contact. */
+#conteudo
+  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  .booking-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 54px;
+  max-width: 100%;
+  padding: 8px 9px 8px 20px;
+  border: 1px solid var(--brand);
+  border-radius: 16px;
+  background: var(--brand);
+  color: var(--white);
+  box-shadow: 0 8px 20px -13px var(--brand-deep);
+  font-family: var(--font-body), Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: var(--weight-action);
+  line-height: 1.5;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+#conteudo .booking-cta::before,
+#conteudo .booking-cta::after {
+  content: none;
+}
+#conteudo
+  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  .booking-cta
+  > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--champagne-100);
+  color: var(--brand);
+  box-shadow: none;
+  transform: none;
+}
+#conteudo
+  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  .booking-cta:is(:hover, :focus-visible) {
+  background: var(--brand-hover);
+  color: var(--white);
+  border-color: var(--brand-hover);
+}
+#conteudo .booking-cta:focus-visible {
+  outline: 3px solid var(--brand-soft);
+  outline-offset: 5px;
+}
+#conteudo #contato .booking-cta {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--brand-deep);
+}
+#conteudo #contato .booking-cta:is(:hover, :focus-visible) {
+  background: var(--detail-rose);
+  border-color: var(--detail-rose);
+  color: var(--brand-deep);
+}
+#conteudo #contato .booking-cta > span {
+  background: var(--brand);
+  color: var(--white);
+}
+/* Section rhythm: straight edges, no decorative waves. */
+#conteudo > :is(.services, .google-reviews, .faq) {
+  border-top: 1px solid var(--line);
+}
+#conteudo > :is(.services, .about, .google-reviews, .faq) {
+  padding-block: clamp(56px, 6vw, 88px);
+}
+#sobre::before {
+  border-top: 1px solid var(--line);
+}
+@media (width <= 767px) {
+  #conteudo > :is(.services, .about, .google-reviews, .faq) {
+    padding-block: 48px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #conteudo .booking-cta {
+    transition: none;
+  }
+}

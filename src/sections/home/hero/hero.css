@@ -6,7 +6,7 @@
   position: relative;
   isolation: isolate;
   overflow: clip;
-  padding: 30px 30px 120px;
+  padding: 30px 30px 64px;
   background: var(--paper);
   color: var(--brand-deep);
   font-family: var(--font-host-grotesk), Arial, sans-serif;
@@ -277,10 +277,9 @@
     --photo-width: 25vw;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: clamp(36px, 6svh, 56px);
-    min-height: calc(100svh - 75px);
-    padding: clamp(24px, 4svh, 38px) 20px 64px;
+    justify-content: flex-start;
+    gap: 32px;
+    padding: 28px 20px 28px;
   }
   .luxe-hero-copy {
     width: 100%;
@@ -292,8 +291,8 @@
     letter-spacing: -0.2604167vw;
   }
   .luxe-hero-title::after {
-    inset-block-start: 43%;
-    height: 16%;
+    inset-block-start: 45%;
+    height: 14%;
   }
   .luxe-hero-side {
     display: none;

@@ -4,17 +4,6 @@
   isolation: isolate;
   background: var(--paper);
 }
-.about-section-divider {
-  position: absolute;
-  z-index: 4;
-  pointer-events: none;
-  width: 100%;
-  height: clamp(32px, 4.5vw, 72px);
-  bottom: -1px;
-  left: 0;
-  display: block;
-  fill: var(--surface-about);
-}
 .services .section-head {
   display: flex;
   align-items: flex-end;

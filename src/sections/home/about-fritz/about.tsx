@@ -175,7 +175,7 @@ export function About() {
           </span>
         </div>
         <a
-          className="button primary about-cta"
+          className="button primary about-cta booking-cta"
           href={contactUrl}
           target="_blank"
           rel="noopener noreferrer"

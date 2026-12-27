@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import WhatsAppIcon from '@/components/ui/icons';
 import { luxeBeautyBookingUrl } from '@/config/contact';
 import { hostGrotesk } from '@/styles/fonts';
 import { heroContent } from './hero.content';
@@ -21,10 +22,13 @@ export function Hero() {
           </h1>
           <p className="luxe-hero-description">{heroContent.description}</p>
           <a
-            className="luxe-hero-booking tw:inline-flex tw:items-center tw:justify-center"
+            className="luxe-hero-booking booking-cta tw:inline-flex tw:items-center tw:justify-center"
             href={luxeBeautyBookingUrl()}
           >
-            <span className="luxe-booking-label">{heroContent.cta}</span>
+            {heroContent.cta}
+            <span>
+              <WhatsAppIcon size={18} />
+            </span>
           </a>
         </div>
         <nav className="luxe-hero-side" aria-label="Acesso rápido">
