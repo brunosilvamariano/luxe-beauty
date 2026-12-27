@@ -157,3 +157,48 @@
     transition: none;
   }
 }
+
+/* Preserve the centered editorial FAQ while matching the reference footprint. */
+#conteudo > #duvidas {
+  min-height: var(--height-faq);
+  padding-block: 38px;
+  gap: 24px;
+  align-content: center;
+}
+.faq-intro {
+  max-width: 740px;
+}
+.faq-list {
+  padding: 12px;
+  gap: 8px;
+}
+#duvidas summary {
+  padding: 12px 18px;
+  min-height: 48px;
+}
+.faq-answer {
+  padding: 0 18px 18px;
+}
+@media (width >= 768px) {
+  .faq-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px 24px;
+  }
+  .faq-heading {
+    grid-column: 1 / -1;
+  }
+  .faq-intro > p:not(.eyebrow) {
+    margin: 0;
+    text-align: left;
+  }
+  #duvidas .faq-cta {
+    margin: 0;
+  }
+}
+@media (width <= 767px) {
+  #conteudo > #duvidas {
+    padding-block: 51px;
+  }
+}

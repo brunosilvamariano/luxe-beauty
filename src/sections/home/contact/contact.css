@@ -471,3 +471,15 @@
   outline: 2px solid var(--champagne-100);
   outline-offset: 5px;
 }
+
+@media (width <= 767px) {
+  #contato.contact-centered {
+    padding-block: 51.5px;
+    min-height: 555px;
+  }
+}
+@media (width <= 359px) {
+  #contato.contact-centered {
+    min-height: 617px;
+  }
+}

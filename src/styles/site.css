@@ -1123,18 +1123,40 @@ em {
   border-top: 1px solid var(--line);
 }
 #conteudo > :is(.services, .about, .google-reviews, .faq) {
-  padding-block: clamp(56px, 6vw, 88px);
+  padding-block: 116px;
 }
 #sobre::before {
   border-top: 1px solid var(--line);
 }
 @media (width <= 767px) {
   #conteudo > :is(.services, .about, .google-reviews, .faq) {
-    padding-block: 48px;
+    padding-block: 75px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
   #conteudo .booking-cta {
     transition: none;
+  }
+}
+
+#conteudo > #servicos {
+  min-height: var(--height-services);
+  display: grid;
+  align-content: center;
+}
+#conteudo > #sobre {
+  min-height: var(--height-about);
+}
+#rodape {
+  min-height: var(--height-footer);
+}
+@media (768px <= width < 992px) {
+  #conteudo > #sobre {
+    padding-block: 80px;
+  }
+}
+@media (width <= 767px) {
+  #conteudo > #sobre {
+    padding-block: 72px;
   }
 }

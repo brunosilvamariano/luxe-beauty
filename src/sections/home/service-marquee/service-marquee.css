@@ -115,3 +115,18 @@
     mask-image: none;
   }
 }
+
+#conexoes.signature-marquee {
+  min-height: 103px;
+  padding-block: 16px;
+}
+.signature-label {
+  margin-bottom: 12px;
+}
+@media (width <= 767px) {
+  #conexoes .signature-label {
+    font-size: 12px;
+    white-space: nowrap;
+    letter-spacing: 0.02em;
+  }
+}

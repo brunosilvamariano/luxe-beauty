@@ -1159,3 +1159,18 @@
     font-size: clamp(1.5rem, 8.6vw, 2rem);
   }
 }
+
+#avaliacoes.google-reviews {
+  min-height: var(--height-reviews);
+  padding-block: 90px;
+}
+@media (width <= 767px) {
+  #avaliacoes.google-reviews {
+    padding-block: 72px;
+  }
+}
+@media (width <= 359px) {
+  #avaliacoes.google-reviews {
+    padding-block: 70px;
+  }
+}

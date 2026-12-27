@@ -66,3 +66,53 @@
   --leading-heading: 1.16;
   --tracking-heading: -0.04em;
 }
+
+/* Measured section footprints from the published reference, excluding the hero. */
+:root {
+  --height-services: clamp(921px, calc(812px + 10.625vw), 971px);
+  --height-about: clamp(825px, calc(808px + 1.6667vw), 832px);
+  --height-process: clamp(581px, calc(754px - 12vw), 631px);
+  --height-reviews: clamp(869px, calc(848px + 1.4584vw), 876px);
+  --height-faq: clamp(774px, calc(867.4px - 6.486vw), 801px);
+  --height-footer: clamp(767px, calc(582.4px + 18.0289vw), 842px);
+}
+@media (768px <= width < 1024px) {
+  :root {
+    --height-services: 1432px;
+    --height-about: 1140px;
+    --height-process: 695px;
+    --height-reviews: 1219px;
+    --height-faq: 885px;
+    --height-footer: 869px;
+  }
+}
+@media (width <= 767px) {
+  :root {
+    --height-services: 1875px;
+    --height-about: 1070px;
+    --height-process: 1295px;
+    --height-reviews: 1039px;
+    --height-faq: 1087px;
+    --height-footer: 941px;
+  }
+}
+@media (410px <= width <= 767px) {
+  :root {
+    --height-services: 1898px;
+    --height-about: 1112px;
+    --height-process: 1238px;
+    --height-reviews: 1016px;
+    --height-faq: 1069px;
+    --height-footer: 954px;
+  }
+}
+@media (width <= 359px) {
+  :root {
+    --height-services: 1941px;
+    --height-about: 1091px;
+    --height-process: 1554px;
+    --height-reviews: 1073px;
+    --height-faq: 1235px;
+    --height-footer: 969px;
+  }
+}

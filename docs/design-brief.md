@@ -1,3 +1,7 @@
+# Alturas das seções alinhadas ao Fritz
+
+Pedido: preservar integralmente o hero e alinhar a altura das demais seções à referência publicada. Medidas reais em 1440px: Serviços965, Sobre832, faixa103, Processo581, Avaliações869, FAQ774, Contato680 e rodapé842px. Em390px: Serviços1875, Sobre1070, faixa103, Processo1295, Avaliações1039, FAQ1087, Contato555 e rodapé941px. Restaurar respiros de116/75px onde apropriado, ajustar composição e usar alturas mínimas responsivas, nunca height fixa com corte. Preservar conteúdo, famílias, paleta, CTA, accordion e efeitos. FAQ centralizado mais compacto; sua altura pode crescer conforme resposta aberta ou zoom. Seção antes/depois ausente por falta de material estético real, não reintroduzir.
+
 # Revisão da seção Como funciona
 
 Usar a estrutura da captura Fritz como referência: título e introdução lado a lado no desktop, quatro etapas alinhadas com números e linha de progresso; adaptar integralmente ao atendimento presencial da Janice. Preservar fontes, rosa/vinho, CTA compartilhado e animação de progresso. Duas colunas no tablet e linha vertical no celular. Reduzir descrições sem inventar dados, eliminar a cascata de estilos legados e evitar a cena fixa quando não couber na tela.
