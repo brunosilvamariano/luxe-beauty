@@ -25,6 +25,7 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
       {
         motion: '(prefers-reduced-motion: no-preference)',
         mobile: '(max-width: 767px)',
+        desktop: '(min-width: 1024px)',
       },
       (context) => {
         const viewportHeight = window.innerHeight;
@@ -83,7 +84,12 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
             });
           };
         }
-        if (!context.conditions?.motion || viewportHeight < 640) return;
+        if (
+          !context.conditions?.motion ||
+          viewportHeight < 640 ||
+          !context.conditions?.desktop
+        )
+          return;
         root.classList.add('is-scroll-scene');
         if (root.offsetHeight > viewportHeight - 100) {
           root.classList.remove('is-scroll-scene');

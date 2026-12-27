@@ -1,3 +1,7 @@
+# Revisão da seção Como funciona
+
+Usar a estrutura da captura Fritz como referência: título e introdução lado a lado no desktop, quatro etapas alinhadas com números e linha de progresso; adaptar integralmente ao atendimento presencial da Janice. Preservar fontes, rosa/vinho, CTA compartilhado e animação de progresso. Duas colunas no tablet e linha vertical no celular. Reduzir descrições sem inventar dados, eliminar a cascata de estilos legados e evitar a cena fixa quando não couber na tela.
+
 # Ritmo entre seções, CTAs coerentes e marquee
 
 Remover onda do About e usar divisões retas discretas. Compactar hero mobile retirando altura mínima de tela e reduzir espaçamentos somados. CTAs com mesma tipografia, vinho, cantos de 16px e ícone circular; contraste pérola no contato escuro. Faixa de serviços com LoopMarquee existente, radial rosa/vinho, topo arredondado, pausa e movimento reduzido. Preservar fontes, fotos, textos, âncoras e cena de rolagem do processo. Sem dependências ou arquitetura nova.
