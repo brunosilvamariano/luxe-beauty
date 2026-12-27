@@ -144,18 +144,40 @@ export default function Experience({ children }: { children: ReactNode }) {
     const hero = el.querySelector<HTMLElement>('#inicio');
     const heroHeading = el.querySelector<HTMLElement>('#hero-title');
     const header = el.querySelector<HTMLElement>('.header');
+    const sectionLinks = Array.from(
+      el.querySelectorAll<HTMLAnchorElement>('.luxe-docked-nav a'),
+    );
     const headerOffset =
       Number.parseFloat(
         getComputedStyle(document.documentElement).scrollPaddingTop,
       ) || 100;
     const syncHeader = () => {
-      if (hero && header)
-        header.classList.toggle(
-          'is-docked',
-          window.matchMedia('(max-width: 767px)').matches
-            ? window.scrollY > 20
-            : !hero || hero.getBoundingClientRect().bottom <= headerOffset + 1,
-        );
+      if (!header) return;
+      const docked = Boolean(
+        hero && hero.getBoundingClientRect().bottom <= headerOffset + 1,
+      );
+      if (docked !== header.classList.contains('is-docked')) setOpen(false);
+      header.classList.toggle('is-docked', docked);
+      if (docked && window.matchMedia('(min-width: 1100px)').matches)
+        setOpen(false);
+
+      let activeHash = '';
+      if (docked) {
+        sectionLinks.forEach((link) => {
+          const target = document.getElementById(link.hash.slice(1));
+          const anchor =
+            link.hash === '#como-funciona'
+              ? target?.closest<HTMLElement>('.process-region') || target
+              : target;
+          if (anchor && anchor.getBoundingClientRect().top <= headerOffset + 24)
+            activeHash = link.hash;
+        });
+      }
+      sectionLinks.forEach((link) => {
+        if (link.hash === activeHash)
+          link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
     };
     const heroObserver = new IntersectionObserver(syncHeader, {
       threshold: 0,
@@ -187,10 +209,14 @@ export default function Experience({ children }: { children: ReactNode }) {
           `${bounds.left + bounds.width / 2}px`,
         );
       }
+      syncHeader();
     };
     const heroResize = new ResizeObserver(syncHeaderWidth);
     if (hero) heroResize.observe(hero);
     if (heroHeading) heroResize.observe(heroHeading);
+    hero?.querySelectorAll<HTMLElement>('.luxe-vertical').forEach((rail) => {
+      heroResize.observe(rail);
+    });
     let headerFrame = 0;
     const onHeaderScroll = () => {
       if (!headerFrame)

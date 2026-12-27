@@ -18,6 +18,15 @@ export function Header() {
     <header className={`header luxe-header ${hostGrotesk.variable}`}>
       <div className="luxe-header-inner tw:flex tw:items-center tw:justify-between">
         <Brand />
+        <nav className="luxe-docked-nav" aria-label="Navegação das seções">
+          {navigation
+            .filter(({ href }) => href !== '/#inicio')
+            .map(({ href, label }) => (
+              <a key={href} href={href}>
+                {label}
+              </a>
+            ))}
+        </nav>
         <button
           type="button"
           className="menu-toggle luxe-menu-toggle"
