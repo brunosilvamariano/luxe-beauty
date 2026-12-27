@@ -86,36 +86,9 @@ export default function Experience({ children }: { children: ReactNode }) {
       },
       el,
     );
-    const toggle = el.querySelector<HTMLButtonElement>('.menu-toggle');
-    const menu = el.querySelector<HTMLElement>('.mobile-menu');
-    const setOpen = (open: boolean) => {
-      toggle?.setAttribute('aria-expanded', String(open));
-      toggle?.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-      if (!open && menu?.contains(document.activeElement)) toggle?.focus();
-      menu?.toggleAttribute('inert', !open);
-      el.classList.toggle('menu-open', open);
+    const closeMenu = () => {
+      el.querySelector('.header')?.dispatchEvent(new Event('close-menu'));
     };
-    const click = () =>
-      setOpen(toggle?.getAttribute('aria-expanded') !== 'true');
-    const close = (event: Event) => {
-      if ((event.target as Element).closest('a')) setOpen(false);
-    };
-    const keyboard = (event: KeyboardEvent) => {
-      if (
-        event.key === 'Escape' &&
-        toggle?.getAttribute('aria-expanded') === 'true'
-      ) {
-        setOpen(false);
-        toggle.focus();
-      }
-    };
-    const outside = (event: PointerEvent) => {
-      if (!(event.target as Element).closest('.header')) setOpen(false);
-    };
-    toggle?.addEventListener('click', click);
-    menu?.addEventListener('click', close);
-    document.addEventListener('keydown', keyboard);
-    document.addEventListener('pointerdown', outside);
     const floating = el.querySelector('.floating-contact');
     const contact = el.querySelector('#contato');
     const footerBase = el.querySelector('.footer-base');
@@ -156,10 +129,10 @@ export default function Experience({ children }: { children: ReactNode }) {
       const docked = Boolean(
         hero && hero.getBoundingClientRect().bottom <= headerOffset + 1,
       );
-      if (docked !== header.classList.contains('is-docked')) setOpen(false);
+      if (docked !== header.classList.contains('is-docked')) closeMenu();
       header.classList.toggle('is-docked', docked);
       if (docked && window.matchMedia('(min-width: 1100px)').matches)
-        setOpen(false);
+        closeMenu();
 
       let activeHash = '';
       if (docked) {
@@ -242,7 +215,7 @@ export default function Experience({ children }: { children: ReactNode }) {
         return;
       if (navigateAnchor(url.hash)) {
         event.preventDefault();
-        setOpen(false);
+        closeMenu();
       }
     };
     el.addEventListener('click', navigateSection);
@@ -256,10 +229,6 @@ export default function Experience({ children }: { children: ReactNode }) {
       heroResize.disconnect();
       window.removeEventListener('scroll', onHeaderScroll);
       cancelAnimationFrame(headerFrame);
-      toggle?.removeEventListener('click', click);
-      menu?.removeEventListener('click', close);
-      document.removeEventListener('keydown', keyboard);
-      document.removeEventListener('pointerdown', outside);
     };
   }, [pathname]);
   return (

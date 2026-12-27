@@ -68,9 +68,9 @@
   flex-direction: column;
   position: absolute;
   top: calc(100% - 4px);
-  right: 30px;
+  right: 0;
   left: auto;
-  width: min(430px, calc(100vw - 40px));
+  width: min(430px, 100%);
   max-height: calc(100dvh - 110px);
   overflow-y: auto;
   gap: 0;
@@ -89,7 +89,7 @@
     transform 0.2s,
     visibility 0.2s;
 }
-.menu-open .luxe-header .luxe-menu {
+.luxe-header .menu-open .luxe-menu {
   visibility: visible;
   opacity: 1;
   transform: none;
@@ -146,7 +146,6 @@
     width: 115px;
   }
   .luxe-header .luxe-menu {
-    right: 20px;
     max-height: calc(100dvh - 95px);
     padding: 20px 23px;
   }
@@ -205,8 +204,6 @@
   animation: luxe-header-dock-in 0.3s ease-out both;
 }
 .luxe-header.is-docked .luxe-menu {
-  right: 0;
-  width: min(430px, 100%);
   border-radius: 18px;
 }
 @media (min-width: 1100px) {
