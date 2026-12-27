@@ -1,3 +1,6 @@
+'use client';
+
+import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 import WhatsAppIcon from '@/components/ui/icons';
 import { luxeBeautyBookingUrl } from '@/config/contact';
@@ -5,6 +8,32 @@ import { contactContent, contactPhotos } from './contact.content';
 import './contact.css';
 
 export function Contact() {
+  const gallery = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const viewport = gallery.current;
+    const group = viewport?.querySelector<HTMLElement>(
+      '.contact-gallery-group',
+    );
+    if (!viewport || !group) return;
+
+    const measure = () => {
+      const distance = group.getBoundingClientRect().width;
+      const speed = viewport.clientWidth * 0.08;
+      if (distance > 0 && speed > 0) {
+        viewport.style.setProperty(
+          '--contact-loop-duration',
+          `${distance / speed}s`,
+        );
+      }
+    };
+    const observer = new ResizeObserver(measure);
+    observer.observe(viewport);
+    observer.observe(group);
+    measure();
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section
       id="contato"
@@ -23,8 +52,21 @@ export function Contact() {
       </div>
       <section
         className="contact-gallery"
+        ref={gallery}
         aria-label="Trabalhos reais da Luxe Beauty"
       >
+        {[false, true].map((bottom) => (
+          <svg
+            key={String(bottom)}
+            className={`contact-gallery-mask${bottom ? ' contact-gallery-mask--bottom' : ''}`}
+            viewBox="0 0 1000 64"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M0 0H1000V21Q500 107 0 21Z" />
+          </svg>
+        ))}
         <div className="contact-gallery-track">
           {[0, 1].map((group) => (
             <div
