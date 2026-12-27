@@ -1,96 +1,84 @@
 import Image from 'next/image';
-import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
 import WhatsAppIcon from '@/components/ui/icons';
-import { contact, luxeBeautyBookingUrl } from '@/config/contact';
-const contactUrl = luxeBeautyBookingUrl();
-import ParallaxImage from '@/components/ui/parallax-image';
-import lashesPhoto from '@/assets/images/pages/home/hero/trabalho-4.webp';
-import browsPhoto from '@/assets/images/pages/home/hero/trabalho-3.webp';
-import beautyPhoto from '@/assets/images/pages/home/hero/trabalho-6-normal.webp';
-import { contactContent } from './contact.content';
-
-const contactPhotos = [
-  { name: 'lashes', image: lashesPhoto },
-  { name: 'brows', image: browsPhoto },
-  { name: 'beauty', image: beautyPhoto },
-] as const;
+import { luxeBeautyBookingUrl } from '@/config/contact';
+import { contactContent, contactPhotos } from './contact.content';
+import './contact.css';
 
 export function Contact() {
   return (
     <section
       id="contato"
-      className="contact contact-centered shell"
+      className="contact-final"
       aria-labelledby="contact-title"
     >
-      <div className="contact-photos" aria-hidden="true">
-        {contactPhotos.map(({ name, image }) => (
-          <div className={`contact-photo contact-photo--${name}`} key={name}>
-            <ParallaxImage src={image} alt="" speed={0.025} />
-          </div>
-        ))}
-      </div>
-      <div className="contact-centered-inner" data-reveal>
-        <p className="contact-badge">
-          <Image
-            src={beautyIcon}
-            width={22}
-            height={22}
-            alt=""
-            aria-hidden="true"
-          />
-          Luxe Beauty · Janice
+      <div className="contact-final-intro wrap" data-reveal>
+        <p className="contact-final-label">
+          <span aria-hidden="true" />
+          Agende seu horário
         </p>
         <h2 id="contact-title">
-          {contactContent.title}
-          <br />
-          <em>{contactContent.accent}</em>
-          <span className="contact-period">.</span>
+          {contactContent.title} <em>{contactContent.accent}.</em>
         </h2>
-        <p className="contact-lead">
-          {contactContent.description}
-          <br className="desktop-break" /> {contactContent.guidance}
-        </p>
-        <div className="contact-actions">
-          <a
-            className="button light booking-cta"
-            href={contactUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Agendar com a Janice pelo WhatsApp (abre em nova aba)"
-          >
-            Agendar com a Janice{' '}
-            <span>
-              <WhatsAppIcon size={18} />
-            </span>
-          </a>
-          <a
-            className="contact-secondary"
-            href={contact.mapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Como chegar à Luxe Beauty no Google Maps (abre em nova aba)"
-          >
-            Como chegar
-          </a>
+        <p className="contact-final-description">{contactContent.guidance}</p>
+      </div>
+      <section
+        className="contact-gallery"
+        aria-label="Trabalhos reais da Luxe Beauty"
+      >
+        <div className="contact-gallery-track">
+          {[0, 1].map((group) => (
+            <div
+              className="contact-gallery-group"
+              key={group}
+              aria-hidden={group === 1 || undefined}
+            >
+              {[0, 1].map((copy) =>
+                contactPhotos.map(({ image, alt }) => (
+                  <figure
+                    className="contact-gallery-photo"
+                    key={`${copy}-${image.src}`}
+                    aria-hidden={copy === 1 || undefined}
+                  >
+                    <Image
+                      src={image}
+                      alt={group === 0 && copy === 0 ? alt : ''}
+                      fill
+                      sizes="(max-width: 767px) 150px, (max-width: 991px) 240px, 357px"
+                    />
+                  </figure>
+                )),
+              )}
+            </div>
+          ))}
         </div>
+      </section>
+      <div className="contact-final-actions">
         <a
-          className="contact-location"
-          href={contact.mapsUrl}
+          className="booking-cta"
+          href={luxeBeautyBookingUrl()}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Endereço da Luxe Beauty no Google Maps (abre em nova aba)"
+          aria-label="Agendar com a Janice pelo WhatsApp (abre em nova aba)"
         >
+          Agendar com a Janice{' '}
           <span>
-            {contact.address.street} · {contact.address.neighborhood}
-          </span>
-          <span>
-            {contact.address.city}, {contact.address.state} · CEP{' '}
-            {contact.address.postalCode}
+            <WhatsAppIcon size={18} />
           </span>
         </a>
       </div>
+      <label
+        className="contact-motion-control"
+        title="Pausar movimento das fotos"
+      >
+        <input
+          className="contact-motion-pause"
+          type="checkbox"
+          aria-label="Pausar movimento das fotos"
+        />
+        <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+          <path d="M3 2v8M9 2v8" stroke="currentColor" strokeWidth="2" />
+        </svg>
+      </label>
     </section>
   );
 }
-
-import './contact.css';

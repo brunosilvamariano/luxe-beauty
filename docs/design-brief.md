@@ -1,3 +1,9 @@
+# Paleta feminina confirmada e contato Virallhub
+
+O usuário forneceu a paleta exata #ffaec6, #d587a1, #ab607b, #803a55 e #56132f e aprovou a qualidade da direção clean, pedindo mais feminilidade, gelo, cinza fosco escuro e radiais elegantes em algumas seções. Aplicar as cinco cores em papéis distintos de realce; textos em grafite e bases claras alternadas, sem tingir tudo de rosa. Sobre em gelo com radial rosa discreto, processo rosado muito claro, avaliações brancas, FAQ gelo com painel blush, rodapé gelo/cinza. Preservar fontes e ajustes de espaços.
+
+Substituir somente a seção #contato acima do footer pela composição inspecionada de https://virallhub.webflow.io/: superfície cinza fosco escura, introdução centralizada, faixa contínua horizontal de fotos reais com máscara curva superior/inferior e CTA abaixo. Usar os trabalhos reais locais existentes; a referência contém vídeos de terceiros que não serão incorporados por não serem material da Janice. Galeria de fotos com pausa acessível e versão estática para movimento reduzido. Manter CTA WhatsApp e dados reais; mapa/endereço seguem no footer. Esta seção ganha a altura necessária à composição pedida, substituindo o alvo anterior do Fritz somente no contato. Sem novas dependências ou mudanças de arquitetura.
+
 # Correção de direção: clean com seções distintas
 
 O usuário rejeitou explicitamente o resultado mineral/bege por falta de limpeza e diferenciação. Substituir por branco puro e grafite azulado, alternando fundos azul gelo no About, lavanda clara no processo, branco em Serviços/Avaliações/FAQ e cinza azulado muito claro no rodapé. Marquee azul profundo com radial azul discreto; painel FAQ azul claro com cards brancos. Sem beige/bronze nem fundos repetidos em sequência. Tokens de superfície específicos para cada seção, com alturas, espaços e fontes preservados. Esta direção substitui a mineral anterior.

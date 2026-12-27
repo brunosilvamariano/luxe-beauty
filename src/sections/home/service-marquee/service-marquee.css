@@ -6,7 +6,11 @@
   padding-block: 26px 28px;
   color: var(--paper);
   background:
-    radial-gradient(ellipse at 0 0, var(--brand-soft), transparent 65%),
+    radial-gradient(
+      ellipse at 0 0,
+      color-mix(in srgb, var(--brand-soft) 80%, transparent),
+      transparent 65%
+    ),
     radial-gradient(ellipse at 55% 100%, var(--brand), transparent 70%),
     var(--brand-deep);
 }
