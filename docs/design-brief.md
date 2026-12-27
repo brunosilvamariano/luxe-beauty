@@ -1,3 +1,79 @@
+# Proporção exata do título de tablet no celular
+
+Remover as tentativas de máscara específica da letra E. O usuário quer o título aprovado de 768px reduzido proporcionalmente: fonte 12,5vw, entrelinha1 e tracking -2px escalado em relação a768px; faixa única em44% com12% de altura. Preservar a altura de tela mobile. Publicação do código solicitada no repositório brunosilvamariano/luxe-beauty.
+
+# Mobile em altura de tela e corte limpo no título
+
+Correção solicitada após capturas: remover sobra da barra do E no corte horizontal, aproximar a geometria das fotos à versão de 768px aprovada e ocupar a altura útil da tela mobile. Ajustar somente até 599px: faixa de corte proporcional à fonte com folga para antialiasing, hero com min-height de 100svh menos cabeçalho de 75px, distribuição vertical flexível e fotos em cinco posições com passos de 65%. Preservar fotos naturais, sombra única, desktop e tablet. Em telas baixas, permitir fluxo vertical em vez de cortar conteúdo.
+
+# Refinamento mobile preservando tablet aprovado
+
+O usuário aprovou a composição de 768px e rejeitou a de 425px. Alterar somente até 599px: restabelecer corte horizontal do título, etiquetas coloridas com cursores, fotos um pouco maiores e espaços proporcionais. Manter as cinco fotos naturais em leque com sombra única e navegação. Não alterar a composição aprovada a partir de 600px. Conferir 320, 390, 425 e 768px.
+
+# Cabeçalho alinhado aos textos verticais
+
+Correção explícita do usuário: no desktop, alinhar a borda esquerda da logo ao texto lateral Cílios/Sobrancelhas/Epilação e a borda direita do toggle ao texto lateral Serviços/Agendar, em vez de alinhar ao H1. Medir os dois limites reais e usar no padding do cabeçalho. Preservar composição mobile, fotos e demais efeitos.
+
+# Fotos naturais e sombra única do conjunto
+
+O usuário pediu retirar o tratamento de silhueta e usar as fotos normais. Restaurar as fotografias sem remoção de fundo, preservar a orientação corrigida das fotos 2 e 6, manter as cinco posições e dimensões. Remover fundos coloridos, janelas internas e sombras individuais. Aplicar um único drop-shadow ao container do leque, calculado sobre a composição das cinco imagens; nenhuma sombra em cada card. Demais efeitos, cores das etiquetas e alinhamento do cabeçalho preservados.
+
+# Correção dos recortes e da orientação
+
+O usuário apontou a falha dos recortes ampliados saindo em retângulos do topo dos cards. Corrigir: conter cada foto por inteiro no fundo colorido, alinhar à base, respeitar o recorte original e impedir transbordamento. Profundidade somente por sombra suave. Normalizar a orientação da quinta foto enviada (180 graus) e da foto 2 (90 graus) sem redesenhar pixels ou alterar resultados. Salvar derivados editorial PNG, mantendo os recortes originais intactos.
+
+# Ajuste de alinhamento, sombra e fundos dos recortes
+
+Pedido: destacar o texto lateral com sombra discreta, alinhar logo/menu às bordas do título principal e dar cor de fundo visível aos cinco recortes. Usar a medida real do H1 para a largura interna do cabeçalho, observando também mudanças de fonte e viewport. Fundos coloridos ocupam o card inteiro; silhuetas ligeiramente mais estreitas e avançadas acima do limite, sem moldura adicional. Preservar arquivos das fotos, leque e animações.
+
+# Quinta imagem e escala do leque
+
+Incluída a fotografia JPEG enviada durante a execução. Cinco cards na escala verificada da referência: 16vw no desktop, 23vw no celular; posições horizontais -130%, -65%, 0, 65%, 130% e rotações -10, -5, 0, 3 e 8 graus. A transparência foi preparada por image_gen e aplicada aos pixels originais, sem utilizar os rostos redesenhados. Prompt resumido: extrair apenas o fundo, manter canvas/orientação/posição originais e não retocar nem reconstruir partes ausentes. Os PNGs finais em hero/trabalho-N-recorte.png conservam os canais RGB originais; somente alfa difere.
+
+# Silhueta em primeiro plano nos cards
+
+Pedido: dar a impressão de que o rosto está ligeiramente à frente do card. Preparar recortes transparentes das quatro fotos reais com a ferramenta integrada image_gen, sem completar rostos fora do enquadramento. Usar somente a transparência resultante como máscara aplicada aos pixels da foto original, quando alinhada, para preservar o resultado real de cílios, sobrancelhas e pele. Não usar pixels redesenhados. Cards em fundos suaves, camada de rosto com pequeno avanço acima do limite e sombra localizada no contorno. Manter leque e animações existentes, sem nova dependência. Conferir o recorte e a legibilidade no desktop e celular. Não substituir a identidade das clientes nem suavizar resultados.
+
+# Revisão dos cards e movimentos conforme Adion
+
+O usuário rejeitou as molduras. Retirar o passe-partout: fotos reais preenchem os cards novamente, sem filtros ou alteração dos resultados. Adicionar rosa suave e sálvia nas etiquetas e lavanda no hover do CTA, em tokens. Cursores com geometria côncava, tamanho 20px, canto inferior afastado 18px vertical/20px horizontal, rotação 80 graus esquerda e 180 graus direita, conforme estilos públicos verificados. CTA entrada y30/opacity em 0,25s após 0,6s; hover revela camada clara curva em 0,6s. Etiquetas: entrada scale0 com back.out(2)/back.out(1.8), início1,97/2,23; oscilação y15 a0, 1s cada direção, linear, inícios2,29/2,86. Reutilizar GSAP local já instalado, sem scripts externos. Movimento reduzido mantém tudo estático e legível.
+
+# Composição editorial dos trabalhos — nude e champagne
+
+Pedido autorizado: compor as quatro fotos reais sobre fundos nude e champagne, na proporção dos cards da referência, sem alterar os resultados. Fazer a composição na interface, preservando os arquivos fotográficos: foto quadrada completa em janela interna com cantos suaves, respiro colorido em torno, sem retoque, filtro, remoção de fundo ou geração de partes do rosto. Manter o leque, inclinações, tipografia e etiquetas existentes. Cards na proporção 260:305, responsivos; fundos alternados em tokens. Nenhuma dependência ou recurso externo. Validar fotos carregadas, enquadramento integral, proporção e ausência de transbordamento.
+
+# Ajuste dos cursores das etiquetas
+
+Substituir os triângulos CSS por pequenos cursores SVG côncavos, com silhueta mais próxima da referência enviada. Preservar as etiquetas, os tons champagne e o leque. Nesta revisão, avaliar a direção de arte das fotografias sem alterar pele, cílios ou sobrancelhas, nem inventar partes fora do enquadramento.
+
+# Correção de direção — reproduzir a referência Adion
+
+O usuário rejeitou a interpretação suavizada e pediu seguir exatamente a referência, inclusive a fonte. Esta decisão substitui a inspiração livre anterior. Fonte verificada no site: Host Grotesk, peso 700 no título de 250px/225px e peso 400 nos textos e ações. Arquivo variável oficial google/fonts, licença SIL OFL em src/assets/fonts/host-grotesk. Carregar com next/font/local na abertura e cabeçalho. Ajustar proporcionalmente o título Luxe Beauty para acomodar o nome mais longo, preservando caixa alta, peso, entrelinha e corte horizontal no desktop. A logo SVG original continua no cabeçalho.
+
+Reproduzir cabeçalho sem CTA e frase central, margens de 30px desktop e 20px celular, menu de duas linhas. Hero sem eyebrow superior, segundo parágrafo, chamada manuscrita e molduras/legendas. Texto central, CTA simples, textos laterais verticais desktop, etiquetas flutuantes e fotos em leque também no celular. Usar quatro fotografias reais sem repetir uma quinta. Preservar marfim/espresso/champagne. Não inventar redes ou endereço. Atualizar somente o WhatsApp flutuante visível na abertura para o contato confirmado. Demais seções fora desta etapa.
+
+# Hero e cabeçalho Luxe Beauty — referência Adion
+
+Escopo: substituir somente a abertura e o cabeçalho com inspiração na composição observada em https://adionn.webflow.io/. Manter marfim, champagne e espresso, fontes locais e escalas compartilhadas. Marca vetorial ampliada ao centro, apresentação curta de cílios, sobrancelhas e epilação com cera, CTA de agendamento e quatro fotografias reais fornecidas pelo usuário dispostas em leque. Cabeçalho leve com logo horizontal, botão visível e menu expansível acessível. Adaptar o leque no celular para manter detalhes e evitar transbordamento. Animações suaves com suporte a movimento reduzido.
+
+WhatsApp confirmado pelo usuário: +55 47 98837-1308. Usar mensagens de agendamento próprias da Luxe Beauty na nova abertura; demais seções continuam pendentes de adaptação. Nenhuma técnica, resultado, depoimento, métrica ou localização nova será inventada. Não reaproveitar os contatos Fritz nos novos botões.
+
+Arquitetura por seção preservada, sem novos componentes ou dependências. Editar hero.tsx, hero.content.ts e hero.css existentes; header.tsx e header.css existentes; acrescentar fotografias locais WebP na pasta de imagens do hero e wordmark SVG na pasta existente luxe-beauty. Retirar a montagem PortraitTravel de page.tsx, pois sua origem era o retrato removido. Os demais efeitos e seções permanecem. Fotos preservadas em enquadramento e cor, apenas convertidas para WebP. Validar larguras 320, 390, 768 e 1440, menu, âncoras, teclado, carregamento de imagens e qualidade estática/build.
+
+# Luxe Beauty — logo vetorial
+
+Usar a marca enviada pelo usuário: manter símbolo e nome Luxe Beauty, retirar as duas linhas pequenas de serviços. Vetorizar os contornos em paths, sem fontes externas ou bitmap incorporado. Versão principal em champagne dourado sobre transparência; assinatura horizontal espresso para legibilidade no cabeçalho e rodapé claros. Preservar a geometria reconhecível da referência, sem criar nova marca. Não modificar hero, fotos ou textos comerciais nesta etapa.
+
+A ferramenta integrada image_gen foi usada para uma tentativa de limpeza da imagem, mas o bitmap retornado apresentou artefatos e foi descartado. Os SVGs finais foram vetorizados diretamente da imagem original enviada, isolando símbolo e nome, simplificando os contornos e ajustando curvas quadráticas. Sem bitmap incorporado e sem dependência de fontes. Prompt da tentativa: remover apenas as duas linhas pequenas de serviços, preservar símbolo e Luxe Beauty, fundo transparente, bordas limpas e dourado champagne discreto.
+
+# Direção atual — paleta premium para estética
+
+Escopo autorizado: alterar somente as cores para preparar a identidade visual de serviços de cílios, sobrancelhas e epilação. Não definir nome, marca, técnicas ou conteúdo comercial nesta etapa.
+
+Direção: marfim quente como base, espresso nos textos e ações, champagne e areia nos detalhes. Alternar superfícies claras com faixas espresso e gradientes tonais discretos. Evitar dourado claro em textos sobre fundo claro. Preservar cores oficiais das plataformas, fotografias, fontes, dimensões, navegação, animações e conteúdo. Recursos gráficos incorporados às imagens ficam para a futura troca de marca e fotos.
+
+Implementação: paleta central em src/styles/tokens.css, exposta ao Tailwind; atualizar as cores existentes nos arquivos responsáveis, sem novas camadas de sobrescrita, dependências ou mudança de arquitetura. Validar compilação, qualidade estática e contraste dos pares principais. A documentação abaixo registra o histórico anterior da Fritz.
+
 # Fritz — correção e limpeza
 
 ## Comparador, resumo Google e tablet — 10 de dezembro de 2026

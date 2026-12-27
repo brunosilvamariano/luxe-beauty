@@ -16,3 +16,13 @@ export const accent = localFont({
   preload: true,
   adjustFontFallback: 'Times New Roman',
 });
+
+/** Fonte da referência Adion, com licença OFL junto ao arquivo local. */
+export const hostGrotesk = localFont({
+  src: '../assets/fonts/host-grotesk/HostGrotesk-Variable.ttf',
+  variable: '--font-host-grotesk',
+  weight: '300 800',
+  display: 'swap',
+  preload: true,
+  adjustFontFallback: 'Arial',
+});

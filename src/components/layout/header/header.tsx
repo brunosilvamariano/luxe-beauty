@@ -1,12 +1,12 @@
-import HeaderStatus from './header-status';
-import WhatsAppIcon from '@/components/ui/icons';
-import { Brand as BrandLogo } from '@/components/layout/header/brand';
-import { whatsappUrl } from '@/config/contact';
-const contactUrl = whatsappUrl();
+import { Brand } from '@/components/layout/header/brand';
+import { hostGrotesk } from '@/styles/fonts';
+import { luxeBeautyBookingUrl } from '@/config/contact';
+import './header.css';
 
 const navigation = [
+  { href: '/#inicio', label: 'Início' },
   { href: '/#servicos', label: 'Serviços' },
-  { href: '/#sobre', label: 'Sobre o Fritz' },
+  { href: '/#sobre', label: 'Sobre' },
   { href: '/#como-funciona', label: 'Como funciona' },
   { href: '/#avaliacoes', label: 'Avaliações' },
   { href: '/#duvidas', label: 'Dúvidas' },
@@ -15,25 +15,12 @@ const navigation = [
 
 export function Header() {
   return (
-    <header className="header">
-      <div className="header-inner">
-        <BrandLogo />
-        <nav aria-label="Navegação principal">
-          {navigation.map(({ href, label }) => (
-            <a key={href} href={href}>
-              {label}
-            </a>
-          ))}
-        </nav>
-        <a className="header-cta" href={contactUrl}>
-          Solicitar orçamento{' '}
-          <span className="cta-whatsapp">
-            <WhatsAppIcon size={17} />
-          </span>
-        </a>
+    <header className={`header luxe-header ${hostGrotesk.variable}`}>
+      <div className="luxe-header-inner tw:flex tw:items-center tw:justify-between">
+        <Brand />
         <button
           type="button"
-          className="menu-toggle"
+          className="menu-toggle luxe-menu-toggle"
           aria-label="Abrir menu"
           aria-expanded="false"
           aria-controls="mobile-menu"
@@ -43,24 +30,21 @@ export function Header() {
         </button>
         <nav
           id="mobile-menu"
-          className="mobile-menu"
-          aria-label="Navegação mobile"
+          className="mobile-menu luxe-menu"
+          aria-label="Navegação principal"
           inert
         >
-          {navigation.map(({ href, label }) => (
+          {navigation.map(({ href, label }, index) => (
             <a key={href} href={href}>
               {label}
+              <span aria-hidden="true">(0{index + 1})</span>
             </a>
           ))}
-          <a href={contactUrl}>
-            Solicitar orçamento <WhatsAppIcon size={18} />
+          <a className="luxe-menu-booking" href={luxeBeautyBookingUrl()}>
+            Agendar horário<span aria-hidden="true">↗</span>
           </a>
-          <small>Cuidado com a sua casa.</small>
         </nav>
       </div>
-      <HeaderStatus />
     </header>
   );
 }
-
-import './header.css';

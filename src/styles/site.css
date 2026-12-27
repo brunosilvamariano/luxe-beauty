@@ -31,7 +31,7 @@ svg {
 }
 :focus-visible {
   outline-offset: 5px;
-  outline: 3px solid #2854d7;
+  outline: 3px solid var(--brand);
 }
 h1,
 h2,
@@ -153,7 +153,7 @@ em {
 }
 .floating-contact {
   z-index: 90;
-  border: 1px solid #f7f8fa;
+  border: 1px solid var(--paper);
   border-radius: 99px;
   align-items: center;
   gap: 10px;
@@ -216,7 +216,7 @@ em {
     backdrop-filter: blur(20px);
     visibility: hidden;
     opacity: 0;
-    border: 1px solid #f7f8fa;
+    border: 1px solid var(--paper);
     border-radius: 24px;
     flex-direction: column;
     gap: 0;
@@ -341,7 +341,7 @@ em {
 }
 .button {
   isolation: isolate;
-  border: 1px solid #f7f8faa6;
+  border: 1px solid color-mix(in srgb, var(--paper) 65.1%, transparent);
   border-radius: 99px;
   transition:
     box-shadow 0.3s,
@@ -367,14 +367,14 @@ em {
   transform: scaleX(0);
 }
 .button > span {
-  border: 1px solid #f7f8facc;
+  border: 1px solid color-mix(in srgb, var(--paper) 80%, transparent);
   transition:
     transform 0.3s,
     background 0.3s;
 }
 .button:focus-visible {
   outline-offset: 5px;
-  outline: 3px solid #2854d7;
+  outline: 3px solid var(--brand);
 }
 @media (hover: hover) {
   .button:hover {
@@ -427,8 +427,9 @@ em {
   position: absolute;
   inset: 0;
   -webkit-mask-image:
-    linear-gradient(#f7f8fa 0 0), linear-gradient(#f7f8fa 0 0);
-  mask-image: linear-gradient(#f7f8fa 0 0), linear-gradient(#f7f8fa 0 0);
+    linear-gradient(var(--paper) 0 0), linear-gradient(var(--paper) 0 0);
+  mask-image:
+    linear-gradient(var(--paper) 0 0), linear-gradient(var(--paper) 0 0);
   -webkit-mask-position:
     0 0,
     0 0;
@@ -474,7 +475,7 @@ em {
   display: inline-flex;
 }
 .services-discovery-icon {
-  border: 1px solid #e0e7f473;
+  border: 1px solid color-mix(in srgb, var(--champagne-200) 45.1%, transparent);
   border-radius: 12px;
   flex: 0 0 36px;
   place-items: center;
@@ -780,12 +781,12 @@ a {
 }
 
 ::selection {
-  background: #dce4ff;
-  color: #1e3a91;
+  background: var(--champagne-150);
+  color: var(--champagne-800);
 }
 
 :focus-visible {
-  outline-color: #2854d7;
+  outline-color: var(--brand);
 }
 
 em {
@@ -799,7 +800,8 @@ em {
 
 .button {
   box-shadow:
-    0 12px 24px -15px #20396b80,
+    0 12px 24px -15px
+      color-mix(in srgb, var(--champagne-900) 50.2%, transparent),
     inset 0 1px 0 #ffffff40;
 }
 
@@ -808,7 +810,8 @@ em {
 }
 
 .button:hover {
-  box-shadow: 0 16px 28px -15px #20396b90;
+  box-shadow: 0 16px 28px -15px
+    color-mix(in srgb, var(--champagne-900) 56.47%, transparent);
 }
 
 .primary {
@@ -817,7 +820,7 @@ em {
 }
 
 .primary:hover {
-  background: #1d44bd;
+  background: var(--champagne-700);
 }
 
 .light {
@@ -826,7 +829,7 @@ em {
 }
 
 .light > span {
-  background: #e8edfd;
+  background: var(--champagne-100);
 }
 
 .skip {
@@ -837,7 +840,8 @@ em {
   background: #fff;
   color: var(--blue);
   border-color: #fff;
-  box-shadow: 0 12px 28px -10px #263d6250;
+  box-shadow: 0 12px 28px -10px
+    color-mix(in srgb, var(--champagne-900) 31.37%, transparent);
 }
 
 @media (max-width: 767px) {
@@ -868,35 +872,40 @@ em {
 
 .button {
   border-color: #ffffffa6;
-  background: linear-gradient(145deg, #ffffff, #edf0f6);
-  color: #2446ae;
+  background: linear-gradient(145deg, #ffffff, var(--champagne-150));
+  color: var(--champagne-700);
   box-shadow:
-    7px 8px 17px #32466a20,
+    7px 8px 17px color-mix(in srgb, var(--champagne-800) 12.55%, transparent),
     -5px -5px 14px #ffffffd9,
     inset 0 1px 0 #ffffff;
 }
 
 .button:before {
-  background: linear-gradient(105deg, #dce8ff, #dce7ff);
+  background: linear-gradient(
+    105deg,
+    var(--champagne-150),
+    var(--champagne-150)
+  );
 }
 
 .button > span {
   background: #ffffffa6;
   border-color: #ffffffcc;
-  box-shadow: inset 1px 1px 3px #3e527514;
-  color: #2854d7;
+  box-shadow: inset 1px 1px 3px
+    color-mix(in srgb, var(--champagne-800) 7.84%, transparent);
+  color: var(--brand);
 }
 
 .button:focus-visible {
-  outline-color: #2854d7;
+  outline-color: var(--brand);
 }
 
 @media (hover: hover) {
   .button:hover {
-    background: linear-gradient(145deg, #fff, #edf0f6);
-    color: #2446ae;
+    background: linear-gradient(145deg, #fff, var(--champagne-150));
+    color: var(--champagne-700);
     box-shadow:
-      8px 10px 20px #32466a26,
+      8px 10px 20px color-mix(in srgb, var(--champagne-800) 14.9%, transparent),
       -5px -5px 14px #ffffffd9,
       inset 0 1px 0 #fff;
   }
@@ -904,49 +913,50 @@ em {
 
 .button:active {
   box-shadow:
-    inset 3px 3px 7px #32466a1f,
+    inset 3px 3px 7px
+      color-mix(in srgb, var(--champagne-800) 12.16%, transparent),
     inset -3px -3px 7px #fff;
 }
 
 .button {
-  border-color: #bdccef;
+  border-color: var(--champagne-300);
 }
 
 .button > span {
-  border-color: #cbd8f5;
+  border-color: var(--champagne-300);
 }
 
 @media (hover: hover) {
   .button:hover {
-    border-color: #a9bfe9;
+    border-color: var(--champagne-400);
   }
 }
 
 .button {
-  border-color: rgb(143 170 225/35%);
+  border-color: color-mix(in srgb, var(--champagne) 35%, transparent);
 }
 
 .button > span {
-  border-color: rgb(143 170 225/25%);
+  border-color: color-mix(in srgb, var(--champagne) 25%, transparent);
 }
 
 @media (hover: hover) {
   .button:hover {
-    border-color: rgb(143 170 225/50%);
+    border-color: color-mix(in srgb, var(--champagne) 50%, transparent);
   }
 }
 
 .button {
-  border-color: rgb(143 170 225/16%);
+  border-color: color-mix(in srgb, var(--champagne) 16%, transparent);
 }
 
 .button > span {
-  border-color: rgb(143 170 225/12%);
+  border-color: color-mix(in srgb, var(--champagne) 12%, transparent);
 }
 
 @media (hover: hover) {
   .button:hover {
-    border-color: rgb(143 170 225/28%);
+    border-color: color-mix(in srgb, var(--champagne) 28%, transparent);
   }
 }
 
@@ -962,9 +972,9 @@ em {
   background: conic-gradient(
     from var(--cta-border-angle),
     transparent 0deg 275deg,
-    #92aff02e 300deg,
-    #4c7ce3b3 325deg,
-    #7198ec66 343deg,
+    color-mix(in srgb, var(--champagne-400) 18.04%, transparent) 300deg,
+    color-mix(in srgb, var(--champagne-600) 70.2%, transparent) 325deg,
+    color-mix(in srgb, var(--champagne-500) 40%, transparent) 343deg,
     transparent 1turn
   );
 }
@@ -976,30 +986,35 @@ em {
 }
 
 .services-discovery {
-  color: #405371;
+  color: var(--champagne-800);
 }
 
 .services-discovery-icon {
-  border-color: #cfd9e773;
-  background: linear-gradient(145deg, #ffffffd9, #eaf0f580);
-  color: #49618b;
+  border-color: color-mix(in srgb, var(--champagne-300) 45.1%, transparent);
+  background: linear-gradient(
+    145deg,
+    #ffffffd9,
+    color-mix(in srgb, var(--champagne-150) 50.2%, transparent)
+  );
+  color: var(--champagne-700);
   box-shadow:
-    0 5px 10px -8px #32466a45,
+    0 5px 10px -8px color-mix(in srgb, var(--champagne-800) 27.06%, transparent),
     inset 0 1px 0 #fff;
 }
 
 @media (hover: hover) {
   .services-discovery:hover {
-    color: #2854d7;
+    color: var(--brand);
   }
 }
 
 @media (hover: hover) {
   .services-discovery:hover .services-discovery-icon {
-    background: #e6edff;
-    color: #2854d7;
+    background: var(--champagne-100);
+    color: var(--brand);
     box-shadow:
-      0 7px 13px -9px #32466a55,
+      0 7px 13px -9px
+        color-mix(in srgb, var(--champagne-800) 33.33%, transparent),
       inset 0 1px 0 #fff;
   }
 }

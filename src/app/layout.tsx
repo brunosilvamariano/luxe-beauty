@@ -9,11 +9,11 @@ import { siteMetadata } from '@/config/metadata';
 import { BusinessSchema } from '@/components/seo-business-schema';
 import { AnchorNavigation } from '@/components/layout/anchor-navigation';
 import WhatsAppIcon from '@/components/ui/icons';
-import { whatsappUrl } from '@/config/contact';
+import { luxeBeautyBookingUrl } from '@/config/contact';
 import '@/styles/globals.css';
 import '@/styles/site.css';
 
-export const viewport: Viewport = { themeColor: '#13213d' };
+export const viewport: Viewport = { themeColor: '#fcfaf7' };
 export const metadata: Metadata = siteMetadata;
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
@@ -29,8 +29,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Footer />
           <a
             className="floating-contact"
-            href={whatsappUrl()}
-            aria-label="Conversar com o Fritz pelo WhatsApp"
+            href={luxeBeautyBookingUrl()}
+            aria-label="Conversar com a Luxe Beauty pelo WhatsApp"
             data-track-contact="flutuante whatsapp"
           >
             <WhatsAppIcon size={29} />

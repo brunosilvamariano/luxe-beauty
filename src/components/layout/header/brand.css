@@ -7,44 +7,18 @@
   letter-spacing: normal;
 }
 .brand .brand-logo {
-  width: 38px;
-  height: 38px;
+  width: clamp(170px, 18vw, 240px);
+  height: auto;
   object-fit: contain;
   flex-shrink: 0;
-}
-.brand > .brand-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding: 0;
-  transform: none;
-  letter-spacing: normal;
-  color: var(--ink);
-}
-.brand-copy strong {
-  font-size: 30px;
-  font-weight: 600;
-  letter-spacing: -0.06em;
-  line-height: 1;
-}
-.brand-copy small {
-  font-size: 8px;
-  line-height: 1.4;
-  font-weight: 400;
 }
 .site-footer .brand {
   width: 240px;
   max-width: 100%;
 }
 @media (max-width: 767px) {
-  .brand-copy small {
-    display: none;
-  }
-  .brand-copy strong {
-    font-size: 28px;
-  }
   .brand .brand-logo {
-    width: 32px;
-    height: 32px;
+    width: 170px;
+    height: auto;
   }
 }

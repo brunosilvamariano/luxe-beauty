@@ -73,7 +73,11 @@
 }
 .footer-word span {
   padding-inline: 0.08em;
-  background: linear-gradient(180deg, #bacde9, #e9eff8);
+  background: linear-gradient(
+    180deg,
+    var(--champagne-300),
+    var(--champagne-150)
+  );
   background-clip: text;
   color: transparent;
 }

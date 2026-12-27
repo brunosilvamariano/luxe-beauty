@@ -16,3 +16,20 @@ export function whatsappUrl(context?: string) {
     encodeURIComponent(message)
   );
 }
+
+/** Contato confirmado para a nova abertura Luxe Beauty. */
+export const luxeBeautyContact = {
+  whatsappNumber: '5547988371308',
+  whatsappDisplay: '+55 47 98837-1308',
+} as const;
+
+export function luxeBeautyBookingUrl() {
+  const message =
+    'Olá, Luxe Beauty! Vim pelo site e gostaria de consultar os serviços e agendar um horário.';
+  return (
+    'https://wa.me/' +
+    luxeBeautyContact.whatsappNumber +
+    '?text=' +
+    encodeURIComponent(message)
+  );
+}

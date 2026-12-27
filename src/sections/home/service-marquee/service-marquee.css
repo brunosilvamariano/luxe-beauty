@@ -172,46 +172,51 @@
   }
 }
 .signature-marquee {
-  color: #eef3ff;
+  color: var(--champagne-100);
   background: linear-gradient(
     90deg,
-    #7ea6ff,
-    #2f63e6 20%,
-    #1f45c2 40%,
-    #11226a 70%,
-    #0a1230
+    var(--champagne-400),
+    var(--champagne-600) 20%,
+    var(--champagne-700) 40%,
+    var(--champagne-900) 70%,
+    var(--espresso)
   );
   box-shadow:
-    0 22px 44px -30px #0a1230b3,
-    0 -22px 44px -30px #0a123080,
+    0 22px 44px -30px color-mix(in srgb, var(--espresso) 70.2%, transparent),
+    0 -22px 44px -30px color-mix(in srgb, var(--espresso) 50.2%, transparent),
     inset 0 1px 0 #ffffff1f,
     inset 0 -1px 0 #ffffff0f;
 }
 .signature-marquee:before {
   background:
     radial-gradient(40% 140% at 18% 0, #ffffff26, transparent 70%),
-    radial-gradient(35% 120% at 85% 100%, #2f63e640, transparent 70%);
+    radial-gradient(
+      35% 120% at 85% 100%,
+      color-mix(in srgb, var(--champagne-600) 25.1%, transparent),
+      transparent 70%
+    );
 }
 .signature-marquee:after {
   background-image: radial-gradient(circle, #ffffff 0.7px, transparent 0.9px);
 }
 .signature-label {
-  color: #cddbff;
+  color: var(--champagne-200);
 }
 .signature-label b {
-  color: #a9c2ff;
-  text-shadow: 0 0 10px #a9c2ff99;
+  color: var(--champagne-300);
+  text-shadow: 0 0 10px
+    color-mix(in srgb, var(--champagne-300) 60%, transparent);
 }
 
 #inicio .hero-marquee .loop-item {
-  color: #eef3ff;
+  color: var(--champagne-100);
 }
 #conexoes .loop-item {
-  color: #f4f7ff;
+  color: var(--champagne-50);
 }
 .hero-marquee .loop-wave {
-  color: #a9c2ff;
+  color: var(--champagne-300);
 }
 #conexoes .loop-wave {
-  color: #b9ceff;
+  color: var(--champagne-300);
 }

@@ -1,4 +1,3 @@
-import PortraitTravel from '@/components/ui/portrait-travel';
 import { Hero } from '@/sections/home/hero/hero';
 import { Services } from '@/sections/home/services/services';
 import { About } from '@/sections/home/about-fritz/about';
@@ -11,21 +10,18 @@ import { Contact } from '@/sections/home/contact/contact';
 import { whatsappUrl } from '@/config/contact';
 export default function Home() {
   return (
-    <>
-      <PortraitTravel />
-      <main id="conteudo" tabIndex={-1}>
-        <Hero />
-        <Services />
-        <About />
-        <ServiceMarquee />
-        <div className="process-region">
-          <Process contactUrl={whatsappUrl()} />
-        </div>
-        <BeforeAfter />
-        <Testimonials />
-        <Faq />
-        <Contact />
-      </main>
-    </>
+    <main id="conteudo" tabIndex={-1}>
+      <Hero />
+      <Services />
+      <About />
+      <ServiceMarquee />
+      <div className="process-region">
+        <Process contactUrl={whatsappUrl()} />
+      </div>
+      <BeforeAfter />
+      <Testimonials />
+      <Faq />
+      <Contact />
+    </main>
   );
 }

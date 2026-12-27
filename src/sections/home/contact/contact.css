@@ -120,7 +120,7 @@
 }
 .contact-badge {
   backdrop-filter: blur(10px);
-  border: 1px solid #f7f8fa38;
+  border: 1px solid color-mix(in srgb, var(--paper) 21.96%, transparent);
   border-radius: 12px;
   align-items: center;
   gap: 9px;
@@ -162,7 +162,7 @@
 }
 .contact-secondary {
   backdrop-filter: blur(8px);
-  border: 1px solid #f7f8fa59;
+  border: 1px solid color-mix(in srgb, var(--paper) 34.9%, transparent);
   border-radius: 99px;
   align-items: center;
   min-height: 55px;
@@ -176,7 +176,7 @@
 }
 .contact-secondary:focus-visible {
   outline-offset: 4px;
-  outline: 3px solid #f7f8fa;
+  outline: 3px solid var(--paper);
 }
 @media (width<=767px) {
   .contact.contact-centered {
@@ -242,7 +242,7 @@
 .parallax-caption {
   z-index: 1;
   backdrop-filter: blur(10px);
-  border: 1px solid #f7f8fa38;
+  border: 1px solid color-mix(in srgb, var(--paper) 21.96%, transparent);
   border-radius: 99px;
   padding: 9px 15px;
   font-size: 12px;
@@ -359,28 +359,29 @@
 
 .contact {
   background:
-    radial-gradient(ellipse at 85% 30%, #4d70df, transparent 60%),
-    linear-gradient(120deg, #244bc2, #345fd9);
+    radial-gradient(ellipse at 85% 30%, var(--champagne-600), transparent 60%),
+    linear-gradient(120deg, var(--champagne-700), var(--champagne-600));
   color: #fff;
   box-shadow: var(--shadow);
 }
 
 .contact .eyebrow {
-  color: #e0e8ff;
+  color: var(--champagne-150);
 }
 
 .contact .status-dot {
-  background: #d8e8ff;
-  box-shadow: 0 0 0 4px #d8e8ff20;
+  background: var(--champagne-150);
+  box-shadow: 0 0 0 4px
+    color-mix(in srgb, var(--champagne-150) 12.55%, transparent);
 }
 
 .contact h2 em {
-  color: #d9e2ff;
+  color: var(--champagne-150);
 }
 
 .contact .button {
   box-shadow:
-    7px 9px 20px #10256845,
+    7px 9px 20px color-mix(in srgb, var(--champagne-900) 27.06%, transparent),
     -4px -4px 12px #ffffff12,
     inset 0 1px 0 #fff;
 }
@@ -392,18 +393,18 @@
 @media (hover: hover) {
   .contact .button:hover {
     box-shadow:
-      8px 12px 23px #10256855,
+      8px 12px 23px color-mix(in srgb, var(--champagne-900) 33.33%, transparent),
       -4px -4px 12px #ffffff12,
       inset 0 1px 0 #fff;
   }
 }
 
 .contact .eyebrow:before {
-  background: #dce6ff;
+  background: var(--champagne-150);
 }
 
 .contact.contact-centered {
-  background: #0a1230;
+  background: var(--espresso);
   box-shadow: none;
   color: #fff;
 }
@@ -412,11 +413,15 @@
   background:
     radial-gradient(
       42% 65% at 50% 62%,
-      #0a123066 0,
-      #0a123040 55%,
-      #0a12301a 100%
+      color-mix(in srgb, var(--espresso) 40%, transparent) 0,
+      color-mix(in srgb, var(--espresso) 25.1%, transparent) 55%,
+      color-mix(in srgb, var(--espresso) 10.2%, transparent) 100%
     ),
-    linear-gradient(180deg, #0a123059, #0a123080);
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--espresso) 34.9%, transparent),
+      color-mix(in srgb, var(--espresso) 50.2%, transparent)
+    );
 }
 
 .contact.contact-centered .parallax-frame {
@@ -426,7 +431,7 @@
 .contact-badge {
   border-color: #ffffff38;
   background: #ffffff1f;
-  color: #eef3ff;
+  color: var(--champagne-100);
 }
 
 .contact-badge-dot {
@@ -436,19 +441,19 @@
 
 .contact.contact-centered h2 {
   color: #fff;
-  text-shadow: 0 4px 30px #0a123066;
+  text-shadow: 0 4px 30px color-mix(in srgb, var(--espresso) 40%, transparent);
 }
 
 .contact.contact-centered h2 em {
-  color: #b9ceff;
+  color: var(--champagne-300);
 }
 
 .contact-period {
-  color: #b8d4ff;
+  color: var(--champagne-300);
 }
 
 .contact-lead {
-  color: #e2e9ff;
+  color: var(--champagne-150);
 }
 
 .contact-secondary {

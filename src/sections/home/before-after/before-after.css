@@ -25,7 +25,7 @@
 }
 .comparison-frame {
   padding: 8px;
-  border: 1px solid #dce5f2;
+  border: 1px solid var(--champagne-200);
   border-radius: 32px;
   background: var(--white);
   box-shadow: var(--shadow);
@@ -38,7 +38,7 @@
   border-radius: 24px;
   overflow: hidden;
   isolation: isolate;
-  background: #dfe5eb;
+  background: var(--champagne-200);
 }
 .comparison-stage img {
   object-fit: cover;
@@ -59,7 +59,7 @@
   padding: 7px 15px;
   border: 1px solid #ffffff5c;
   border-radius: 99px;
-  background: #142136b3;
+  background: color-mix(in srgb, var(--champagne-950) 70.2%, transparent);
   color: var(--white);
   font-size: var(--type-small);
   font-weight: 600;
@@ -67,7 +67,7 @@
   backdrop-filter: blur(8px);
 }
 .comparison-labels span:last-child {
-  background: #244bccde;
+  background: color-mix(in srgb, var(--brand-hover) 87.06%, transparent);
 }
 .comparison-divider {
   position: absolute;
@@ -77,7 +77,7 @@
   width: 2px;
   transform: translateX(-50%);
   background: var(--white);
-  box-shadow: 0 0 12px #0a123033;
+  box-shadow: 0 0 12px color-mix(in srgb, var(--espresso) 20%, transparent);
   pointer-events: none;
 }
 .comparison-divider > span {
@@ -91,7 +91,8 @@
   border-radius: 50%;
   background: var(--white);
   background-clip: padding-box;
-  box-shadow: 0 4px 20px #14213633;
+  box-shadow: 0 4px 20px
+    color-mix(in srgb, var(--champagne-950) 20%, transparent);
   color: var(--blue);
 }
 .comparison-input {
@@ -145,13 +146,14 @@
   flex-shrink: 0;
 }
 .comparison-caption .button.primary {
-  background: linear-gradient(135deg, #315fe3, #244bcc);
+  background: linear-gradient(135deg, var(--brand-soft), var(--brand-hover));
   color: var(--white);
-  border-color: #436be2;
-  box-shadow: 0 12px 24px -13px #2854d770;
+  border-color: var(--brand-border);
+  box-shadow: 0 12px 24px -13px
+    color-mix(in srgb, var(--brand) 43.92%, transparent);
 }
 .comparison-caption .button.primary::before {
-  background: linear-gradient(110deg, #244bcc, #193caf);
+  background: linear-gradient(110deg, var(--brand-hover), var(--brand-deep));
 }
 .comparison-caption .button.primary > span {
   background: #ffffff17;

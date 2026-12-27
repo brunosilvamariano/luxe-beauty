@@ -1,68 +1,88 @@
 import Image from 'next/image';
-import { Layers3 } from '@/components/ui/icons';
-import WhatsAppIcon from '@/components/ui/icons';
-import { whatsappUrl } from '@/config/contact';
-const contactUrl = whatsappUrl();
-import { HERO_PORTRAIT } from '@/components/ui/portrait';
-import LoopMarquee from '@/components/ui/loop-marquee';
+import { luxeBeautyBookingUrl } from '@/config/contact';
+import { hostGrotesk } from '@/styles/fonts';
 import { heroContent } from './hero.content';
+import './hero.css';
 
 export function Hero() {
   return (
-    <section id="inicio" className="hero shell" aria-labelledby="hero-title">
-      <div className="hero-copy">
-        <p className="eyebrow hero-enter">
-          <span className="status-dot" aria-hidden="true" /> HIGIENIZAÇÃO DE
-          ESTOFADOS
-        </p>
-        <div className="hero-lockup hero-enter">
-          <h1 id="hero-title">
-            Higienização Fritz:
-            <br /> <em>um cuidado especial</em>
-            <br /> para a sua casa.
+    <section
+      id="inicio"
+      className={`luxe-hero ${hostGrotesk.variable}`}
+      aria-labelledby="hero-title"
+    >
+      <div className="luxe-hero-top tw:flex tw:justify-between">
+        <div className="luxe-hero-side">
+          <p className="luxe-vertical">[ Cílios · Sobrancelhas · Epilação ]</p>
+        </div>
+        <div className="luxe-hero-copy tw:flex tw:flex-col tw:items-center tw:text-center">
+          <h1 id="hero-title" className="luxe-hero-title">
+            {heroContent.title}
           </h1>
-          <p className="hero-description">{heroContent.description}</p>
-        </div>
-        <div className="hero-actions hero-enter">
-          <a className="button primary" href={contactUrl}>
-            Solicitar orçamento{' '}
-            <span>
-              <WhatsAppIcon size={18} />
-            </span>
-          </a>
-          <a className="services-discovery" href="#servicos">
-            <span>Conheça os serviços</span>
-            <span className="services-discovery-icon" aria-hidden="true">
-              <Layers3 size={18} strokeWidth={1.5} />
-            </span>
+          <p className="luxe-hero-description">{heroContent.description}</p>
+          <a
+            className="luxe-hero-booking tw:inline-flex tw:items-center tw:justify-center"
+            href={luxeBeautyBookingUrl()}
+          >
+            <span className="luxe-booking-label">{heroContent.cta}</span>
           </a>
         </div>
+        <nav className="luxe-hero-side" aria-label="Acesso rápido">
+          <div className="luxe-vertical luxe-vertical-links tw:flex">
+            <a href="#servicos">Serviços /</a>
+            <a href={luxeBeautyBookingUrl()}>Agendar /</a>
+          </div>
+        </nav>
       </div>
-      <div className="hero-visual">
-        <div className="hero-person">
-          <Image
-            src={HERO_PORTRAIT.src}
-            alt="Fritz, especialista em higienização e impermeabilização"
-            fill
-            sizes="(max-width: 767px) 100vw, 50vw"
-            priority
-          />
+      <section className="luxe-portfolio" aria-label="Trabalhos da Luxe Beauty">
+        <div
+          className="luxe-portfolio-tags tw:flex tw:justify-between"
+          aria-hidden="true"
+        >
+          <span className="luxe-work-tag">
+            Sobrancelhas
+            <svg
+              className="luxe-tag-cursor"
+              width="20"
+              height="20"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M14 2 8 15 5.5 10.5 1 8Z" />
+            </svg>
+          </span>
+          <span className="luxe-work-tag">
+            Cílios
+            <svg
+              className="luxe-tag-cursor"
+              width="20"
+              height="20"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M14 2 8 15 5.5 10.5 1 8Z" />
+            </svg>
+          </span>
         </div>
-      </div>
-      <LoopMarquee
-        className="hero-marquee"
-        decorative
-        items={[
-          'Higienização',
-          'Estofados',
-          'Colchões',
-          'Tapetes',
-          'Impermeabilização',
-          'Joinville e região',
-        ]}
-      />
+        <div className="luxe-photo-fan">
+          {heroContent.photos.map(({ image, alt }) => (
+            <figure className="luxe-work" key={image.src}>
+              <div className="luxe-work-photo">
+                <Image
+                  src={image}
+                  alt={alt}
+                  fill
+                  sizes="(max-width: 599px) 25vw, (max-width: 991px) 22vw, 16vw"
+                  quality={85}
+                  loading="eager"
+                />
+              </div>
+            </figure>
+          ))}
+        </div>
+      </section>
     </section>
   );
 }
-
-import './hero.css';

@@ -37,7 +37,7 @@
   line-height: 1.85;
 }
 .google-summary {
-  border: 1px solid #f7f8fa;
+  border: 1px solid var(--paper);
   border-radius: 28px;
   flex-direction: column;
   align-items: flex-start;
@@ -325,7 +325,7 @@
 .google-all:focus-visible {
   outline-offset: 2px;
   border-radius: 99px;
-  outline: 3px solid #2854d7;
+  outline: 3px solid var(--brand);
 }
 @media (width<=767px) {
   .google-rating > div > span {
@@ -400,7 +400,7 @@
 }
 #avaliacoes .google-summary {
   min-width: 0;
-  border: 1px solid #edf2fc;
+  border: 1px solid var(--surface-soft);
   border-radius: 24px;
   flex-direction: column;
   grid-area: auto;
@@ -484,7 +484,7 @@
   min-width: 0;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  border: 1px solid #e0e7f4;
+  border: 1px solid var(--champagne-200);
   border-radius: 22px;
   flex-direction: column;
   flex: 0 0 calc(50% - 10px);
@@ -493,7 +493,7 @@
   overflow: hidden;
 }
 #avaliacoes .review-note-header {
-  border-bottom: 1px solid #edf0f5;
+  border-bottom: 1px solid var(--champagne-150);
   align-items: center;
   gap: 12px;
   padding-bottom: 20px;
@@ -537,7 +537,7 @@
   line-height: 1.75;
 }
 #avaliacoes .review-note-source {
-  border-top: 1px solid #edf0f5;
+  border-top: 1px solid var(--champagne-150);
   justify-content: space-between;
   align-items: center;
   gap: 12px;
@@ -561,7 +561,7 @@
   display: flex;
 }
 #avaliacoes .reviews-navigation > button {
-  border: 1px solid #e0e7f4;
+  border: 1px solid var(--champagne-200);
   border-radius: 50%;
   place-items: center;
   width: 44px;
@@ -580,7 +580,7 @@
     .reviews-navigation button
   ):focus-visible {
   outline-offset: 3px;
-  outline: 3px solid #2854d7;
+  outline: 3px solid var(--brand);
 }
 @media (width<=1100px) {
   #avaliacoes .reviews-layout {
@@ -692,7 +692,7 @@
 }
 #avaliacoes .review-avatar {
   object-fit: cover;
-  border: 1px solid #e2e6ec;
+  border: 1px solid var(--line);
   flex-shrink: 0;
   width: 44px;
   height: 44px;
@@ -723,7 +723,7 @@
   font-size: 0.9375rem;
 }
 #avaliacoes .google-action .google-action-icon {
-  border: 1px solid #f7f8fa44;
+  border: 1px solid color-mix(in srgb, var(--paper) 26.67%, transparent);
   border-radius: 50%;
   place-items: center;
   width: 34px;
@@ -755,7 +755,12 @@
 }
 
 .google-reviews {
-  background: linear-gradient(180deg, #f7f8fa, #f0f4fa 48%, #f7f8fa);
+  background: linear-gradient(
+    180deg,
+    var(--paper),
+    var(--champagne-100) 48%,
+    var(--paper)
+  );
 }
 
 .google-reviews:before {
@@ -765,7 +770,7 @@
 }
 
 .google-heading h2 em {
-  color: #1a73e8;
+  color: var(--champagne-600);
 }
 
 .google-heading > p {
@@ -774,7 +779,7 @@
 
 .google-summary {
   border-color: #fff;
-  background: linear-gradient(145deg, #fff, #f7faff);
+  background: linear-gradient(145deg, #fff, var(--champagne-50));
   box-shadow: var(--shadow);
 }
 
@@ -817,21 +822,22 @@
 }
 
 .google-stars {
-  color: #2854d7;
+  color: var(--brand);
 }
 
 .google-stars:after {
-  color: #dce1e9;
+  color: var(--champagne-200);
 }
 
 .google-action {
-  background: #1a73e8;
+  background: var(--champagne-600);
   color: #fff;
-  box-shadow: 0 10px 20px -12px #1a73e877;
+  box-shadow: 0 10px 20px -12px
+    color-mix(in srgb, var(--champagne-600) 46.67%, transparent);
 }
 
 .google-action:hover {
-  background: #1558b0;
+  background: var(--champagne-800);
 }
 
 .google-action svg {
@@ -839,66 +845,73 @@
 }
 
 .google-all {
-  color: #2863b3;
+  color: var(--champagne-700);
 }
 
 .review-note {
-  --review-accent: #1a73e8;
+  --review-accent: var(--champagne-600);
   border-color: #fff;
-  background: linear-gradient(150deg, #fff 40%, #f5f8fe);
+  background: linear-gradient(150deg, #fff 40%, var(--champagne-50));
   box-shadow:
-    0 24px 34px -27px #263d6252,
-    0 3px 9px -6px #263d6220;
+    0 24px 34px -27px
+      color-mix(in srgb, var(--champagne-900) 32.16%, transparent),
+    0 3px 9px -6px color-mix(in srgb, var(--champagne-900) 12.55%, transparent);
 }
 
 .review-person {
-  background: #e8f0fe;
-  color: #1a73e8;
+  background: var(--champagne-100);
+  color: var(--champagne-600);
 }
 
 .review-note-header div > span {
-  color: #6a7582;
+  color: var(--champagne-700);
 }
 
 .review-note > p {
-  color: #4f5d6b;
+  color: var(--champagne-800);
 }
 
 .review-note > a {
-  color: #677586;
+  color: var(--champagne-700);
 }
 
 @media (hover: hover) {
   .review-note:hover {
-    box-shadow: 0 30px 38px -26px #263d625a;
+    box-shadow: 0 30px 38px -26px
+      color-mix(in srgb, var(--champagne-900) 35.29%, transparent);
   }
 }
 
 .google-reviews {
   background:
-    radial-gradient(60% 55% at 50% 0, #1b2b5c 0, transparent 70%),
+    radial-gradient(60% 55% at 50% 0, var(--champagne-900) 0, transparent 70%),
     radial-gradient(38% 45% at 6% 22%, #4285f447, transparent 72%),
     radial-gradient(30% 38% at 96% 14%, #ea43352b, transparent 72%),
     radial-gradient(34% 42% at 92% 96%, #34a8532e, transparent 72%),
     radial-gradient(30% 40% at 10% 100%, #4285f424, transparent 72%),
-    linear-gradient(180deg, #0d1530, #0a1127 55%, #0c1330);
+    linear-gradient(
+      180deg,
+      var(--champagne-950),
+      var(--champagne-950) 55%,
+      var(--champagne-950)
+    );
   color: #fff;
 }
 
 .review-note-header div > span {
-  color: #5d6876;
+  color: var(--champagne-700);
 }
 
 .review-note > a {
-  color: #55606e;
+  color: var(--champagne-800);
 }
 
 .google-all:focus-visible {
-  outline-color: #1a73e8;
+  outline-color: var(--champagne-600);
 }
 
 .review-note > a:focus-visible {
-  outline-color: #1a73e8;
+  outline-color: var(--champagne-600);
 }
 
 .google-reviews:before {
@@ -919,7 +932,7 @@
 }
 
 .google-reviews .google-eyebrow {
-  color: #c9d5f3;
+  color: var(--champagne-300);
 }
 
 .google-reviews .google-eyebrow svg {
@@ -927,18 +940,23 @@
 }
 
 .google-reviews .google-heading h2 {
-  color: #f5f7ff;
+  color: var(--champagne-50);
 }
 
 .google-reviews .google-heading h2 em {
   color: transparent;
-  background: linear-gradient(95deg, #8ab4f8, #a8c9ff 45%, #81c995);
+  background: linear-gradient(
+    95deg,
+    var(--champagne-400),
+    var(--champagne-300) 45%,
+    #81c995
+  );
   -webkit-background-clip: text;
   background-clip: text;
 }
 
 .google-reviews .google-heading > p {
-  color: #a9b5d1;
+  color: var(--champagne-400);
 }
 
 .google-reviews .review-note {
@@ -968,7 +986,7 @@
   .google-reviews .review-note:hover {
     box-shadow:
       0 48px 70px -34px #000000c7,
-      0 0 40px -18px #8ab4f866,
+      0 0 40px -18px color-mix(in srgb, var(--champagne-400) 40%, transparent),
       0 0 0 1px #ffffff26;
   }
 }
@@ -982,73 +1000,80 @@
 }
 
 #avaliacoes .review-note {
-  color: #253342;
-  background: linear-gradient(150deg, #fff 40%, #f5f8fe);
+  color: var(--ink);
+  background: linear-gradient(150deg, #fff 40%, var(--champagne-50));
   border-color: #fff;
   box-shadow:
-    0 24px 34px -27px #263d6252,
-    0 3px 9px -6px #263d6220;
+    0 24px 34px -27px
+      color-mix(in srgb, var(--champagne-900) 32.16%, transparent),
+    0 3px 9px -6px color-mix(in srgb, var(--champagne-900) 12.55%, transparent);
 }
 #avaliacoes .review-note:nth-child(3n + 2) {
-  background: linear-gradient(150deg, #fff 40%, #f4f8ff);
+  background: linear-gradient(150deg, #fff 40%, var(--champagne-50));
 }
 #avaliacoes .review-note:nth-child(3n) {
-  background: linear-gradient(150deg, #fff 40%, #f2f7ff);
+  background: linear-gradient(150deg, #fff 40%, var(--champagne-100));
 }
 #avaliacoes .review-note-header,
 #avaliacoes .review-note-source {
-  border-color: #e2e6ec;
+  border-color: var(--line);
 }
 #avaliacoes .review-note-header h3 {
-  color: #253342;
+  color: var(--ink);
 }
 #avaliacoes .review-note-header div > span {
-  color: #5d6876;
+  color: var(--champagne-700);
 }
 #avaliacoes .review-note > p {
-  color: #4f5d6b;
+  color: var(--champagne-800);
 }
 #avaliacoes .review-note-source {
-  color: #55606e;
+  color: var(--champagne-800);
 }
 #avaliacoes .review-stars {
   color: #4285f4;
 }
 #avaliacoes .reviews-navigation > button {
   background: #fff;
-  color: #2854d7;
-  border-color: #d7e2f8;
+  color: var(--brand);
+  border-color: var(--champagne-200);
 }
 
 #avaliacoes.google-reviews {
   background:
-    radial-gradient(ellipse at 10% 0, #deebff, transparent 60%),
-    linear-gradient(180deg, #f1f6ff, #eaf2ff);
-  color: #253342;
+    radial-gradient(ellipse at 10% 0, var(--champagne-150), transparent 60%),
+    linear-gradient(180deg, var(--champagne-100), var(--champagne-100));
+  color: var(--ink);
 }
 #avaliacoes .google-heading h2 {
-  color: #253342;
+  color: var(--ink);
 }
 #avaliacoes .google-heading h2 em {
   background: none;
-  color: #2854d7;
-  -webkit-text-fill-color: #2854d7;
+  color: var(--brand);
+  -webkit-text-fill-color: var(--brand);
 }
 #avaliacoes .google-eyebrow {
-  color: #2854d7;
+  color: var(--brand);
 }
 #avaliacoes .google-heading > p {
-  color: #5f6b78;
+  color: var(--muted);
 }
 #avaliacoes .google-summary {
-  background: linear-gradient(145deg, #fff, #f7faff);
+  background: linear-gradient(145deg, #fff, var(--champagne-50));
   box-shadow:
-    0 20px 45px -30px #173b6540,
-    0 0 0 1px #dce8fa;
+    0 20px 45px -30px
+      color-mix(in srgb, var(--champagne-900) 25.1%, transparent),
+    0 0 0 1px var(--champagne-150);
 }
 #avaliacoes .google-summary:before,
 #avaliacoes .google-heading--center:before {
-  background: linear-gradient(90deg, #2854d7, #6b9aff, #bdd6ff);
+  background: linear-gradient(
+    90deg,
+    var(--brand),
+    var(--champagne-400),
+    var(--champagne-300)
+  );
 }
 #avaliacoes .google-wordmark span {
   color: #4285f4;
@@ -1110,20 +1135,20 @@
   border: 0;
   border-radius: 999px;
   overflow: hidden;
-  background: #c3d5f6;
-  color: #2854d7;
+  background: var(--champagne-300);
+  color: var(--brand);
 }
 #avaliacoes .reviews-progress::-webkit-progress-bar {
-  background: #c3d5f6;
+  background: var(--champagne-300);
   border-radius: 999px;
 }
 #avaliacoes .reviews-progress::-webkit-progress-value {
-  background: #2854d7;
+  background: var(--brand);
   border-radius: 999px;
   transition: width 0.3s ease;
 }
 #avaliacoes .reviews-progress::-moz-progress-bar {
-  background: #2854d7;
+  background: var(--brand);
   border-radius: 999px;
 }
 @media (width<=374px) {

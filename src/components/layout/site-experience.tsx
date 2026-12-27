@@ -39,6 +39,39 @@ export default function Experience({ children }: { children: ReactNode }) {
       (context) => {
         if (!context.conditions?.motion) return;
         const stack = Boolean(context.conditions.stack);
+        const heroBooking = el.querySelector('.luxe-hero-booking');
+        const heroTags = el.querySelectorAll('.luxe-work-tag');
+        if (heroBooking) {
+          gsap.from(heroBooking, {
+            y: 30,
+            opacity: 0,
+            duration: 0.25,
+            delay: 0.6,
+            ease: 'power1.out',
+            clearProps: 'transform,opacity',
+          });
+        }
+        heroTags.forEach((tag, index) => {
+          gsap.from(tag, {
+            scale: 0,
+            opacity: 0,
+            duration: 0.5,
+            delay: index === 0 ? 1.97 : 2.23,
+            ease: index === 0 ? 'back.out(2)' : 'back.out(1.8)',
+          });
+          gsap.fromTo(
+            tag,
+            { y: 15 },
+            {
+              y: 0,
+              duration: 1,
+              repeat: -1,
+              yoyo: true,
+              delay: index === 0 ? 2.29 : 2.86,
+              ease: 'none',
+            },
+          );
+        });
         gsap.utils.toArray<HTMLElement>('[data-reveal]', el).forEach((item) => {
           if (stack && item.classList.contains('service-card')) return;
           gsap.from(item, {
@@ -109,6 +142,7 @@ export default function Experience({ children }: { children: ReactNode }) {
     if (footerBase) observer.observe(footerBase);
     mobile.addEventListener('change', syncFloating);
     const hero = el.querySelector<HTMLElement>('#inicio');
+    const heroHeading = el.querySelector<HTMLElement>('#hero-title');
     const header = el.querySelector<HTMLElement>('.header');
     const headerOffset =
       Number.parseFloat(
@@ -132,6 +166,22 @@ export default function Experience({ children }: { children: ReactNode }) {
       if (hero && header) {
         const bounds = hero.getBoundingClientRect();
         header.style.setProperty('--measured-hero-width', `${bounds.width}px`);
+        const rails = hero.querySelectorAll<HTMLElement>('.luxe-vertical');
+        const leftRail = rails[0]?.getBoundingClientRect();
+        const rightRail = rails[1]?.getBoundingClientRect();
+        if (leftRail?.width && rightRail?.width) {
+          header.style.setProperty('--header-rail-start', `${leftRail.left}px`);
+          header.style.setProperty(
+            '--header-rail-end',
+            `${document.documentElement.clientWidth - rightRail.right}px`,
+          );
+        }
+        if (heroHeading) {
+          header.style.setProperty(
+            '--measured-heading-width',
+            `${heroHeading.getBoundingClientRect().width}px`,
+          );
+        }
         header.style.setProperty(
           '--measured-hero-center',
           `${bounds.left + bounds.width / 2}px`,
@@ -140,6 +190,7 @@ export default function Experience({ children }: { children: ReactNode }) {
     };
     const heroResize = new ResizeObserver(syncHeaderWidth);
     if (hero) heroResize.observe(hero);
+    if (heroHeading) heroResize.observe(heroHeading);
     let headerFrame = 0;
     const onHeaderScroll = () => {
       if (!headerFrame)

@@ -1,23 +1,19 @@
 import Image from 'next/image';
-import fritzMark from '@/assets/images/shared/fritz/fritz-mark.png';
+import luxeBeauty from '@/assets/images/shared/luxe-beauty/luxe-beauty-horizontal.svg';
 export function Brand() {
   return (
     <a
       className="brand tw:flex tw:items-center"
       href="/#inicio"
-      aria-label="Fritz — Higienização e impermeabilização — início"
+      aria-label="Luxe Beauty — início"
     >
       <Image
-        src={fritzMark}
+        src={luxeBeauty}
         alt=""
-        width={44}
-        height={44}
+        width={240}
+        height={55}
         className="brand-logo"
       />
-      <span className="brand-copy">
-        <strong>Fritz.</strong>
-        <small>Higienização e impermeabilização</small>
-      </span>
     </a>
   );
 }
