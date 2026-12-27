@@ -256,37 +256,9 @@
   }
 }
 
-/* Editorial composition: existing type roles and Luxe Beauty palette. */
 .services-heading {
-  position: relative;
-  width: fit-content;
-  max-width: 100%;
+  max-width: min(100%, 38rem);
 }
-#servicos .services-heading h2 {
-  line-height: 1.35;
-}
-#servicos .services-heading .eyebrow {
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: 16%;
-  margin: 0;
-  padding: 10px 19px;
-  border-radius: 999px;
-  background: var(--detail-rose);
-  color: var(--brand-deep);
-  font-size: var(--type-small);
-  letter-spacing: 0;
-  text-transform: uppercase;
-  transform: translateY(-50%) rotate(-12deg);
-}
-@media (width <= 767px) {
-  #servicos .services-heading .eyebrow {
-    padding: 7px 14px;
-    font-size: 12px;
-  }
-}
-
 /* Absorb the reference footprint in photographs rather than empty margins. */
 @media (width <= 767px) {
   .service-card-heading {

@@ -39,10 +39,10 @@ export function Services() {
       <div className="wrap">
         <div className="section-head" data-reveal>
           <div className="services-heading">
-            <p className="eyebrow">Serviços</p>
             <h2 id="benefits-title">
-              <span className="services-heading-main">Sua beleza merece</span>
-              <br />
+              <span className="services-heading-main">
+                Sua <span className="heading-highlight">beleza</span> merece
+              </span>{' '}
               <em>esse cuidado.</em>
             </h2>
           </div>

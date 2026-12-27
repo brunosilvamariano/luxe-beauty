@@ -1,124 +1,107 @@
 .faq {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+}
+.faq::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  height: 100%;
   background: var(--surface-faq);
-  display: grid;
-  justify-items: center;
-  gap: clamp(32px, 4.5vw, 60px);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+#conteudo > #duvidas {
+  display: block;
+  min-height: var(--height-faq);
+  padding-block: clamp(75px, 8vw, 116px);
 }
 .faq-intro {
-  width: 100%;
-  text-align: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 48px;
 }
 .faq-heading {
-  position: relative;
-  width: fit-content;
-  max-width: 100%;
-  margin-inline: auto;
+  max-width: 700px;
 }
 #duvidas .faq-heading h2 {
-  line-height: 1.35;
+  max-width: 22ch;
+  text-wrap: balance;
 }
-#duvidas .faq-heading .eyebrow {
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: 50%;
-  margin: 0;
-  padding: 10px 19px;
-  border-radius: 999px;
-  background: var(--detail-rose);
-  color: var(--brand-deep);
-  font-size: var(--type-small);
-  letter-spacing: 0;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transform: translate(-10%, -50%) rotate(-12deg);
-}
-.site-shell #duvidas .eyebrow::before {
-  content: none;
-}
-.faq-intro > p:not(.eyebrow) {
-  max-width: 480px;
-  margin: 22px auto 0;
+.faq-heading > p {
+  max-width: 620px;
+  margin-top: 24px;
   color: var(--muted);
   font-size: var(--type-body);
   line-height: var(--leading-body);
 }
 #duvidas .faq-cta {
-  gap: 16px;
-  max-width: 100%;
-  margin-top: 24px;
-}
-#duvidas .button.primary.faq-cta {
-  border-radius: 999px;
-  min-height: 52px;
-  padding: 8px 8px 8px 20px;
-  background: linear-gradient(135deg, var(--brand-soft), var(--brand-hover));
-  color: var(--white);
-  border-color: var(--brand-border);
-  box-shadow: 0 8px 22px color-mix(in srgb, var(--brand) 14.9%, transparent);
-}
-#duvidas .button.primary.faq-cta:before {
-  background: var(--brand-hover);
-}
-#duvidas .faq-cta > span {
-  display: grid;
-  place-items: center;
   flex-shrink: 0;
-  width: 34px;
-  height: 34px;
-  border: 1px solid color-mix(in srgb, var(--white) 27%, transparent);
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--white) 9%, transparent);
-}
-#duvidas .button.primary.faq-cta:hover {
-  background: var(--brand-hover);
 }
 .faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  width: min(100%, 740px);
-  padding: clamp(12px, 2vw, 22px);
-  border-radius: 30px;
-  background: var(--surface-faq-panel);
+  border-top: 2px solid var(--ink);
 }
 .faq details {
-  overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  background: var(--surface-faq-card);
+  border-bottom: 1px solid var(--line);
 }
 #duvidas summary {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 26px;
   align-items: center;
-  gap: 20px;
-  padding: clamp(22px, 2.8vw, 32px) clamp(18px, 2.5vw, 28px);
-  font-size: var(--type-body);
-  font-weight: var(--weight-heading);
-  line-height: 1.5;
+  gap: 24px;
+  min-height: 112px;
+  padding-block: 24px;
   list-style: none;
   cursor: pointer;
 }
 .faq summary::-webkit-details-marker {
   display: none;
 }
-.faq .faq-toggle {
+#duvidas summary h3 {
+  margin: 0;
+  font-size: var(--type-card);
+  font-weight: var(--weight-heading);
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  text-wrap: wrap;
+}
+.faq-number {
   display: grid;
   place-items: center;
-  flex-shrink: 0;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--brand-deep);
+  width: 64px;
+  height: 64px;
+  border-radius: 22px;
+  background: var(--brand);
   color: var(--white);
-  transition: transform 0.3s;
+  font-size: var(--type-body);
+  font-weight: var(--weight-action);
+  font-variant-numeric: tabular-nums;
+}
+.faq details:nth-child(3n + 2) .faq-number {
+  background: var(--detail-rose);
+  color: var(--brand-hover);
+}
+.faq details:nth-child(3n) .faq-number {
+  background: var(--detail-sage);
+  color: var(--ink);
+}
+.faq-toggle {
+  display: grid;
+  place-items: center;
+  color: var(--ink);
+  transition: transform 0.25s;
 }
 .faq details[open] .faq-toggle {
   transform: rotate(45deg);
 }
 .faq-answer {
-  padding: 0 clamp(18px, 2.5vw, 28px) 26px;
+  padding: 0 50px 28px 88px;
 }
 .faq-answer p {
   color: var(--muted);
@@ -143,63 +126,46 @@
   outline: 2px solid var(--brand);
   outline-offset: 4px;
 }
-@media (width <= 767px) {
-  .faq-list {
-    border-radius: 24px;
-    gap: 12px;
+@media (width <= 991px) {
+  .faq-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
   }
-  #duvidas .faq-heading .eyebrow {
-    padding: 7px 14px;
-    font-size: 12px;
+}
+@media (width <= 767px) {
+  .faq-intro {
+    margin-bottom: 32px;
+  }
+  #duvidas summary {
+    grid-template-columns: 42px minmax(0, 1fr) 20px;
+    gap: 14px;
+    padding-block: 20px;
+    min-height: 88px;
+  }
+  #duvidas summary h3 {
+    font-size: 1.125rem;
+  }
+  .faq-number {
+    width: 42px;
+    height: 42px;
+    border-radius: 15px;
+    font-size: var(--type-small);
+  }
+  .faq-answer {
+    padding: 0 0 24px 56px;
+  }
+}
+@media (width <= 359px) {
+  #duvidas summary {
+    gap: 10px;
+  }
+  .faq-answer {
+    padding-left: 52px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .faq .faq-toggle {
+  .faq-toggle {
     transition: none;
-  }
-}
-
-/* Preserve the centered editorial FAQ while matching the reference footprint. */
-#conteudo > #duvidas {
-  min-height: var(--height-faq);
-  padding-block: 38px;
-  gap: 24px;
-  align-content: center;
-}
-.faq-intro {
-  max-width: 740px;
-}
-.faq-list {
-  padding: 12px;
-  gap: 8px;
-}
-#duvidas summary {
-  padding: 12px 18px;
-  min-height: 48px;
-}
-.faq-answer {
-  padding: 0 18px 18px;
-}
-@media (width >= 768px) {
-  .faq-intro {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 16px 24px;
-  }
-  .faq-heading {
-    grid-column: 1 / -1;
-  }
-  .faq-intro > p:not(.eyebrow) {
-    margin: 0;
-    text-align: left;
-  }
-  #duvidas .faq-cta {
-    margin: 0;
-  }
-}
-@media (width <= 767px) {
-  #conteudo > #duvidas {
-    padding-block: 51px;
   }
 }

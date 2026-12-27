@@ -1119,14 +1119,8 @@ em {
   color: var(--white);
 }
 /* Section rhythm: straight edges, no decorative waves. */
-#conteudo > :is(.services, .google-reviews, .faq) {
-  border-top: 1px solid var(--line);
-}
 #conteudo > :is(.services, .about, .google-reviews, .faq) {
   padding-block: 116px;
-}
-#sobre::before {
-  border-top: 1px solid var(--line);
 }
 @media (width <= 767px) {
   #conteudo > :is(.services, .about, .google-reviews, .faq) {
@@ -1159,4 +1153,23 @@ em {
   #conteudo > #sobre {
     padding-block: 72px;
   }
+}
+
+/* Word highlights inherit the Nice typography; color stays in the text flow. */
+.heading-highlight {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+  display: inline-block;
+  padding-inline: 0.12em;
+  white-space: nowrap;
+}
+.heading-highlight::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0.14em -0.025em 0.025em;
+  border-radius: 999px;
+  background: var(--detail-rose);
+  transform: rotate(-2deg);
 }

@@ -123,10 +123,8 @@ export default function Testimonials() {
             <GoogleMark size={20} /> AVALIAÇÕES NO GOOGLE
           </p>
           <h2 id="google-title">
-            <span className="review-title-line">Quem recebeu esse</span>
-            <span className="review-title-line">
-              cuidado <em>conta.</em>
-            </span>
+            Quem recebeu esse cuidado{' '}
+            <em className="heading-highlight">conta.</em>
           </h2>
           <p>
             Avaliações da Luxe Beauty no Google sobre o atendimento da Janice.

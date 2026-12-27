@@ -118,9 +118,8 @@ export function About() {
           SOBRE A LUXE BEAUTY
         </p>
         <h2 id="about-title">
-          Prazer, sou Janice.
-          <br />
-          Beleza <em>em cada detalhe.</em>
+          Prazer, sou <span className="heading-highlight">Janice.</span> Beleza{' '}
+          <em>em cada detalhe.</em>
         </h2>
         <div className="about-lead">
           <svg

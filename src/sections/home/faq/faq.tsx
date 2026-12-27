@@ -35,17 +35,17 @@ export function Faq() {
     >
       <div className="faq-intro" data-reveal>
         <div className="faq-heading">
-          <p className="eyebrow">Dúvidas</p>
           <h2 id="faq-title">
-            Antes de agendar,
-            <br />
-            <em>vamos conversar.</em>
+            Antes de agendar,{' '}
+            <em>
+              vamos <span className="heading-highlight">conversar.</span>
+            </em>
           </h2>
+          <p>
+            Conheça os serviços da Luxe Beauty e tire suas dúvidas com a Janice
+            antes de escolher seu cuidado.
+          </p>
         </div>
-        <p>
-          Conheça os serviços da Luxe Beauty e tire suas dúvidas com a Janice
-          antes de escolher seu cuidado.
-        </p>
         <a
           className="button primary faq-cta booking-cta"
           href={contactUrl}
@@ -61,10 +61,13 @@ export function Faq() {
       </div>
       <div className="faq-list" data-reveal>
         {faqItems.map(({ question: q, answer: a, id, href, linkLabel }, i) => (
-          <details key={id} name="questions" open={i === 0}>
+          <details key={id} name="questions">
             <summary>
-              {q}
-              <span className="faq-toggle">
+              <span className="faq-number" aria-hidden="true">
+                {String(i + 1).padStart(2, '0')}
+              </span>
+              <h3>{q}</h3>
+              <span className="faq-toggle" aria-hidden="true">
                 <Plus size={18} />
               </span>
             </summary>

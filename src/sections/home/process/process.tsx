@@ -211,9 +211,10 @@ export default function Process({ contactUrl }: { contactUrl: string }) {
             COMO FUNCIONA
           </p>
           <h2 id="process-title">
-            Seu atendimento,
-            <br />
-            <em>um passo de cada vez.</em>
+            Seu atendimento,{' '}
+            <em>
+              um passo de cada <span className="heading-highlight">vez.</span>
+            </em>
           </h2>
         </div>
         <div className="process-intro" data-reveal>
