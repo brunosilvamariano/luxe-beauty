@@ -13,12 +13,10 @@ export function navigateAnchor(
   } catch {
     return false;
   }
+  if (id === 'como-funciona') id = 'galeria';
   const target = document.getElementById(id);
   if (!target) return false;
-  const anchor =
-    id === 'como-funciona'
-      ? target.closest<HTMLElement>('.process-region') || target
-      : target;
+  const anchor = target;
   const header = document.querySelector<HTMLElement>('.header');
   const offset = Math.max(
     header?.offsetHeight || 0,
@@ -36,7 +34,7 @@ export function navigateAnchor(
       : Math.max(0, scrollY + anchor.getBoundingClientRect().top - offset);
   if (updateHistory && location.hash !== hash)
     history.pushState(history.state, '', hash);
-  if (focusTarget) focusAnchor(hash);
+  if (focusTarget) focusAnchor(`#${id}`);
   window.scrollTo({
     top,
     behavior: matchMedia('(prefers-reduced-motion: reduce)').matches

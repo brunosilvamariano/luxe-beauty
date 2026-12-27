@@ -127,7 +127,7 @@ export function PrivacyPolicy() {
           <p>
             {trackingAvailable
               ? 'Há categorias opcionais disponíveis. Você pode manter apenas o necessário, aceitar todas ou personalizar sua escolha.'
-              : 'Neste momento, a medição e a publicidade opcionais deste site estão desativadas. A confirmação do aviso não ativa ferramentas de análise ou anúncios.'}
+              : 'Neste momento, estatísticas e publicidade estão desativadas. Aceitar não ativa ferramentas indisponíveis. Se forem configuradas futuramente, você poderá fazer uma nova escolha antes de qualquer ativação.'}
           </p>
           <div className="privacy-table-wrap">
             <table>

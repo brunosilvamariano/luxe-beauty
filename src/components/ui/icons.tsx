@@ -1,113 +1,76 @@
 import type { SVGProps } from 'react';
+import {
+  ArrowUpRight as LucideArrowUpRight,
+  ArrowLeft as LucideArrowLeft,
+  ArrowRight as LucideArrowRight,
+  Check as LucideCheck,
+  Plus as LucidePlus,
+  ChevronDown as LucideChevronDown,
+  Layers3 as LucideLayers3,
+  Navigation as LucideNavigation,
+  Star as LucideStar,
+  Phone as LucidePhone,
+  MapPin as LucideMapPin,
+  UserRound as LucideUserRound,
+  CalendarHeart as LucideCalendarHeart,
+  Sparkles as LucideSparkles,
+  Flower2 as LucideFlower2,
+  House as LucideHouse,
+  CalendarDays as LucideCalendarDays,
+  CircleHelp as LucideCircleHelp,
+  MessagesSquare as LucideMessagesSquare,
+  Eye as LucideEye,
+  ScanFace as LucideScanFace,
+  Feather as LucideFeather,
+  CircleCheck as LucideCircleCheck,
+  Images as LucideImages,
+  ZoomIn as LucideZoomIn,
+  X as LucideX,
+  type LucideIcon,
+} from 'lucide-react';
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
-function Icon({ size = 20, children, ...props }: IconProps) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.7"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      focusable="false"
-      {...props}
-    >
-      {children}
-    </svg>
-  );
+function linearIcon(Component: LucideIcon) {
+  return function SiteIcon({ size = 20, ...props }: IconProps) {
+    return (
+      <Component
+        size={size}
+        strokeWidth={1.5}
+        aria-hidden="true"
+        focusable="false"
+        {...props}
+      />
+    );
+  };
 }
-export function ArrowUpRight(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="M7 17 17 7M7 7h10v10" />
-    </Icon>
-  );
-}
-export function ArrowLeft(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m12 19-7-7 7-7M5 12h14" />
-    </Icon>
-  );
-}
-export function ArrowRight(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m12 5 7 7-7 7M5 12h14" />
-    </Icon>
-  );
-}
-export function Check(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m5 12 4 4L19 6" />
-    </Icon>
-  );
-}
-export function Plus(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="M12 5v14M5 12h14" />
-    </Icon>
-  );
-}
-export function Layers3(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5" />
-    </Icon>
-  );
-}
-export function Navigation(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m3 10 18-7-7 18-4-7-7-4Z" />
-    </Icon>
-  );
-}
-export function Star(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9L12 3Z" />
-    </Icon>
-  );
-}
-export function Phone(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="m8 3 2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v3a2 2 0 0 1-2 2C9.6 21 3 14.4 3 5a2 2 0 0 1 2-2h3Z" />
-    </Icon>
-  );
-}
-export function MapPin(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z" />
-      <circle cx="12" cy="10" r="2.5" />
-    </Icon>
-  );
-}
-export function Profile(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="9" r="3" />
-      <path d="M6.5 19a5.5 5.5 0 0 1 11 0" />
-    </Icon>
-  );
-}
-export function CalendarCheck(props: IconProps) {
-  return (
-    <Icon {...props}>
-      <rect x="3" y="5" width="18" height="16" rx="4" />
-      <path d="M8 3v4m8-4v4M3 11h18m-13 5 3 3 5-5" />
-    </Icon>
-  );
-}
+export const ArrowUpRight = /* @__PURE__ */ linearIcon(LucideArrowUpRight);
+export const ArrowLeft = /* @__PURE__ */ linearIcon(LucideArrowLeft);
+export const ArrowRight = /* @__PURE__ */ linearIcon(LucideArrowRight);
+export const Check = /* @__PURE__ */ linearIcon(LucideCheck);
+export const Plus = /* @__PURE__ */ linearIcon(LucidePlus);
+export const ChevronDown = /* @__PURE__ */ linearIcon(LucideChevronDown);
+export const Layers3 = /* @__PURE__ */ linearIcon(LucideLayers3);
+export const Navigation = /* @__PURE__ */ linearIcon(LucideNavigation);
+export const Star = /* @__PURE__ */ linearIcon(LucideStar);
+export const Phone = /* @__PURE__ */ linearIcon(LucidePhone);
+export const MapPin = /* @__PURE__ */ linearIcon(LucideMapPin);
+export const UserRound = /* @__PURE__ */ linearIcon(LucideUserRound);
+export const CalendarHeart = /* @__PURE__ */ linearIcon(LucideCalendarHeart);
+export const Sparkles = /* @__PURE__ */ linearIcon(LucideSparkles);
+export const Flower2 = /* @__PURE__ */ linearIcon(LucideFlower2);
+export const House = /* @__PURE__ */ linearIcon(LucideHouse);
+export const CalendarDays = /* @__PURE__ */ linearIcon(LucideCalendarDays);
+export const CircleHelp = /* @__PURE__ */ linearIcon(LucideCircleHelp);
+export const MessagesSquare = /* @__PURE__ */ linearIcon(LucideMessagesSquare);
+export const Eye = /* @__PURE__ */ linearIcon(LucideEye);
+export const ScanFace = /* @__PURE__ */ linearIcon(LucideScanFace);
+export const Feather = /* @__PURE__ */ linearIcon(LucideFeather);
+export const CircleCheck = /* @__PURE__ */ linearIcon(LucideCircleCheck);
+
+export const Images = /* @__PURE__ */ linearIcon(LucideImages);
+export const ZoomIn = /* @__PURE__ */ linearIcon(LucideZoomIn);
+export const X = /* @__PURE__ */ linearIcon(LucideX);
+
 export default function WhatsAppIcon({ size = 20, ...props }: IconProps) {
   return (
     <svg

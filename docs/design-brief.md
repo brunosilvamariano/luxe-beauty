@@ -1,19 +1,17 @@
-# Nice / Luxe Beauty — auditoria e direção visual
+# Refinamento delicado da Nice / Luxe Beauty
 
-Identidade: Luxe Beauty, atendimento da Janice em Joinville, no Boehmerwald, para clientes do bairro e de bairros próximos. Manter Inter e Courgette nas seções e Host Grotesk no hero/header, com arquivos e licenças locais. Paleta existente de branco, gelo, cinza fosco escuro e rosas #ffaec6, #d587a1, #ab607b, #803a55, #56132f. Sem novos depoimentos, preços, horários de funcionamento ou localidades específicas não confirmadas.
+Pedido atual: substituir números do menu por ícones de biblioteca, restaurar a faixa animada de serviços da versão aprovada, recolocar o pequeno título Serviços abaixo do hero, melhorar os ícones dos títulos, retirar os fundos azulados e tornar o FAQ mais leve. Preservar fontes, identidade Luxe Beauty, header fixo, fotografia, navegação, conteúdo local e destinos externos em nova aba.
 
-## Nova seção de localização
+Direção: branco porcelana e rosé muito suave nos fundos, contraste de texto em cinza fosco e detalhes em rosa queimado. Manter a paleta de acentos solicitada. Sobre com fundo claro quente; avaliações em cartões brancos com contorno suave sobre um rosé quase neutro; FAQ em branco porcelana, linhas finas, sem blocos numerados e perguntas menores com peso moderado. Não criar novas fontes nem destacar palavras com cápsulas de fundo.
 
-Substituir a faixa escura em movimento e suas ondas por uma composição estática editorial: fundo gelo com radial rosa discreto, bordas retas e conteúdo alinhado ao wrap. Título curto com destaque tipográfico, identificação Joinville/Boehmerwald, endereço real e acesso ao mapa em nova aba. Dois blocos no desktop e uma coluna no celular. A seção explica onde acontece o atendimento, sem repetir o carrossel de serviços nem criar um vão de altura artificial. Hero, navegação fixa, serviços, FAQ, avaliações e galeria final preservados.
+Ícones: lucide-react 1.96.0, biblioteca solicitada pelo usuário, com peer compatível com React 19.3.0 consultado no npm. Importações nomeadas, SVGs empacotados localmente, traço 1.5 e acessibilidade decorativa. Cada item do menu recebe um ícone correspondente; títulos e controles usam a mesma família. Ícones oficiais de marcas permanecem próprios.
 
-## Rodapé e links
+Restaurar ServiceMarquee e seu loop a partir da versão anterior aprovada, com radial e cores da imagem de referência, pausa explícita, teclado e alternativa estática para movimento reduzido. Substituir o bloco StudioLocation por essa faixa; endereço e abrangência permanecem no Sobre, no FAQ e no rodapé, além do SEO.
 
-Assinatura Uma ideia da junto à logo completa Clarideias Digitais já disponível na biblioteca local do usuário, igual à referência. Usar import de módulo de imagem, proporção original e link externo em nova aba. Todos os CTAs externos, inclusive WhatsApp e mapa, com target _blank e rel noopener noreferrer. Navegação interna segue para as seções na mesma página.
+Cookies: o usuário confirmou painel com Aceitar, Recusar e Personalizar. Nenhuma integração opcional está ativa. O painel deve informar isso com clareza; ações aceitam apenas categorias realmente disponíveis, sem criar autorização futura. Personalizar mostra categorias indisponíveis desativadas e permite salvar. Uma configuração futura invalida a preferência e exige nova decisão. Preservar bloqueio prévio, recusa, revogação e armazenamento validado. Retirar o botão Entendi. Não ligar ferramentas de medição.
 
-## Identidade técnica e SEO
+Validar menu e pequenos títulos, FAQ por teclado e toque, consentimento inicial/personalização/recusa, faixa em movimento e estática, cores e quebras em desktop e celular. Executar check, testes, build e auditoria HTTP; publicar no repositório e confirmar a atualização no domínio atual.
 
-Remover recursos e módulos do negócio anterior, renomear a seção e os retratos de apresentação para about, atualizar pacote, eventos de privacidade, armazenamento e documentação. Preservar licenças de terceiros. SEO com título e descrição locais, palavras-chave coerentes, Open Graph/Twitter, imagem social, canonical, robots, sitemap e grafo BeautySalon/WebSite/WebPage. Usar o endereço público confirmado pelo proprietário: https://luxebeauty-bice.vercel.app. Centralizar SITE_URL para uma futura troca de domínio. Previews e opt-out explícito permanecem com noindex.
+## Ampliação do cabeçalho e galeria
 
-## Validação
-
-Busca de resíduos em texto, nomes e referências; auditoria HTTP real do head, metadados, links, dados estruturados e resposta de imagens; testes de configuração, áreas de atendimento, privacidade e navegação; npm run check e build; inspeção desktop/mobile do bloco de localização, assinatura, CTAs e menus. Não declarar resultados de performance ou ranking sem medição.
+Novo pedido: aumentar um pouco a logo e os links fixos e substituir integralmente Como funciona por uma galeria de serviços. Logo desktop185px/mobile130px e navegação desktop16px, com validação na menor largura do menu horizontal. Preservar o limite lateral do fundo e o CTA com telefone. A galeria usa seis fotografias reais: cinco obtidas das publicações do Instagram informado pelo proprietário e uma já disponível na biblioteca. Grade de três colunas no desktop e duas no mobile, com fotos mais altas no celular. Fontes e publicações documentadas em fontes-galeria.md. Fundo branco com radial rosa discreto, seguindo hero e serviços. Ampliar em diálogo nativo com imagem sem corte, anterior/próxima, Escape e retorno de foco. Remover o processo e suas regras de pin/scroll; navegação passa a Galeria. Manter compatibilidade da âncora antiga sem reintroduzir a seção removida. Não criar imagens ou resultados de atendimento.

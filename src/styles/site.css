@@ -537,11 +537,6 @@ em {
     height: 15px;
   }
 }
-@media (width<=767px) {
-  .process-region:has(+ .google-reviews) {
-    padding-bottom: 44px;
-  }
-}
 @keyframes status-pulse {
   0% {
     opacity: 0.6;
@@ -592,7 +587,7 @@ em {
 :is(
     #servicos,
     #sobre,
-    #como-funciona,
+    #galeria,
     #antes-e-depois,
     #avaliacoes,
     #duvidas,
@@ -604,7 +599,7 @@ em {
   line-height: var(--leading-heading);
   letter-spacing: var(--tracking-heading);
 }
-:is(#servicos, #como-funciona, #antes-e-depois) h3 {
+:is(#servicos, #galeria, #antes-e-depois) h3 {
   font-size: var(--type-card);
   font-weight: var(--weight-heading);
   letter-spacing: -0.025em;
@@ -614,7 +609,7 @@ em {
     #inicio,
     #servicos,
     #sobre,
-    #como-funciona,
+    #galeria,
     #antes-e-depois,
     #avaliacoes,
     #duvidas
@@ -626,7 +621,7 @@ em {
   font-weight: 600;
   line-height: 1.5;
 }
-:is(#inicio, #sobre, #como-funciona, #antes-e-depois, #contato) .button,
+:is(#inicio, #sobre, #galeria, #antes-e-depois, #contato) .button,
 :is(.header, .site-footer) :is(.header-cta, .footer-cta),
 :is(#servicos, #duvidas, #avaliacoes, #contato)
   :is(
@@ -670,19 +665,18 @@ em {
 body {
   overflow-x: clip;
 }
-:is(#servicos, #sobre, #como-funciona, #avaliacoes, #duvidas, #contato)
+:is(#servicos, #sobre, #galeria, #avaliacoes, #duvidas, #contato)
   :is(
     .section-head,
     .about-copy,
-    .process-heading,
-    .process-intro,
+    .gallery-heading,
     .google-heading,
     .contact-centered-inner
   ) {
   min-width: 0;
   max-width: 100%;
 }
-:is(#inicio, #servicos, #sobre, #como-funciona, #avaliacoes, #duvidas, #contato)
+:is(#inicio, #servicos, #sobre, #galeria, #avaliacoes, #duvidas, #contato)
   :is(h1, h2, h3, p, a, li, summary) {
   overflow-wrap: anywhere;
 }
@@ -695,9 +689,6 @@ body {
   to {
     transform: translate(-50%);
   }
-}
-.process-region:has(+ .google-reviews) {
-  padding-bottom: 0;
 }
 .site-shell .floating-contact {
   border: 1px solid #ffffffb0;
@@ -729,7 +720,7 @@ body {
     #inicio,
     #servicos,
     #sobre,
-    #como-funciona,
+    #galeria,
     #antes-e-depois,
     #avaliacoes,
     #duvidas,
@@ -740,8 +731,7 @@ body {
     .section-head > p,
     .comparison-heading > p,
     .about-copy > p:not(.eyebrow),
-    .process-intro > p,
-    .process-step p,
+    .gallery-intro,
     .service-card > p,
     .google-heading > p:not(.google-eyebrow),
     .google-summary > p,
@@ -1027,7 +1017,7 @@ em {
 
 /* Shared booking action across every section; pearl contrast on dark contact. */
 #conteudo
-  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  :is(#inicio, #servicos, #sobre, #galeria, #duvidas, #contato)
   .booking-cta {
   display: inline-flex;
   align-items: center;
@@ -1056,7 +1046,7 @@ em {
   content: none;
 }
 #conteudo
-  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  :is(#inicio, #servicos, #sobre, #galeria, #duvidas, #contato)
   .booking-cta
   > span {
   display: grid;
@@ -1072,7 +1062,7 @@ em {
   transform: none;
 }
 #conteudo
-  :is(#inicio, #servicos, #sobre, #como-funciona, #duvidas, #contato)
+  :is(#inicio, #servicos, #sobre, #galeria, #duvidas, #contato)
   .booking-cta:is(:hover, :focus-visible) {
   background: var(--brand-hover);
   color: var(--white);
@@ -1097,11 +1087,11 @@ em {
   color: var(--white);
 }
 /* Section rhythm: straight edges, no decorative waves. */
-#conteudo > :is(.services, .about, .google-reviews, .faq) {
+#conteudo > :is(.services, .about, .gallery, .google-reviews, .faq) {
   padding-block: 116px;
 }
 @media (width <= 767px) {
-  #conteudo > :is(.services, .about, .google-reviews, .faq) {
+  #conteudo > :is(.services, .about, .gallery, .google-reviews, .faq) {
     padding-block: 75px;
   }
 }

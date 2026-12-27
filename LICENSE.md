@@ -14,7 +14,7 @@ Marca, logotipos, fotografias, retratos, contatos, depoimentos, avaliações e c
 
 ## Componentes de terceiros
 
-Dependências, fontes e ícones seguem suas próprias licenças. Inter e Courgette incluem OFL junto aos arquivos; os ícones derivados de Tabler preservam a licença MIT. Este aviso não reduz as permissões dessas licenças nem reivindica exclusividade sobre bibliotecas, padrões funcionais, referências visuais ou materiais de terceiros.
+Dependências, fontes e ícones seguem suas próprias licenças. Inter e Courgette incluem OFL junto aos arquivos; os ícones derivados de Tabler preservam a licença MIT e os ícones Lucide seguem a licença ISC da dependência lucide-react. Este aviso não reduz as permissões dessas licenças nem reivindica exclusividade sobre bibliotecas, padrões funcionais, referências visuais ou materiais de terceiros.
 
 ## Condições adicionais
 

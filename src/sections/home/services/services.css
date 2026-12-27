@@ -22,6 +22,10 @@
 .site-shell #servicos .eyebrow::before {
   content: none;
 }
+.services-label {
+  color: var(--brand);
+  text-transform: uppercase;
+}
 .services .section-head > .services-intro {
   flex-shrink: 0;
   max-width: none;

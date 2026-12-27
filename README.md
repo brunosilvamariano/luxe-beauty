@@ -22,12 +22,12 @@ Copie .env.example para .env.local e execute npm ci e npm run dev. SITE_URL defi
 
 Contato em src/config/contact.ts. Abrangência em src/content/service-areas.ts. Serviços nas seções home/services; perguntas em home/faq. Avaliações atribuídas e fotos locais em src/content/google-reviews.ts, com links para as fontes. A nota e a contagem são um registro estático, sem sincronização automática. Atualize apenas a partir do perfil real da empresa.
 
-O menu abre no hero e o header permanece fixo após a abertura. A seção de localização apresenta o endereço real. CTAs externos abrem em nova aba; links internos navegam pelas seções. O rodapé usa a assinatura Uma ideia da Clarideias Digitais.
+A galeria em home/gallery reúne seis fotografias reais e amplia as imagens em diálogo com navegação por teclado. As fontes do Instagram estão documentadas em docs/fontes-galeria.md. O menu abre no hero e o header permanece fixo após a abertura. O Sobre e o FAQ apresentam o atendimento no Boehmerwald, e a faixa de serviços mantém o movimento aprovado. CTAs externos abrem em nova aba; links internos navegam pelas seções. O rodapé usa a assinatura Uma ideia da Clarideias Digitais.
 
 ## Documentação
 
 - [Arquitetura](docs/guias/arquitetura.md)
-- [Inventário completo](docs/estrutura-limpeza.txt)
+- [Inventário completo](docs/estrutura-atual.txt)
 - [Design Brief](docs/design-brief.md)
 - [Auditoria](docs/auditoria-nice.md)
 - [Operação](docs/guias/operacao.md)

@@ -1,15 +1,17 @@
 import Image from 'next/image';
 import circleCheck from '@/assets/icons/tabler/circle-check.svg';
-import falseLashes from '@/assets/icons/iconoven/false-lashes.svg';
-import eyebrow from '@/assets/icons/iconoven/eyebrow.svg';
-import waxingStrip from '@/assets/icons/iconoven/waxing-strip.svg';
-import WhatsAppIcon from '@/components/ui/icons';
+import WhatsAppIcon, {
+  Sparkles,
+  Eye,
+  ScanFace,
+  Feather,
+} from '@/components/ui/icons';
 import { luxeBeautyBookingUrl } from '@/config/contact';
 import { hostGrotesk } from '@/styles/fonts';
 import { serviceCards } from './services.content';
 import './services.css';
 
-const serviceIcons = [falseLashes, eyebrow, waxingStrip] as const;
+const serviceIcons = [Eye, ScanFace, Feather] as const;
 
 function ServiceIcon({
   index,
@@ -18,16 +20,8 @@ function ServiceIcon({
   index: number;
   className?: string;
 }) {
-  return (
-    <Image
-      src={serviceIcons[index]}
-      alt=""
-      width={28}
-      height={28}
-      className={className}
-      aria-hidden="true"
-    />
-  );
+  const Icon = serviceIcons[index];
+  return <Icon size={28} className={className} />;
 }
 export function Services() {
   return (
@@ -39,6 +33,9 @@ export function Services() {
       <div className="wrap">
         <div className="section-head" data-reveal>
           <div className="services-heading">
+            <p className="eyebrow services-label">
+              <Sparkles size={21} /> Serviços
+            </p>
             <h2 id="benefits-title">
               <span className="services-heading-main">
                 Sua <span className="heading-highlight">beleza</span> merece

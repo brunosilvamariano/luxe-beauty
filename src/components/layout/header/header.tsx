@@ -4,17 +4,26 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Brand } from '@/components/layout/header/brand';
 import { hostGrotesk } from '@/styles/fonts';
 import { contact, luxeBeautyBookingUrl } from '@/config/contact';
-import { Phone } from '@/components/ui/icons';
+import {
+  Phone,
+  House,
+  Sparkles,
+  UserRound,
+  Images,
+  Star,
+  CircleHelp,
+  MessagesSquare,
+} from '@/components/ui/icons';
 import './header.css';
 
 const navigation = [
-  { href: '/#inicio', label: 'Início' },
-  { href: '/#servicos', label: 'Serviços' },
-  { href: '/#sobre', label: 'Sobre' },
-  { href: '/#como-funciona', label: 'Como funciona' },
-  { href: '/#avaliacoes', label: 'Avaliações' },
-  { href: '/#duvidas', label: 'Dúvidas' },
-  { href: '/#contato', label: 'Contato' },
+  { href: '/#inicio', label: 'Início', icon: House },
+  { href: '/#servicos', label: 'Serviços', icon: Sparkles },
+  { href: '/#sobre', label: 'Sobre', icon: UserRound },
+  { href: '/#galeria', label: 'Galeria', icon: Images },
+  { href: '/#avaliacoes', label: 'Avaliações', icon: Star },
+  { href: '/#duvidas', label: 'Dúvidas', icon: CircleHelp },
+  { href: '/#contato', label: 'Contato', icon: MessagesSquare },
 ];
 
 export function Header() {
@@ -106,10 +115,10 @@ export function Header() {
           aria-label="Navegação principal"
           inert={!open}
         >
-          {navigation.map(({ href, label }, index) => (
+          {navigation.map(({ href, label, icon: MenuIcon }) => (
             <a key={href} href={href} onClick={closeMenu}>
-              {label}
-              <span aria-hidden="true">(0{index + 1})</span>
+              <MenuIcon size={20} className="luxe-menu-icon" />
+              <span className="luxe-menu-label">{label}</span>
             </a>
           ))}
           <a

@@ -62,7 +62,10 @@ export function ConsentManager() {
     };
   }, []);
   useEffect(() => {
-    if (open && customize) panel.current?.focus({ preventScroll: true });
+    if (open && customize)
+      panel.current
+        ?.querySelector<HTMLElement>('input:not([disabled]), .consent-save')
+        ?.focus({ preventScroll: true });
   }, [open, customize]);
   function save(next: Consent) {
     const allowed = allowedConsent(next);
@@ -101,7 +104,6 @@ export function ConsentManager() {
       {open && (
         <section
           ref={panel}
-          tabIndex={-1}
           className="consent-panel"
           aria-labelledby="consent-title"
           aria-describedby="consent-description"
@@ -111,7 +113,7 @@ export function ConsentManager() {
           <p id="consent-description">
             {trackingAvailable
               ? 'Você escolhe se permite estatísticas de navegação e medição de anúncios. Recusar os opcionais não impede o uso do site.'
-              : 'Guardamos sua preferência neste navegador. No momento, não há ferramentas opcionais de estatísticas ou publicidade ativas.'}
+              : 'Neste momento, usamos apenas o armazenamento necessário. As ferramentas opcionais estão desativadas; você pode revisar as categorias antes de confirmar sua preferência.'}
           </p>
           <PrivacyPolicyLink />
           {customize && (
@@ -122,60 +124,88 @@ export function ConsentManager() {
                   Sempre ativos para operação e registro da sua escolha.
                 </span>
               </p>
-              {availableConsent.analytics && (
-                <label>
-                  <input
-                    type="checkbox"
-                    checked={choice.analytics}
-                    onChange={(event) =>
-                      setChoice({ ...choice, analytics: event.target.checked })
-                    }
-                  />
+              <label
+                className={
+                  !availableConsent.analytics
+                    ? 'consent-unavailable'
+                    : undefined
+                }
+              >
+                <input
+                  type="checkbox"
+                  checked={choice.analytics}
+                  disabled={!availableConsent.analytics}
+                  onChange={(event) =>
+                    setChoice({ ...choice, analytics: event.target.checked })
+                  }
+                />
+                <span>
                   Estatísticas de navegação
-                </label>
-              )}
-              {availableConsent.marketing && (
-                <label>
-                  <input
-                    type="checkbox"
-                    checked={choice.marketing}
-                    onChange={(event) =>
-                      setChoice({ ...choice, marketing: event.target.checked })
-                    }
-                  />
-                  Publicidade e medição de campanhas
-                </label>
-              )}
+                  {!availableConsent.analytics && (
+                    <small>Não utilizadas neste site.</small>
+                  )}
+                </span>
+              </label>
+              <label
+                className={
+                  !availableConsent.marketing
+                    ? 'consent-unavailable'
+                    : undefined
+                }
+              >
+                <input
+                  type="checkbox"
+                  checked={choice.marketing}
+                  disabled={!availableConsent.marketing}
+                  onChange={(event) =>
+                    setChoice({ ...choice, marketing: event.target.checked })
+                  }
+                />
+                <span>
+                  Publicidade e campanhas
+                  {!availableConsent.marketing && (
+                    <small>Não utilizadas neste site.</small>
+                  )}
+                </span>
+              </label>
             </div>
           )}
           <div className="consent-actions tw:flex tw:flex-wrap tw:gap-2">
-            {trackingAvailable ? (
-              <>
-                <button type="button" onClick={() => save(denied)}>
-                  Somente necessários
-                </button>
-                <button type="button" onClick={() => save(availableConsent)}>
-                  Aceitar todos
-                </button>
-                {customize && (
-                  <button type="button" onClick={() => save(choice)}>
-                    Salvar escolhas
-                  </button>
-                )}
-              </>
-            ) : (
-              <button type="button" onClick={() => save(denied)}>
-                Entendi
+            {customize ? (
+              <button
+                className="consent-save"
+                type="button"
+                onClick={() => save(choice)}
+              >
+                Salvar preferências
               </button>
+            ) : (
+              <>
+                <button type="button" onClick={() => save(availableConsent)}>
+                  Aceitar
+                </button>
+                <button type="button" onClick={() => save(denied)}>
+                  Recusar
+                </button>
+              </>
             )}
           </div>
-          {trackingAvailable && !customize && (
+          {!customize && (
             <button
               className="consent-customize"
               type="button"
               onClick={() => setCustomize(true)}
             >
-              Personalizar minha escolha
+              Personalizar
+            </button>
+          )}
+          {customize && (
+            <button
+              className="consent-customize"
+              type="button"
+              onClick={() => setCustomize(false)}
+            >
+              Voltar
             </button>
           )}
         </section>

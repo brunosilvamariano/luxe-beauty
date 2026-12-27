@@ -7,25 +7,22 @@
   content: '';
   position: absolute;
   z-index: -1;
-  top: 0;
-  left: 50%;
+  inset: 0 auto 0 50%;
   width: 100vw;
-  height: 100%;
   background: var(--surface-faq);
   transform: translateX(-50%);
   pointer-events: none;
 }
 #conteudo > #duvidas {
   display: block;
-  min-height: var(--height-faq);
-  padding-block: clamp(75px, 8vw, 116px);
+  padding-block: clamp(64px, 7vw, 96px);
 }
 .faq-intro {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 40px;
-  margin-bottom: 48px;
+  gap: 36px;
+  margin-bottom: 36px;
 }
 .faq-heading {
   max-width: 700px;
@@ -36,7 +33,7 @@
 }
 .faq-heading > p {
   max-width: 620px;
-  margin-top: 24px;
+  margin-top: 20px;
   color: var(--muted);
   font-size: var(--type-body);
   line-height: var(--leading-body);
@@ -45,18 +42,18 @@
   flex-shrink: 0;
 }
 .faq-list {
-  border-top: 2px solid var(--ink);
+  border-top: 1px solid var(--line);
 }
 .faq details {
   border-bottom: 1px solid var(--line);
 }
 #duvidas summary {
   display: grid;
-  grid-template-columns: 64px minmax(0, 1fr) 26px;
+  grid-template-columns: minmax(0, 1fr) 32px;
   align-items: center;
   gap: 24px;
-  min-height: 112px;
-  padding-block: 24px;
+  min-height: 76px;
+  padding-block: 22px;
   list-style: none;
   cursor: pointer;
 }
@@ -65,59 +62,49 @@
 }
 #duvidas summary h3 {
   margin: 0;
-  font-size: var(--type-card);
-  font-weight: var(--weight-heading);
-  line-height: 1.35;
-  letter-spacing: -0.025em;
+  font-size: var(--type-question);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
   text-wrap: wrap;
-}
-.faq-number {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  border-radius: 22px;
-  background: var(--brand);
-  color: var(--white);
-  font-size: var(--type-body);
-  font-weight: var(--weight-action);
-  font-variant-numeric: tabular-nums;
-}
-.faq details:nth-child(3n + 2) .faq-number {
-  background: var(--detail-rose);
-  color: var(--brand-hover);
-}
-.faq details:nth-child(3n) .faq-number {
-  background: var(--detail-sage);
   color: var(--ink);
 }
 .faq-toggle {
   display: grid;
   place-items: center;
-  color: var(--ink);
-  transition: transform 0.25s;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--brand);
+  transition:
+    transform 0.2s,
+    background 0.2s;
 }
 .faq details[open] .faq-toggle {
-  transform: rotate(45deg);
+  transform: rotate(180deg);
+  background: var(--champagne-100);
 }
 .faq-answer {
-  padding: 0 50px 28px 88px;
+  max-width: 76ch;
+  padding: 0 48px 24px 0;
 }
 .faq-answer p {
   color: var(--muted);
-  font-size: var(--type-body);
-  line-height: var(--leading-body);
+  font-size: 0.9375rem;
+  line-height: 1.8;
 }
 .faq-answer-link,
 .faq-answer .faq-whatsapp-link {
   color: var(--brand);
-  font-weight: var(--weight-action);
+  font-weight: 500;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 .faq-answer-link {
   display: inline-block;
   margin-top: 12px;
+  font-size: 0.9375rem;
 }
 .faq-answer a:hover {
   color: var(--brand-hover);
@@ -135,33 +122,15 @@
 }
 @media (width <= 767px) {
   .faq-intro {
-    margin-bottom: 32px;
+    margin-bottom: 28px;
   }
   #duvidas summary {
-    grid-template-columns: 42px minmax(0, 1fr) 20px;
-    gap: 14px;
+    gap: 16px;
+    min-height: 76px;
     padding-block: 20px;
-    min-height: 88px;
-  }
-  #duvidas summary h3 {
-    font-size: 1.125rem;
-  }
-  .faq-number {
-    width: 42px;
-    height: 42px;
-    border-radius: 15px;
-    font-size: var(--type-small);
   }
   .faq-answer {
-    padding: 0 0 24px 56px;
-  }
-}
-@media (width <= 359px) {
-  #duvidas summary {
-    gap: 10px;
-  }
-  .faq-answer {
-    padding-left: 52px;
+    padding-right: 36px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

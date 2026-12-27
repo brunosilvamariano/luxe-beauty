@@ -1,4 +1,4 @@
-import { Plus } from '@/components/ui/icons';
+import { ChevronDown } from '@/components/ui/icons';
 import WhatsAppIcon from '@/components/ui/icons';
 import { whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();
@@ -60,15 +60,12 @@ export function Faq() {
         </a>
       </div>
       <div className="faq-list" data-reveal>
-        {faqItems.map(({ question: q, answer: a, id, href, linkLabel }, i) => (
+        {faqItems.map(({ question: q, answer: a, id, href, linkLabel }) => (
           <details key={id} name="questions">
             <summary>
-              <span className="faq-number" aria-hidden="true">
-                {String(i + 1).padStart(2, '0')}
-              </span>
               <h3>{q}</h3>
               <span className="faq-toggle" aria-hidden="true">
-                <Plus size={18} />
+                <ChevronDown size={18} />
               </span>
             </summary>
             <div className="faq-answer">

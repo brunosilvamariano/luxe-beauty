@@ -15,11 +15,11 @@
     calc(var(--measured-heading-width, min(85.66vw, 1234px)) + 60px)
   );
   min-height: 99px;
-  padding: 30px;
+  padding: 28px 30px;
   margin-inline: auto;
 }
 .luxe-header .brand .brand-logo {
-  width: 150px;
+  width: 185px;
 }
 @media (min-width: 992px) {
   .luxe-header-inner {
@@ -77,7 +77,7 @@
   margin: 0;
   padding: 24px 30px;
   border: 1px solid var(--champagne-200);
-  border-radius: 0;
+  border-radius: 18px;
   background: var(--paper);
   box-shadow: 0 22px 50px -30px
     color-mix(in srgb, var(--espresso) 35%, transparent);
@@ -97,14 +97,14 @@
 .luxe-header .luxe-menu a {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: flex-start;
+  gap: 14px;
   min-height: 52px;
   padding: 10px 0;
   border: 0;
   border-bottom: 1px solid var(--line);
   color: var(--brand-deep);
-  font-size: 23px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1.2;
 }
@@ -112,7 +112,15 @@
   color: var(--muted);
   font-size: 12px;
 }
+.luxe-header .luxe-menu .luxe-menu-label {
+  font-size: inherit;
+  color: inherit;
+}
+.luxe-menu-icon {
+  color: var(--brand);
+}
 .luxe-header .luxe-menu .luxe-menu-booking {
+  justify-content: space-between;
   margin-top: 20px;
   padding: 15px 22px;
   border: 0;
@@ -143,7 +151,7 @@
     padding: 20px;
   }
   .luxe-header .brand .brand-logo {
-    width: 115px;
+    width: 130px;
   }
   .luxe-header .luxe-menu {
     max-height: calc(100dvh - 95px);
@@ -221,7 +229,7 @@
     align-items: center;
     min-height: 44px;
     color: var(--ink);
-    font-size: var(--type-small);
+    font-size: 1rem;
     font-weight: var(--weight-action);
     white-space: nowrap;
     text-decoration-thickness: 2px;

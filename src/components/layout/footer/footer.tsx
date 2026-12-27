@@ -11,7 +11,7 @@ const contactUrl = whatsappUrl();
 const navigation = [
   { href: '/#servicos', label: 'Serviços' },
   { href: '/#sobre', label: 'Sobre a Janice' },
-  { href: '/#como-funciona', label: 'Como funciona' },
+  { href: '/#galeria', label: 'Galeria' },
   { href: '/#avaliacoes', label: 'Avaliações' },
   { href: '/#duvidas', label: 'Dúvidas' },
 ];

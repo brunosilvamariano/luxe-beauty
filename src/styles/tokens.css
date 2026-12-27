@@ -20,16 +20,15 @@
   --nude: #f0e3e8;
   --nude-soft: #faf5f7;
   --surface-soft: #f8eff3;
-  --surface-about: #eff5f8;
+  --surface-about: #fbf8f7;
   --surface-card: #ffffff;
   --surface-services: #ffffff;
-  --surface-process: #faf1f5;
-  --surface-reviews: #ffffff;
-  --surface-review-card: #eff5f8;
-  --surface-faq: #f3f7fa;
+  --surface-reviews: #faf6f7;
+  --surface-review-card: #ffffff;
+  --surface-faq: #fffdfc;
   --surface-faq-panel: #f1dce5;
   --surface-faq-card: #ffffff;
-  --surface-footer: #edf1f4;
+  --surface-footer: #f7f4f5;
   --glow-peach: #f8e3ec;
   --glow-rose: #ffaec6;
   --brand-soft: #ab607b;
@@ -38,12 +37,12 @@
   --paper: var(--champagne-50);
   --white: #fff;
   --ink: #292a30;
-  --muted: #61616c;
+  --muted: #71676c;
   --blue: var(--brand);
   --brand: #803a55;
   --brand-hover: #56132f;
   --coral: var(--champagne);
-  --line: #e1e4e9;
+  --line: #e8e1e4;
   --shadow: 0 28px 45px -28px #25262b24, 0 5px 14px -9px #25262b12;
   --radius: 30px;
   --cotton: var(--paper);
@@ -66,6 +65,7 @@
   --type-hero: clamp(2.5rem, 1.9rem + 2.3vw, 4.5rem);
   --type-section: clamp(2.25rem, 1.8rem + 1.7vw, 3.5rem);
   --type-card: clamp(1.5rem, 1.35rem + 0.5vw, 1.875rem);
+  --type-question: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
   --type-marquee: clamp(1rem, 0.9rem + 0.4vw, 1.25rem);
   --weight-body: 400;
   --weight-heading: 600;
@@ -79,7 +79,6 @@
 :root {
   --height-services: clamp(921px, calc(812px + 10.625vw), 971px);
   --height-about: clamp(825px, calc(808px + 1.6667vw), 832px);
-  --height-process: clamp(581px, calc(754px - 12vw), 631px);
   --height-reviews: clamp(869px, calc(848px + 1.4584vw), 876px);
   --height-faq: clamp(774px, calc(867.4px - 6.486vw), 801px);
   --height-footer: clamp(767px, calc(582.4px + 18.0289vw), 842px);
@@ -88,7 +87,6 @@
   :root {
     --height-services: 1432px;
     --height-about: 1140px;
-    --height-process: 695px;
     --height-reviews: 1219px;
     --height-faq: 885px;
     --height-footer: 869px;
@@ -98,7 +96,6 @@
   :root {
     --height-services: 1875px;
     --height-about: 1070px;
-    --height-process: 1295px;
     --height-reviews: 1039px;
     --height-faq: 1087px;
     --height-footer: 941px;
@@ -108,7 +105,6 @@
   :root {
     --height-services: 1898px;
     --height-about: 1112px;
-    --height-process: 1238px;
     --height-reviews: 1016px;
     --height-faq: 1069px;
     --height-footer: 954px;
@@ -118,7 +114,6 @@
   :root {
     --height-services: 1941px;
     --height-about: 1091px;
-    --height-process: 1554px;
     --height-reviews: 1073px;
     --height-faq: 1235px;
     --height-footer: 969px;

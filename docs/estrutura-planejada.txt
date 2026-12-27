@@ -1,4 +1,4 @@
-Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de criação ou renomeação concluída; não há novas pastas pendentes.
+Estrutura completa do refinamento em andamento. Arquivos existentes, remoções planejadas e novos arquivos da galeria.
 
 [existente] .editorconfig
 [existente] .env.example
@@ -11,7 +11,7 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] LICENSE.md
 [existente] README.md
 [existente] biome.json
-[criado ou renomeado nesta auditoria] docs/auditoria-nice.md
+[existente] docs/auditoria-nice.md
 [existente] docs/design-brief.md
 [existente] docs/estrutura-limpeza.txt
 [existente] docs/estrutura-planejada.txt
@@ -28,7 +28,7 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] package.json
 [existente] postcss.config.mjs
 [existente] prettier.config.mjs
-[criado ou renomeado nesta auditoria] scripts/audit-nice.cjs
+[existente] scripts/audit-nice.cjs
 [existente] src/app/apple-icon.png
 [existente] src/app/error.tsx
 [existente] src/app/icon.png
@@ -49,9 +49,9 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] src/assets/icons/iconoven/waxing-strip.svg
 [existente] src/assets/icons/tabler/LICENSE
 [existente] src/assets/icons/tabler/circle-check.svg
-[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-branco.png
-[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-final.png
-[criado ou renomeado nesta auditoria] src/assets/images/pages/home/about/luxe-beauty-retrato-refinado.png
+[existente] src/assets/images/pages/home/about/luxe-beauty-retrato-branco.png
+[existente] src/assets/images/pages/home/about/luxe-beauty-retrato-final.png
+[existente] src/assets/images/pages/home/about/luxe-beauty-retrato-refinado.png
 [existente] src/assets/images/pages/home/hero/trabalho-2-editorial.png
 [existente] src/assets/images/pages/home/hero/trabalho-2-normal.webp
 [existente] src/assets/images/pages/home/hero/trabalho-2-recorte.png
@@ -70,7 +70,7 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] src/assets/images/pages/home/hero/trabalho-6-recorte.png
 [existente] src/assets/images/pages/home/hero/trabalho-6.webp
 [existente] src/assets/images/pages/home/services/epilacao.webp
-[criado ou renomeado nesta auditoria] src/assets/images/shared/clarideias/clarideias-digitais.png
+[existente] src/assets/images/shared/clarideias/clarideias-digitais.png
 [existente] src/assets/images/shared/luxe-beauty/google-reviews/araciara-costa.jpg
 [existente] src/assets/images/shared/luxe-beauty/google-reviews/criatiane-rodrigues.jpg
 [existente] src/assets/images/shared/luxe-beauty/google-reviews/josi-moraes.jpg
@@ -101,6 +101,7 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] src/components/seo-business-schema.tsx
 [existente] src/components/ui/arrow.tsx
 [existente] src/components/ui/icons.tsx
+[existente] src/components/ui/loop-marquee.tsx
 [existente] src/components/ui/parallax-image.tsx
 [existente] src/config/contact.ts
 [existente] src/config/legacy-redirects.ts
@@ -114,8 +115,8 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] src/lib/focus-anchor.ts
 [existente] src/lib/navigate-anchor.ts
 [existente] src/lib/plain-click.ts
-[criado ou renomeado nesta auditoria] src/sections/home/about/about.css
-[criado ou renomeado nesta auditoria] src/sections/home/about/about.tsx
+[existente] src/sections/home/about/about.css
+[existente] src/sections/home/about/about.tsx
 [existente] src/sections/home/contact/contact.content.ts
 [existente] src/sections/home/contact/contact.css
 [existente] src/sections/home/contact/contact.tsx
@@ -125,14 +126,14 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] src/sections/home/hero/hero.content.ts
 [existente] src/sections/home/hero/hero.css
 [existente] src/sections/home/hero/hero.tsx
-[existente] src/sections/home/process/process.content.ts
-[existente] src/sections/home/process/process.css
-[existente] src/sections/home/process/process.tsx
+[retirar após substituição] src/sections/home/process/process.content.ts
+[retirar após substituição] src/sections/home/process/process.css
+[retirar após substituição] src/sections/home/process/process.tsx
+[existente] src/sections/home/service-marquee/service-marquee.css
+[existente] src/sections/home/service-marquee/service-marquee.tsx
 [existente] src/sections/home/services/services.content.ts
 [existente] src/sections/home/services/services.css
 [existente] src/sections/home/services/services.tsx
-[criado ou renomeado nesta auditoria] src/sections/home/studio-location/studio-location.css
-[criado ou renomeado nesta auditoria] src/sections/home/studio-location/studio-location.tsx
 [existente] src/sections/home/testimonials/testimonials.css
 [existente] src/sections/home/testimonials/testimonials.tsx
 [existente] src/styles/fonts.ts
@@ -145,10 +146,13 @@ Estrutura aplicada na auditoria. Cada linha distingue arquivo existente de cria�
 [existente] tests/unit/helpers/load-ts.cjs
 [existente] tests/unit/plain-click.test.cjs
 [existente] tests/unit/routes.test.cjs
-[criado ou renomeado nesta auditoria] tests/unit/seo.test.cjs
+[existente] tests/unit/seo.test.cjs
 [existente] tests/unit/service-areas.test.cjs
 [existente] tests/unit/site.test.cjs
 [existente] tests/unit/tracking-config.test.cjs
 [existente] tests/unit/tracking.test.cjs
-[criado ou renomeado nesta auditoria] tsconfig.check.json
+[existente] tsconfig.check.json
 [existente] tsconfig.json
+[planejado] src/sections/home/gallery/gallery.tsx
+[planejado] src/sections/home/gallery/gallery.css
+[planejado] src/sections/home/gallery/gallery.content.ts

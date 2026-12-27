@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import circleCheck from '@/assets/icons/tabler/circle-check.svg';
 import aboutPortrait from '@/assets/images/pages/home/about/luxe-beauty-retrato-refinado.png';
-import WhatsAppIcon, { Profile } from '@/components/ui/icons';
+import WhatsAppIcon, { Flower2 } from '@/components/ui/icons';
 import { contact, whatsappUrl } from '@/config/contact';
 const contactUrl = whatsappUrl();
 
@@ -106,7 +106,7 @@ export function About() {
       </div>
       <div className="about-copy" data-reveal>
         <p className="eyebrow">
-          <Profile size={22} className="about-label-icon" />
+          <Flower2 size={21} className="about-label-icon" />
           SOBRE A LUXE BEAUTY
         </p>
         <h2 id="about-title">
@@ -139,9 +139,9 @@ export function About() {
           </p>
         </div>
         <p>
-          Conheça os serviços, converse sobre o resultado que você deseja e tire
-          suas dúvidas antes de agendar. Um momento para valorizar seu olhar e
-          cuidar de você.
+          No Boehmerwald, em Joinville, recebo você do bairro e de bairros
+          próximos, com horário marcado. Converse comigo sobre o resultado que
+          deseja e tire suas dúvidas antes de agendar.
         </p>
         <div className="about-values">
           <span>

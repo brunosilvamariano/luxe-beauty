@@ -135,10 +135,7 @@ export default function Experience({ children }: { children: ReactNode }) {
       if (docked) {
         sectionLinks.forEach((link) => {
           const target = document.getElementById(link.hash.slice(1));
-          const anchor =
-            link.hash === '#como-funciona'
-              ? target?.closest<HTMLElement>('.process-region') || target
-              : target;
+          const anchor = target;
           if (anchor && anchor.getBoundingClientRect().top <= headerOffset + 24)
             activeHash = link.hash;
         });
