@@ -1,3 +1,7 @@
+# Títulos editoriais, FAQ centralizado e hero mobile
+
+Adaptar a composição das capturas Adion fornecidas pelo usuário: títulos em duas linhas com pequeno selo inclinado entre elas, nos Serviços e FAQ. Preservar as famílias locais atuais, os papéis tipográficos compartilhados e toda a paleta rosa antigo/vinho/pérola. FAQ em coluna central, introdução acima e perguntas em painel rosa suave com cards claros, mantendo textos, links, accordion nativo e teclado. Não copiar cores, fontes ou conteúdo da referência. No hero mobile, aumentar moderadamente o título e a altura das cinco fotos reais sem alargar o leque; ajustar a faixa de recorte para esconder o traço central do E com medidas proporcionais à fonte. Validar em 320, 375, 390 e 425px e desktop, sem overflow. Sem novas dependências ou mudanças de arquitetura.
+
 # WhatsApp clicável na resposta de agendamento
 
 Na pergunta Como agendar com a Janice?, transformar somente a palavra WhatsApp da resposta existente em link para o contato confirmado. Abrir novaaba noopener noreferrer, destaque vinho/sublinhado e foco visível. Não envolver a resposta ou o card em link, nem mudar textos, estrutura do accordion, outras respostas ou layout. Verificar que essa resposta contém somente um link com o texto WhatsApp.

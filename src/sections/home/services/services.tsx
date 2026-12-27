@@ -38,11 +38,8 @@ export function Services() {
     >
       <div className="wrap">
         <div className="section-head" data-reveal>
-          <div>
-            <p className="eyebrow">
-              <ServiceIcon index={0} className="services-beauty-icon" />
-              CUIDADO EM CADA DETALHE
-            </p>
+          <div className="services-heading">
+            <p className="eyebrow">Serviços</p>
             <h2 id="benefits-title">
               <span className="services-heading-main">Sua beleza merece</span>
               <br />

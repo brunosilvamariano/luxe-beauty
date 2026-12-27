@@ -1,5 +1,3 @@
-import Image from 'next/image';
-import beautyIcon from '@/assets/icons/iconoven/false-lashes.svg';
 import { Plus } from '@/components/ui/icons';
 import WhatsAppIcon from '@/components/ui/icons';
 import { whatsappUrl } from '@/config/contact';
@@ -36,22 +34,14 @@ export function Faq() {
       aria-labelledby="faq-title"
     >
       <div className="faq-intro" data-reveal>
-        <p className="eyebrow">
-          <Image
-            src={beautyIcon}
-            width={24}
-            height={24}
-            alt=""
-            aria-hidden="true"
-            className="faq-beauty-icon"
-          />
-          DÚVIDAS · LUXE BEAUTY
-        </p>
-        <h2 id="faq-title">
-          Antes de agendar,
-          <br />
-          <em>vamos conversar.</em>
-        </h2>
+        <div className="faq-heading">
+          <p className="eyebrow">Dúvidas</p>
+          <h2 id="faq-title">
+            Antes de agendar,
+            <br />
+            <em>vamos conversar.</em>
+          </h2>
+        </div>
         <p>
           Conheça os serviços da Luxe Beauty e tire suas dúvidas com a Janice
           antes de escolher seu cuidado.
@@ -74,7 +64,7 @@ export function Faq() {
           <details key={id} name="questions" open={i === 0}>
             <summary>
               {q}
-              <span>
+              <span className="faq-toggle">
                 <Plus size={18} />
               </span>
             </summary>

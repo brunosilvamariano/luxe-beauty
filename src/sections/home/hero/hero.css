@@ -272,7 +272,7 @@
 }
 @media (max-width: 599px) {
   .luxe-hero {
-    --type-hero: 12.5vw;
+    --type-hero: 13.2vw;
     --type-body: clamp(20px, 5.18vw, 22px);
     --photo-width: 25vw;
     display: flex;
@@ -292,8 +292,8 @@
     letter-spacing: -0.2604167vw;
   }
   .luxe-hero-title::after {
-    inset-block-start: 44%;
-    height: 12%;
+    inset-block-start: 43%;
+    height: 16%;
   }
   .luxe-hero-side {
     display: none;
@@ -324,9 +324,10 @@
     flex-shrink: 0;
   }
   .luxe-photo-fan {
-    height: calc(var(--photo-width) * 1.17 + 55px);
+    height: calc(var(--photo-width) * 1.42 + 60px);
   }
   .luxe-work {
+    height: calc(var(--photo-width) * 1.42);
     border-radius: 15px;
   }
   .luxe-work:first-child {
