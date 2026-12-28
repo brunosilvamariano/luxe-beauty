@@ -4,7 +4,7 @@ Use Node.js 22.22.2 e npm 11.15.0. Instale com npm ci; execute npm run dev. Para
 
 A origem atual confirmada é https://luxebeauty-bice.vercel.app. Para um domínio próprio, atualize SITE_URL no ambiente de publicação e no .env.local e faça novo build. Evite manter URLs de outra empresa. SITE_INDEXABLE=true libera a indexação de produção; previews recebem noindex. Credenciais de Search Console e domínio Meta são opcionais e só devem conter valores reais da conta correta.
 
-Contato e endereço: src/config/contact.ts. Atendimento: src/content/service-areas.ts. Metadados: src/config/site.ts e metadata.ts. Grafo de negócio: src/components/seo-business-schema.tsx. Imagem social: src/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg. Ícones de app: src/app/icon.png e apple-icon.png.
+Contato e endereço: src/config/contact.ts. Atendimento: src/content/service-areas.ts. Metadados: src/config/site.ts e metadata.ts. Grafo de negócio: src/components/seo-business-schema.tsx. Imagem social: src/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg. Ícones de app: src/app/icon.png (64 × 64), apple-icon.png (180 × 180, opaco) e favicon.ico (16, 32 e 48 pixels). Fonte vetorial do favicon: src/assets/images/shared/luxe-beauty/luxe-beauty-favicon.svg, derivada dos cílios e da sobrancelha da logo original. As convenções do Next.js inserem os links no HEAD automaticamente; não duplicar em metadata.ts.
 
 Execute npm run check, npm test e npm run build. Com o site rodando, execute node scripts/audit-nice.cjs http://localhost:3000; para auditar o publicado, substitua a origem pelo endereço público. Verifique desktop e celular, menu, âncoras, carrossel, FAQ, mapa, WhatsApp e assinatura. CTAs externos abrem em nova aba, com noopener noreferrer.
 

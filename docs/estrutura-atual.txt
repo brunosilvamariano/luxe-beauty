@@ -33,6 +33,7 @@ prettier.config.mjs
 scripts/audit-nice.cjs
 src/app/apple-icon.png
 src/app/error.tsx
+src/app/favicon.ico
 src/app/icon.png
 src/app/layout.tsx
 src/app/not-found.tsx
@@ -88,6 +89,7 @@ src/assets/images/shared/luxe-beauty/google-reviews/tamiris-silva.jpg
 src/assets/images/shared/luxe-beauty/luxe-beauty-gold.svg
 src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal-preview.png
 src/assets/images/shared/luxe-beauty/luxe-beauty-horizontal.svg
+src/assets/images/shared/luxe-beauty/luxe-beauty-favicon.svg
 src/assets/images/shared/luxe-beauty/luxe-beauty-preview.png
 src/assets/images/shared/luxe-beauty/luxe-beauty-symbol.svg
 src/assets/images/shared/luxe-beauty/social-share-whatsapp.jpg
